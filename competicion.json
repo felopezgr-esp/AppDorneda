@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-11-28T21:28:28.179Z",
+  "fechaExtraccion": "2026-11-28T21:36:01.684Z",
   "fuente": "FUTGAL",
   "modoActualizacion": "fast",
   "jornadasObjetivoRapido": [
@@ -20947,7 +20947,12 @@
           "campo": "Os Pinares, (Brexo Lema)",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
-          "resultado": null,
+          "resultado": {
+            "local": 2,
+            "visitante": 4,
+            "texto": "2-4",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          },
           "acta": null
         },
         {
@@ -20993,7 +20998,7 @@
         }
       ],
       "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-11-28T21:28:28.179Z"
+      "fechaActualizacionRapida": "2026-11-28T21:36:01.684Z"
     },
     {
       "numero": 12,
@@ -22992,10 +22997,10 @@
     }
   ],
   "ultimaActualizacionRapida": {
-    "fecha": "2026-11-28T21:28:28.179Z",
+    "fecha": "2026-11-28T21:36:01.684Z",
     "jornada": 11,
     "partidos": 8,
-    "resultadosLeidos": 0,
+    "resultadosLeidos": 1,
     "actasConsultadas": 0,
     "goleadoresActualizados": false
   },
@@ -23214,33 +23219,33 @@
       "pos": 15,
       "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "pts": 7,
-      "pj": 10,
-      "g": 1,
+      "pj": 11,
+      "g": 2,
       "e": 1,
       "p": 8,
-      "gf": 6,
-      "gc": 26,
-      "dg": -20,
-      "puntosCalculados": 4,
-      "ajustePuntos": 3,
+      "gf": 10,
+      "gc": 28,
+      "dg": -18,
+      "puntosCalculados": 7,
+      "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
       "pos": 16,
       "equipo": "C.D. SIGRAS",
       "pts": 6,
-      "pj": 10,
+      "pj": 11,
       "g": 2,
       "e": 0,
-      "p": 8,
-      "gf": 12,
-      "gc": 33,
-      "dg": -21,
+      "p": 9,
+      "gf": 14,
+      "gc": 37,
+      "dg": -23,
       "puntosCalculados": 6,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-11-28T21:28:33.255Z",
+  "fechaClasificacionOficial": "2026-11-28T21:36:07.047Z",
   "fuenteClasificacionOficial": "FUTGAL"
 }

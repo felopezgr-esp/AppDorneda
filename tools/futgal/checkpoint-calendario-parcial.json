@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-28T21:28:28.183Z",
+  "fecha": "2026-11-28T21:36:01.690Z",
   "modo": "10E_fresco_con_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -825,7 +825,13 @@
           "visitante": "SPORTING CAMBRE AS TRAVESAS",
           "fecha": "28-11-2026",
           "hora": "18:30",
-          "campo": "Os Pinares, (Brexo Lema)"
+          "campo": "Os Pinares, (Brexo Lema)",
+          "resultado": {
+            "local": 2,
+            "visitante": 4,
+            "texto": "2-4",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          }
         },
         {
           "local": "BETANZOS NORTE",
