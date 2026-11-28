@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-11-28T19:52:09.806Z",
+  "fechaExtraccion": "2026-11-28T21:28:28.179Z",
   "fuente": "FUTGAL",
   "modoActualizacion": "fast",
   "jornadasObjetivoRapido": [
@@ -20993,7 +20993,7 @@
         }
       ],
       "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-11-28T19:52:09.806Z"
+      "fechaActualizacionRapida": "2026-11-28T21:28:28.179Z"
     },
     {
       "numero": 12,
@@ -22992,10 +22992,10 @@
     }
   ],
   "ultimaActualizacionRapida": {
-    "fecha": "2026-11-28T19:52:09.806Z",
+    "fecha": "2026-11-28T21:28:28.179Z",
     "jornada": 11,
     "partidos": 8,
-    "resultadosLeidos": 1,
+    "resultadosLeidos": 0,
     "actasConsultadas": 0,
     "goleadoresActualizados": false
   },
@@ -23047,6 +23047,21 @@
     },
     {
       "pos": 4,
+      "equipo": "BETANZOS NORTE",
+      "pts": 21,
+      "pj": 10,
+      "g": 6,
+      "e": 0,
+      "p": 4,
+      "gf": 26,
+      "gc": 18,
+      "dg": 8,
+      "puntosCalculados": 18,
+      "ajustePuntos": 3,
+      "fuente": "FUTGAL_OFICIAL"
+    },
+    {
+      "pos": 5,
       "equipo": "XUVENTUDE DORNEDA",
       "pts": 21,
       "pj": 10,
@@ -23061,7 +23076,7 @@
       "fuente": "FUTGAL_OFICIAL"
     },
     {
-      "pos": 5,
+      "pos": 6,
       "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "pts": 20,
       "pj": 10,
@@ -23072,21 +23087,6 @@
       "gc": 17,
       "dg": 16,
       "puntosCalculados": 20,
-      "ajustePuntos": 0,
-      "fuente": "FUTGAL_OFICIAL"
-    },
-    {
-      "pos": 6,
-      "equipo": "BETANZOS NORTE",
-      "pts": 18,
-      "pj": 10,
-      "g": 6,
-      "e": 0,
-      "p": 4,
-      "gf": 26,
-      "gc": 18,
-      "dg": 8,
-      "puntosCalculados": 18,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
@@ -23241,6 +23241,6 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-11-28T19:52:16.483Z",
+  "fechaClasificacionOficial": "2026-11-28T21:28:33.255Z",
   "fuenteClasificacionOficial": "FUTGAL"
 }
