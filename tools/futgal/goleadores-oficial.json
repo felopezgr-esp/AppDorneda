@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-28T19:56:40.468Z",
+  "fecha": "2026-11-29T09:42:30.095Z",
   "fuente": "FUTGAL",
   "competicion": "Veteranos - Primera Galicia",
   "grupo": "A Coruña | 1ª División Veteranos",
@@ -27,6 +27,11 @@
       "goles": 10
     },
     {
+      "jugador": "CASTRO MARTINEZ, OSCAR",
+      "equipo": "BETANZOS NORTE",
+      "goles": 10
+    },
+    {
       "jugador": "MARTINEZ VARELA, ANGEL",
       "equipo": "U.D. PAIOSACO H.AÑON",
       "goles": 8
@@ -34,11 +39,6 @@
     {
       "jugador": "SEGADE FANDIÑO, IVAN",
       "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "goles": 8
-    },
-    {
-      "jugador": "CASTRO MARTINEZ, OSCAR",
-      "equipo": "BETANZOS NORTE",
       "goles": 8
     },
     {
@@ -52,6 +52,11 @@
       "goles": 7
     },
     {
+      "jugador": "PISOS SOMESO, DANIEL",
+      "equipo": "LICEO DE MONELOS S.D.",
+      "goles": 6
+    },
+    {
       "jugador": "FREIRE VAZQUEZ, JOSE L",
       "equipo": "BETANZOS NORTE",
       "goles": 6
@@ -59,11 +64,6 @@
     {
       "jugador": "BARDELLINI MOSCOSO, JAVIER FRANCISCO",
       "equipo": "BETANZOS NORTE",
-      "goles": 6
-    },
-    {
-      "jugador": "PISOS SOMESO, DANIEL",
-      "equipo": "LICEO DE MONELOS S.D.",
       "goles": 6
     },
     {
@@ -152,11 +152,6 @@
       "goles": 4
     },
     {
-      "jugador": "DA SILVA ALVES, JONATHAN LOIS",
-      "equipo": "PORTAZGO S.D.",
-      "goles": 4
-    },
-    {
       "jugador": "VARELA BERTOA, RUBEN",
       "equipo": "U.D. PAIOSACO H.AÑON",
       "goles": 4
@@ -164,6 +159,11 @@
     {
       "jugador": "POUSADA NION, DIEGO",
       "equipo": "LICEO DE MONELOS S.D.",
+      "goles": 4
+    },
+    {
+      "jugador": "DA SILVA ALVES, JONATHAN LOIS",
+      "equipo": "PORTAZGO S.D.",
       "goles": 4
     },
     {
@@ -187,11 +187,6 @@
       "goles": 3
     },
     {
-      "jugador": "PORTO CAMBLOR, PABLO",
-      "equipo": "PORTAZGO S.D.",
-      "goles": 3
-    },
-    {
       "jugador": "BARRAL TABOAS, MARCOS",
       "equipo": "SPORTING BURGO",
       "goles": 3
@@ -204,6 +199,11 @@
     {
       "jugador": "ELESPE VON DER PUTTEN, GONZALO GABRIEL",
       "equipo": "CEDEIRA S.D.",
+      "goles": 3
+    },
+    {
+      "jugador": "PORTO CAMBLOR, PABLO",
+      "equipo": "PORTAZGO S.D.",
       "goles": 3
     },
     {
@@ -242,13 +242,13 @@
       "goles": 3
     },
     {
-      "jugador": "DEIBE BRAÑAS, IVAN",
-      "equipo": "BETANZOS NORTE",
+      "jugador": "BOO FERNANDEZ, MIGUEL A",
+      "equipo": "SADA F.C. A NOSA VIÑA",
       "goles": 3
     },
     {
-      "jugador": "BOO FERNANDEZ, MIGUEL A",
-      "equipo": "SADA F.C. A NOSA VIÑA",
+      "jugador": "DEIBE BRAÑAS, IVAN",
+      "equipo": "BETANZOS NORTE",
       "goles": 3
     },
     {
@@ -259,6 +259,11 @@
     {
       "jugador": "RIOS LAMAS, DANIEL",
       "equipo": "U.D. NARAHIO",
+      "goles": 2
+    },
+    {
+      "jugador": "GONZALEZ SOUTO, DAVID",
+      "equipo": "PORTAZGO S.D.",
       "goles": 2
     },
     {
@@ -337,11 +342,6 @@
       "goles": 2
     },
     {
-      "jugador": "TOJO SANDÁ, UXÍO",
-      "equipo": "PORTAZGO S.D.",
-      "goles": 2
-    },
-    {
       "jugador": "RODRIGUEZ RICO, DAVID",
       "equipo": "C.C.D. CURTIS",
       "goles": 2
@@ -349,6 +349,11 @@
     {
       "jugador": "MAROÑO BOEDO, IVAN",
       "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "goles": 2
+    },
+    {
+      "jugador": "TOJO SANDÁ, UXÍO",
+      "equipo": "PORTAZGO S.D.",
       "goles": 2
     },
     {
@@ -459,11 +464,6 @@
     {
       "jugador": "REI LACACI, MARIO",
       "equipo": "XUVENTUDE DORNEDA",
-      "goles": 1
-    },
-    {
-      "jugador": "GONZALEZ SOUTO, DAVID",
-      "equipo": "PORTAZGO S.D.",
       "goles": 1
     },
     {
@@ -622,11 +622,6 @@
       "goles": 1
     },
     {
-      "jugador": "PAREDES CARRO, MARTIN",
-      "equipo": "BETANZOS NORTE",
-      "goles": 1
-    },
-    {
       "jugador": "SOUTO PERNAS, MIGUEL",
       "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
@@ -704,6 +699,11 @@
     {
       "jugador": "CASTRO REGUEIRO, MIGUEL",
       "equipo": "SAN MARTIÑO S.D.",
+      "goles": 1
+    },
+    {
+      "jugador": "PAREDES CARRO, MARTIN",
+      "equipo": "BETANZOS NORTE",
       "goles": 1
     },
     {

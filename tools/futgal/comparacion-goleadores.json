@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-28T19:56:40.469Z",
+  "fecha": "2026-11-29T09:42:30.096Z",
   "fuenteOficial": "FUTGAL",
   "fuenteLocal": "ACTAS_FUTGAL",
   "totalFutgal": 144,
@@ -41,9 +41,9 @@
       "soloActas": false
     },
     {
-      "jugador": "FERNANDEZ GARCIA, SENAR A",
-      "equipoFutgal": "SPORTING BURGO",
-      "equipoActas": "SPORTING BURGO",
+      "jugador": "CASTRO MARTINEZ, OSCAR",
+      "equipoFutgal": "BETANZOS NORTE",
+      "equipoActas": "BETANZOS NORTE",
       "golesFutgal": 10,
       "golesActas": 10,
       "diferencia": 0,
@@ -52,11 +52,11 @@
       "soloActas": false
     },
     {
-      "jugador": "CASTRO MARTINEZ, OSCAR",
-      "equipoFutgal": "BETANZOS NORTE",
-      "equipoActas": "BETANZOS NORTE",
-      "golesFutgal": 8,
-      "golesActas": 8,
+      "jugador": "FERNANDEZ GARCIA, SENAR A",
+      "equipoFutgal": "SPORTING BURGO",
+      "equipoActas": "SPORTING BURGO",
+      "golesFutgal": 10,
+      "golesActas": 10,
       "diferencia": 0,
       "coincide": true,
       "soloFutgal": false,
@@ -613,6 +613,17 @@
       "soloActas": false
     },
     {
+      "jugador": "GONZALEZ SOUTO, DAVID",
+      "equipoFutgal": "PORTAZGO S.D.",
+      "equipoActas": "PORTAZGO S.D.",
+      "golesFutgal": 2,
+      "golesActas": 2,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "LANDROVE GOMEZ, PABLO",
       "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
       "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
@@ -1100,17 +1111,6 @@
       "jugador": "GARCIA RODRIGUEZ, DAVID",
       "equipoFutgal": "OZA DE LOS RÍOS",
       "equipoActas": "OZA DE LOS RÍOS",
-      "golesFutgal": 1,
-      "golesActas": 1,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "GONZALEZ SOUTO, DAVID",
-      "equipoFutgal": "PORTAZGO S.D.",
-      "equipoActas": "PORTAZGO S.D.",
       "golesFutgal": 1,
       "golesActas": 1,
       "diferencia": 0,
