@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-29T02:51:53.403Z",
+  "fecha": "2026-11-29T09:37:42.236Z",
   "modo": "10E_fresco_con_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -844,7 +844,13 @@
           "visitante": "PORTAZGO S.D.",
           "fecha": "28-11-2026",
           "hora": "20:00",
-          "campo": "O Carregal (Betanzos)"
+          "campo": "O Carregal (Betanzos)",
+          "resultado": {
+            "local": 2,
+            "visitante": 1,
+            "texto": "2-1",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          }
         },
         {
           "local": "U.D. NARAHIO",
