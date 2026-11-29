@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-11-29T09:42:30.096Z",
+  "fecha": "2026-11-29T18:23:28.770Z",
   "fuenteOficial": "FUTGAL",
   "fuenteLocal": "ACTAS_FUTGAL",
-  "totalFutgal": 144,
-  "totalActas": 144,
-  "coincidencias": 144,
+  "totalFutgal": 145,
+  "totalActas": 145,
+  "coincidencias": 145,
   "diferencias": 0,
   "filas": [
     {
@@ -217,6 +217,17 @@
       "soloActas": false
     },
     {
+      "jugador": "MOURIZ DOPICO, BRUNO",
+      "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "golesFutgal": 5,
+      "golesActas": 5,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "PENA GOMEZ, JOSE",
       "equipoFutgal": "U.D. NARAHIO",
       "equipoActas": "U.D. NARAHIO",
@@ -272,6 +283,17 @@
       "soloActas": false
     },
     {
+      "jugador": "GONZALEZ COTO, MANUEL",
+      "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "golesFutgal": 4,
+      "golesActas": 4,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "GRAÑA PITA, PABLO",
       "equipoFutgal": "SADA F.C. A NOSA VIÑA",
       "equipoActas": "SADA F.C. A NOSA VIÑA",
@@ -316,17 +338,6 @@
       "soloActas": false
     },
     {
-      "jugador": "MOURIZ DOPICO, BRUNO",
-      "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "golesFutgal": 4,
-      "golesActas": 4,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
       "jugador": "POUSADA NION, DIEGO",
       "equipoFutgal": "LICEO DE MONELOS S.D.",
       "equipoActas": "LICEO DE MONELOS S.D.",
@@ -341,6 +352,17 @@
       "jugador": "QUIROGA BARREIRO, JOSE M",
       "equipoFutgal": "U.D. PAIOSACO H.AÑON",
       "equipoActas": "U.D. PAIOSACO H.AÑON",
+      "golesFutgal": 4,
+      "golesActas": 4,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "RIOS LAMAS, DANIEL",
+      "equipoFutgal": "U.D. NARAHIO",
+      "equipoActas": "U.D. NARAHIO",
       "golesFutgal": 4,
       "golesActas": 4,
       "diferencia": 0,
@@ -470,7 +492,7 @@
       "soloActas": false
     },
     {
-      "jugador": "GONZALEZ COTO, MANUEL",
+      "jugador": "LANDROVE GOMEZ, PABLO",
       "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
       "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
       "golesFutgal": 3,
@@ -539,6 +561,17 @@
       "jugador": "SAR VARELA, JORGE",
       "equipoFutgal": "C.D. SIGRAS",
       "equipoActas": "C.D. SIGRAS",
+      "golesFutgal": 3,
+      "golesActas": 3,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "SILVA CASAS, BORJA",
+      "equipoFutgal": "U.D. NARAHIO",
+      "equipoActas": "U.D. NARAHIO",
       "golesFutgal": 3,
       "golesActas": 3,
       "diferencia": 0,
@@ -624,17 +657,6 @@
       "soloActas": false
     },
     {
-      "jugador": "LANDROVE GOMEZ, PABLO",
-      "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "golesFutgal": 2,
-      "golesActas": 2,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
       "jugador": "LOPEZ GRAÑA, FELIX",
       "equipoFutgal": "XUVENTUDE DORNEDA",
       "equipoActas": "XUVENTUDE DORNEDA",
@@ -682,17 +704,6 @@
       "jugador": "RAMOS BOTANA, DANIEL",
       "equipoFutgal": "C.D. SIGRAS",
       "equipoActas": "C.D. SIGRAS",
-      "golesFutgal": 2,
-      "golesActas": 2,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "RIOS LAMAS, DANIEL",
-      "equipoFutgal": "U.D. NARAHIO",
-      "equipoActas": "U.D. NARAHIO",
       "golesFutgal": 2,
       "golesActas": 2,
       "diferencia": 0,
@@ -767,9 +778,9 @@
       "soloActas": false
     },
     {
-      "jugador": "SILVA CASAS, BORJA",
-      "equipoFutgal": "U.D. NARAHIO",
-      "equipoActas": "U.D. NARAHIO",
+      "jugador": "SOTO MIRANDA, OSCAR",
+      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
+      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
       "golesFutgal": 2,
       "golesActas": 2,
       "diferencia": 0,
@@ -1078,6 +1089,17 @@
       "jugador": "FERNANDEZ VIJANDE, LUIS A",
       "equipoFutgal": "XUVENTUDE DORNEDA",
       "equipoActas": "XUVENTUDE DORNEDA",
+      "golesFutgal": 1,
+      "golesActas": 1,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "FREIRE NUÑEZ, Ivan",
+      "equipoFutgal": "C.C.D. CURTIS",
+      "equipoActas": "C.C.D. CURTIS",
       "golesFutgal": 1,
       "golesActas": 1,
       "diferencia": 0,
@@ -1518,17 +1540,6 @@
       "jugador": "SOBRINO SEOANE, JUAN M",
       "equipoFutgal": "OZA DE LOS RÍOS",
       "equipoActas": "OZA DE LOS RÍOS",
-      "golesFutgal": 1,
-      "golesActas": 1,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "SOTO MIRANDA, OSCAR",
-      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
-      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
       "golesFutgal": 1,
       "golesActas": 1,
       "diferencia": 0,

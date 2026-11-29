@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-11-29T09:42:30.095Z",
+  "fecha": "2026-11-29T18:23:28.770Z",
   "fuente": "FUTGAL",
   "competicion": "Veteranos - Primera Galicia",
   "grupo": "A Coruña | 1ª División Veteranos",
   "url": "https://www.futgal.es/pnfg/NPcd/NFG_CMP_Goleadores?cod_primaria=1000120&CodJornada=11&codcompeticion=26991153&codtemporada=22&codgrupo=28251751&cod_agrupacion=1",
-  "total": 144,
+  "total": 145,
   "goleadores": [
     {
       "jugador": "FERRO ROZAS, GONZALO",
@@ -87,6 +87,11 @@
       "goles": 6
     },
     {
+      "jugador": "MOURIZ DOPICO, BRUNO",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 5
+    },
+    {
       "jugador": "MEILAN SEOANE, IVAN",
       "equipo": "XUVENTUDE DORNEDA",
       "goles": 5
@@ -107,14 +112,19 @@
       "goles": 5
     },
     {
+      "jugador": "ALONSO AÑON, JAVIER",
+      "equipo": "U.D. PAIOSACO H.AÑON",
+      "goles": 5
+    },
+    {
       "jugador": "TUSET ARIJON, RUBEN",
       "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 5
     },
     {
-      "jugador": "ALONSO AÑON, JAVIER",
-      "equipo": "U.D. PAIOSACO H.AÑON",
-      "goles": 5
+      "jugador": "RIOS LAMAS, DANIEL",
+      "equipo": "U.D. NARAHIO",
+      "goles": 4
     },
     {
       "jugador": "LOPEZ SANDA, BRUNO",
@@ -123,11 +133,6 @@
     },
     {
       "jugador": "FERNANDEZ PEREZ, ADRIAN M",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "goles": 4
-    },
-    {
-      "jugador": "MOURIZ DOPICO, BRUNO",
       "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "goles": 4
     },
@@ -149,6 +154,11 @@
     {
       "jugador": "QUIROGA BARREIRO, JOSE M",
       "equipo": "U.D. PAIOSACO H.AÑON",
+      "goles": 4
+    },
+    {
+      "jugador": "GONZALEZ COTO, MANUEL",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "goles": 4
     },
     {
@@ -207,11 +217,6 @@
       "goles": 3
     },
     {
-      "jugador": "GONZALEZ COTO, MANUEL",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "goles": 3
-    },
-    {
       "jugador": "PARIS LABANDEIRA, DAMIAN",
       "equipo": "SADA F.C. A NOSA VIÑA",
       "goles": 3
@@ -232,13 +237,18 @@
       "goles": 3
     },
     {
+      "jugador": "SAR VARELA, JORGE",
+      "equipo": "C.D. SIGRAS",
+      "goles": 3
+    },
+    {
       "jugador": "GOMEZ CASTRO, JOSE M",
       "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 3
     },
     {
-      "jugador": "SAR VARELA, JORGE",
-      "equipo": "C.D. SIGRAS",
+      "jugador": "SILVA CASAS, BORJA",
+      "equipo": "U.D. NARAHIO",
       "goles": 3
     },
     {
@@ -252,13 +262,13 @@
       "goles": 3
     },
     {
-      "jugador": "VAZQUEZ GIAO, JACOBO",
-      "equipo": "C.C.D. CURTIS",
-      "goles": 2
+      "jugador": "LANDROVE GOMEZ, PABLO",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 3
     },
     {
-      "jugador": "RIOS LAMAS, DANIEL",
-      "equipo": "U.D. NARAHIO",
+      "jugador": "VAZQUEZ GIAO, JACOBO",
+      "equipo": "C.C.D. CURTIS",
       "goles": 2
     },
     {
@@ -272,22 +282,12 @@
       "goles": 2
     },
     {
-      "jugador": "OTERO RODRIGUEZ, OSCAR",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "goles": 2
-    },
-    {
       "jugador": "GOMEZ LOPEZ, FRANCISCO J",
       "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "goles": 2
     },
     {
       "jugador": "CASTRO VEIGA, IVAN",
-      "equipo": "C.C.D. CURTIS",
-      "goles": 2
-    },
-    {
-      "jugador": "VAZQUEZ LIÑEIRA, PABLO",
       "equipo": "C.C.D. CURTIS",
       "goles": 2
     },
@@ -322,6 +322,11 @@
       "goles": 2
     },
     {
+      "jugador": "OTERO RODRIGUEZ, OSCAR",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 2
+    },
+    {
       "jugador": "DORADO MARIÑA, OSCAR",
       "equipo": "CEDEIRA S.D.",
       "goles": 2
@@ -332,13 +337,28 @@
       "goles": 2
     },
     {
+      "jugador": "VAZQUEZ LIÑEIRA, PABLO",
+      "equipo": "C.C.D. CURTIS",
+      "goles": 2
+    },
+    {
       "jugador": "SANCHEZ BLANCO, IVAN",
       "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 2
     },
     {
-      "jugador": "SILVA CASAS, BORJA",
-      "equipo": "U.D. NARAHIO",
+      "jugador": "TOJO SANDÁ, UXÍO",
+      "equipo": "PORTAZGO S.D.",
+      "goles": 2
+    },
+    {
+      "jugador": "SOTO MIRANDA, OSCAR",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "goles": 2
+    },
+    {
+      "jugador": "ANEIROS RODRIGUEZ, ANTONIO",
+      "equipo": "CEDEIRA S.D.",
       "goles": 2
     },
     {
@@ -349,21 +369,6 @@
     {
       "jugador": "MAROÑO BOEDO, IVAN",
       "equipo": "CAMPANAL DE LOUREDA F. C.",
-      "goles": 2
-    },
-    {
-      "jugador": "TOJO SANDÁ, UXÍO",
-      "equipo": "PORTAZGO S.D.",
-      "goles": 2
-    },
-    {
-      "jugador": "LANDROVE GOMEZ, PABLO",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "goles": 2
-    },
-    {
-      "jugador": "ANEIROS RODRIGUEZ, ANTONIO",
-      "equipo": "CEDEIRA S.D.",
       "goles": 2
     },
     {
@@ -392,13 +397,13 @@
       "goles": 1
     },
     {
-      "jugador": "PEREZ MACEIRA, IVAN S",
-      "equipo": "SPORTING CAMBRE AS TRAVESAS",
+      "jugador": "FREIRE NUÑEZ, Ivan",
+      "equipo": "C.C.D. CURTIS",
       "goles": 1
     },
     {
-      "jugador": "BOGO VARELA, JAVIER",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "jugador": "PEREZ MACEIRA, IVAN S",
+      "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
     {
@@ -417,6 +422,11 @@
       "goles": 1
     },
     {
+      "jugador": "BOGO VARELA, JAVIER",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 1
+    },
+    {
       "jugador": "ABUIN RODRIGUEZ, GERMAN",
       "equipo": "SPORTING BURGO",
       "goles": 1
@@ -429,11 +439,6 @@
     {
       "jugador": "IGLESIAS GARCIA, PABLO",
       "equipo": "C.D. SIGRAS",
-      "goles": 1
-    },
-    {
-      "jugador": "CASTRO VARELA, IAGO",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "goles": 1
     },
     {
@@ -472,6 +477,11 @@
       "goles": 1
     },
     {
+      "jugador": "CASTRO VARELA, IAGO",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 1
+    },
+    {
       "jugador": "SANCHEZ FERNANDEZ, ROGELIO JESUS",
       "equipo": "XUVENTUDE DORNEDA",
       "goles": 1
@@ -494,11 +504,6 @@
     {
       "jugador": "REY AñON, SERGIO",
       "equipo": "U.D. PAIOSACO H.AÑON",
-      "goles": 1
-    },
-    {
-      "jugador": "LOPEZ BAO, JUAN M",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 1
     },
     {
@@ -547,12 +552,7 @@
       "goles": 1
     },
     {
-      "jugador": "PENA SEIJAS, SERGIO",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
-      "goles": 1
-    },
-    {
-      "jugador": "SANTISO LOPEZ, BORJA",
+      "jugador": "LOPEZ BAO, JUAN M",
       "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 1
     },
@@ -597,23 +597,18 @@
       "goles": 1
     },
     {
-      "jugador": "SABIN BOUZA, CARLOS",
-      "equipo": "U.D. NARAHIO",
-      "goles": 1
-    },
-    {
-      "jugador": "RAMOS RAMOS, JULIAN",
-      "equipo": "U.D. NARAHIO",
-      "goles": 1
-    },
-    {
-      "jugador": "CAMIÑOS PEREZ, DIEGO",
-      "equipo": "C.C.D. CURTIS",
+      "jugador": "PENA SEIJAS, SERGIO",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 1
     },
     {
       "jugador": "DEL RIO RODRIGUEZ, RAMON",
       "equipo": "CEDEIRA S.D.",
+      "goles": 1
+    },
+    {
+      "jugador": "SANTISO LOPEZ, BORJA",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 1
     },
     {
@@ -657,13 +652,13 @@
       "goles": 1
     },
     {
-      "jugador": "SOTO MIRANDA, OSCAR",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "jugador": "SALPURIDO GARCIA, DIEGO",
+      "equipo": "XUVENTUDE DORNEDA",
       "goles": 1
     },
     {
-      "jugador": "SALPURIDO GARCIA, DIEGO",
-      "equipo": "XUVENTUDE DORNEDA",
+      "jugador": "SABIN BOUZA, CARLOS",
+      "equipo": "U.D. NARAHIO",
       "goles": 1
     },
     {
@@ -672,22 +667,17 @@
       "goles": 1
     },
     {
-      "jugador": "SANDE DOPAZO, YAGO",
-      "equipo": "U.D. NARAHIO",
-      "goles": 1
-    },
-    {
       "jugador": "GABIN BELLO, BRUNO",
       "equipo": "OZA DE LOS RÍOS",
       "goles": 1
     },
     {
-      "jugador": "CASTRO FLORIANI, IVAN",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "jugador": "RAMOS RAMOS, JULIAN",
+      "equipo": "U.D. NARAHIO",
       "goles": 1
     },
     {
-      "jugador": "ESPIDO SANCHEZ, PEDRO JOSE",
+      "jugador": "CAMIÑOS PEREZ, DIEGO",
       "equipo": "C.C.D. CURTIS",
       "goles": 1
     },
@@ -719,6 +709,21 @@
     {
       "jugador": "CARRO VAZQUEZ, ALBERTO",
       "equipo": "OZA DE LOS RÍOS",
+      "goles": 1
+    },
+    {
+      "jugador": "SANDE DOPAZO, YAGO",
+      "equipo": "U.D. NARAHIO",
+      "goles": 1
+    },
+    {
+      "jugador": "CASTRO FLORIANI, IVAN",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 1
+    },
+    {
+      "jugador": "ESPIDO SANCHEZ, PEDRO JOSE",
+      "equipo": "C.C.D. CURTIS",
       "goles": 1
     },
     {
