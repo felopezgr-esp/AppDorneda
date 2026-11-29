@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-11-29T16:43:08.246Z",
+  "fechaExtraccion": "2026-11-29T18:18:35.603Z",
   "fuente": "FUTGAL",
   "modoActualizacion": "fast",
   "jornadasObjetivoRapido": [
@@ -21008,7 +21008,7 @@
         }
       ],
       "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-11-29T16:43:08.246Z"
+      "fechaActualizacionRapida": "2026-11-29T18:18:35.603Z"
     },
     {
       "numero": 12,
@@ -23007,10 +23007,10 @@
     }
   ],
   "ultimaActualizacionRapida": {
-    "fecha": "2026-11-29T16:43:08.246Z",
+    "fecha": "2026-11-29T18:18:35.603Z",
     "jornada": 11,
     "partidos": 8,
-    "resultadosLeidos": 1,
+    "resultadosLeidos": 0,
     "actasConsultadas": 0,
     "goleadoresActualizados": false
   },
@@ -23256,6 +23256,6 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-11-29T16:43:12.495Z",
+  "fechaClasificacionOficial": "2026-11-29T18:18:41.400Z",
   "fuenteClasificacionOficial": "FUTGAL"
 }
