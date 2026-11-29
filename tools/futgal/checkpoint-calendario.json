@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-28T21:36:01.689Z",
+  "fecha": "2026-11-29T02:51:53.402Z",
   "metodo": "10E_futgal_fresco_con_checkpoint_solo_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -820,7 +820,13 @@
           "visitante": "LICEO DE MONELOS S.D.",
           "fecha": "28-11-2026",
           "hora": "18:15",
-          "campo": "Municipal Carmen Maseda (O Beco)"
+          "campo": "Municipal Carmen Maseda (O Beco)",
+          "resultado": {
+            "local": 4,
+            "visitante": 2,
+            "texto": "4-2",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          }
         },
         {
           "local": "C.D. SIGRAS",

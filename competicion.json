@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-11-28T21:36:01.684Z",
+  "fechaExtraccion": "2026-11-29T02:51:53.398Z",
   "fuente": "FUTGAL",
   "modoActualizacion": "fast",
   "jornadasObjetivoRapido": [
@@ -20923,7 +20923,12 @@
           "campo": "Municipal Carmen Maseda (O Beco)",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
-          "resultado": null,
+          "resultado": {
+            "local": 4,
+            "visitante": 2,
+            "texto": "4-2",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          },
           "acta": null
         },
         {
@@ -20998,7 +21003,7 @@
         }
       ],
       "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-11-28T21:36:01.684Z"
+      "fechaActualizacionRapida": "2026-11-29T02:51:53.397Z"
     },
     {
       "numero": 12,
@@ -22997,7 +23002,7 @@
     }
   ],
   "ultimaActualizacionRapida": {
-    "fecha": "2026-11-28T21:36:01.684Z",
+    "fecha": "2026-11-29T02:51:53.398Z",
     "jornada": 11,
     "partidos": 8,
     "resultadosLeidos": 1,
@@ -23024,15 +23029,15 @@
       "pos": 2,
       "equipo": "CEDEIRA S.D.",
       "pts": 25,
-      "pj": 10,
-      "g": 7,
+      "pj": 11,
+      "g": 8,
       "e": 1,
       "p": 2,
-      "gf": 26,
-      "gc": 18,
-      "dg": 8,
-      "puntosCalculados": 22,
-      "ajustePuntos": 3,
+      "gf": 30,
+      "gc": 20,
+      "dg": 10,
+      "puntosCalculados": 25,
+      "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
@@ -23159,13 +23164,13 @@
       "pos": 11,
       "equipo": "LICEO DE MONELOS S.D.",
       "pts": 12,
-      "pj": 10,
+      "pj": 11,
       "g": 5,
       "e": 0,
-      "p": 5,
-      "gf": 31,
-      "gc": 24,
-      "dg": 7,
+      "p": 6,
+      "gf": 33,
+      "gc": 28,
+      "dg": 5,
       "puntosCalculados": 15,
       "ajustePuntos": -3,
       "fuente": "FUTGAL_OFICIAL"
@@ -23246,6 +23251,6 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-11-28T21:36:07.047Z",
+  "fechaClasificacionOficial": "2026-11-29T02:51:59.528Z",
   "fuenteClasificacionOficial": "FUTGAL"
 }
