@@ -19,6 +19,14 @@ function clean(s) {
   return String(s || '').replace(/\s+/g, ' ').trim();
 }
 
+// El texto "Última actualización ... - " de FUTGAL no forma parte del equipo.
+function limpiarNombreEquipo(s) {
+  return clean(s).replace(
+    /^(?:última|ultima)\s+actualizaci[oó]n\s+\d{1,2}:\d{2}\s*h(?:\s*\([^)]*\))?\s*[-–—]\s*/i,
+    ''
+  );
+}
+
 function norm(s) {
   return clean(s)
     .normalize('NFD')
@@ -193,7 +201,7 @@ function extraerJornadaDesdeTexto(texto) {
       p--;
     }
 
-    const local = p >= 0 ? lineas[p] : '';
+    const local = p >= 0 ? limpiarNombreEquipo(lineas[p]) : '';
 
     let j = i + 1;
     let hora = null;
@@ -213,7 +221,7 @@ function extraerJornadaDesdeTexto(texto) {
       j++;
     }
 
-    const visitante = lineas[j] || '';
+    const visitante = limpiarNombreEquipo(lineas[j] || '');
     j++;
 
     let campo = null;

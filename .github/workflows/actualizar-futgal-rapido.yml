@@ -33,6 +33,8 @@ jobs:
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Preparar Node
         uses: actions/setup-node@v4
@@ -74,5 +76,10 @@ jobs:
             echo "No hay cambios que publicar."
           else
             git commit -m "Actualizar FUTGAL súper rápido"
-            git push
+            if ! git push; then
+              echo "La rama main cambio durante la ejecucion; reintentando."
+              git fetch origin main
+              git rebase origin/main
+              git push
+            fi
           fi
