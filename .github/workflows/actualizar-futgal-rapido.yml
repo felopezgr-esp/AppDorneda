@@ -53,6 +53,12 @@ jobs:
         working-directory: tools/futgal
         run: npm install --no-audit --no-fund
 
+      # AppDorneda integridad actas v1
+      - name: Sincronizar con último JSON oficial validado
+        run: |
+          node tools/futgal/asegurar-integridad.js base
+          cp competicion.json tools/futgal/competicion.json
+
       - name: Actualizar SOLO jornada de esta semana
         working-directory: tools/futgal
         run: node actualizar-futgal-rapido.js
@@ -63,6 +69,9 @@ jobs:
 
       - name: Preparar competicion.json público
         run: cp tools/futgal/competicion.json ./competicion.json
+
+      - name: Bloquear regresión de actas
+        run: node tools/futgal/asegurar-integridad.js comprobar
 
       - name: Validar salida rápida
         run: node tools/futgal/verificar-salida-github.js
@@ -80,6 +89,7 @@ jobs:
               echo "La rama main cambio durante la ejecucion; reintentando."
               git fetch origin main
               git rebase origin/main
+              node tools/futgal/asegurar-integridad.js comprobar origin/main
               git push
             fi
           fi

@@ -141,11 +141,15 @@ jobs:
           cp tools/futgal/comparacion-goleadores.json ./comparacion-goleadores.json
           cp tools/futgal/goleadores-oficial.json ./goleadores-oficial.json 2>/dev/null || true
 
+      # AppDorneda integridad actas v1
+      - name: Bloquear regresión de actas
+        run: node tools/futgal/asegurar-integridad.js comprobar
+
       - name: Publicar
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add competicion.json clasificacion-oficial.json validacion-competicion.json \
+          git add competicion.json tools/futgal/competicion.json clasificacion-oficial.json validacion-competicion.json \
             diagnostico-cambios-calendario.json comparacion-goleadores.json \
             tools/futgal/checkpoint-actas.json tools/futgal/checkpoint-calendario.json \
             tools/futgal/checkpoint-calendario-parcial.json tools/futgal/comparacion-goleadores.json
@@ -160,6 +164,7 @@ jobs:
               echo "La rama main cambio durante la ejecucion; reintentando."
               git fetch origin main
               git rebase origin/main
+              node tools/futgal/asegurar-integridad.js comprobar origin/main
               git push
             fi
           fi
