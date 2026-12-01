@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-11-30T04:02:41.653Z",
+  "fechaExtraccion": "2026-12-01T13:00:44.328Z",
   "fuente": "FUTGAL",
   "temporada": "2026-2027",
   "competicion": "Veteranos - Primera Galicia",
@@ -23012,7 +23012,7 @@
           "local": "OZA DE LOS RÍOS",
           "visitante": "SAN MARTIÑO S.D.",
           "fecha": "05-12-2026",
-          "hora": null,
+          "hora": "16:30",
           "campo": "O Loureiro (Oza De Los Ríos)",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
@@ -23036,7 +23036,7 @@
           "local": "C.C.D. CURTIS",
           "visitante": "SPORTING BURGO",
           "fecha": "05-12-2026",
-          "hora": null,
+          "hora": "18:45",
           "campo": "Novo ( Curtis )",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
@@ -23060,7 +23060,7 @@
           "local": "SPORTING CAMBRE AS TRAVESAS",
           "visitante": "CAMPANAL DE LOUREDA F. C.",
           "fecha": "05-12-2026",
-          "hora": null,
+          "hora": "16:00",
           "campo": "Dani Mallo (Cambre)",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
@@ -23071,8 +23071,8 @@
           "orden": 6,
           "local": "PORTAZGO S.D.",
           "visitante": "C.D. SIGRAS",
-          "fecha": "05-12-2026",
-          "hora": null,
+          "fecha": "06-12-2026",
+          "hora": "10:00",
           "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
@@ -23096,14 +23096,16 @@
           "local": "XUVENTUDE DORNEDA",
           "visitante": "CEDEIRA S.D.",
           "fecha": "05-12-2026",
-          "hora": null,
+          "hora": "16:00",
           "campo": "Campo de Fútbol A Marola",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
           "acta": null
         }
-      ]
+      ],
+      "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
+      "fechaActualizacionRapida": "2026-12-01T13:00:44.328Z"
     },
     {
       "numero": 13,
@@ -25238,6 +25240,18 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-11-30T04:02:46.698Z",
-  "fuenteClasificacionOficial": "FUTGAL"
+  "fechaClasificacionOficial": "2026-12-01T13:00:49.872Z",
+  "fuenteClasificacionOficial": "FUTGAL",
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    12
+  ],
+  "ultimaActualizacionRapida": {
+    "fecha": "2026-12-01T13:00:44.328Z",
+    "jornada": 12,
+    "partidos": 8,
+    "resultadosLeidos": 0,
+    "actasConsultadas": 0,
+    "goleadoresActualizados": false
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-30T04:02:41.644Z",
+  "fecha": "2026-12-01T13:00:44.335Z",
   "metodo": "10E_futgal_fresco_con_checkpoint_solo_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -876,7 +876,7 @@
           "local": "OZA DE LOS RÍOS",
           "visitante": "SAN MARTIÑO S.D.",
           "fecha": "05-12-2026",
-          "hora": null,
+          "hora": "16:30",
           "campo": "O Loureiro (Oza De Los Ríos)"
         },
         {
@@ -890,7 +890,7 @@
           "local": "C.C.D. CURTIS",
           "visitante": "SPORTING BURGO",
           "fecha": "05-12-2026",
-          "hora": null,
+          "hora": "18:45",
           "campo": "Novo ( Curtis )"
         },
         {
@@ -904,14 +904,14 @@
           "local": "SPORTING CAMBRE AS TRAVESAS",
           "visitante": "CAMPANAL DE LOUREDA F. C.",
           "fecha": "05-12-2026",
-          "hora": null,
+          "hora": "16:00",
           "campo": "Dani Mallo (Cambre)"
         },
         {
           "local": "PORTAZGO S.D.",
           "visitante": "C.D. SIGRAS",
-          "fecha": "05-12-2026",
-          "hora": null,
+          "fecha": "06-12-2026",
+          "hora": "10:00",
           "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo"
         },
         {
@@ -925,7 +925,7 @@
           "local": "XUVENTUDE DORNEDA",
           "visitante": "CEDEIRA S.D.",
           "fecha": "05-12-2026",
-          "hora": null,
+          "hora": "16:00",
           "campo": "Campo de Fútbol A Marola"
         }
       ],
@@ -2175,5 +2175,9 @@
       "origenDatos": "FUTGAL_FRESCO",
       "fechaLecturaFresca": "2026-11-30T04:02:39.439Z"
     }
+  ],
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    12
   ]
 }
