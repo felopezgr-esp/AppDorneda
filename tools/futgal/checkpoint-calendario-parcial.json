@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-01T13:05:10.446Z",
+  "fecha": "2026-12-01T13:09:48.793Z",
   "modo": "10E_fresco_con_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -2173,5 +2173,9 @@
       "origenDatos": "FUTGAL_FRESCO",
       "fechaLecturaFresca": "2026-12-01T13:05:10.446Z"
     }
+  ],
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    12
   ]
 }
