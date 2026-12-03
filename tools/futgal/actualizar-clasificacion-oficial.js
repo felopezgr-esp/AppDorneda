@@ -142,7 +142,7 @@ function detectarPts(rows,calc){
     const maxVal=Math.max(...vals);
     const minVal=Math.min(...vals);
 
-    if(minVal < -20 || maxVal > 60) continue;
+    if(minVal < -20 || maxVal > 95) continue;
     if(maxVal < 10) continue;
     if(!vals.every(Number.isInteger)) continue;
 
@@ -197,10 +197,16 @@ function detectarPts(rows,calc){
     .map(j => Number(j.numero))
     .filter(Number.isFinite);
 
-  const jornadaClasificacion = objetivoRapido ||
-    (jornadasConResultados.length
-      ? Math.max(...jornadasConResultados)
-      : 1);
+  const ultimaJornadaJugada = jornadasConResultados.length
+    ? Math.max(...jornadasConResultados)
+    : 1;
+
+  const objetivoConResultados =
+    objetivoRapido && jornadasConResultados.includes(objetivoRapido)
+      ? objetivoRapido
+      : null;
+
+  const jornadaClasificacion = objetivoConResultados || ultimaJornadaJugada;
 
   console.log('Clasificación oficial solicitada para jornada:', jornadaClasificacion);
 

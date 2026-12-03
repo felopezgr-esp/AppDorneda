@@ -65,10 +65,29 @@ jobs:
 
       - name: Actualizar clasificación oficial FUTGAL
         working-directory: tools/futgal
-        run: node actualizar-clasificacion-oficial.js
+        shell: bash
+        run: |
+          correcto=0
+          for intento in 1 2 3; do
+            echo "Intento clasificacion rapida $intento/3"
+            if node actualizar-clasificacion-oficial.js; then
+              correcto=1
+              break
+            fi
+            echo "FUTGAL no respondio. Reintentando..."
+            sleep $((intento * 2))
+          done
+          if [ "$correcto" -ne 1 ]; then
+            echo "AVISO: se conserva la ultima clasificacion oficial valida."
+            cp ../../clasificacion-oficial.json ./clasificacion-oficial.json 2>/dev/null || true
+          fi
 
-      - name: Preparar competicion.json público
-        run: cp tools/futgal/competicion.json ./competicion.json
+      - name: Preparar JSON público
+        run: |
+          cp tools/futgal/competicion.json ./competicion.json
+          if [ -f tools/futgal/clasificacion-oficial.json ]; then
+            cp tools/futgal/clasificacion-oficial.json ./clasificacion-oficial.json
+          fi
 
       - name: Bloquear regresión de actas
         run: node tools/futgal/asegurar-integridad.js comprobar
@@ -80,7 +99,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add competicion.json             tools/futgal/competicion.json tools/futgal/clasificacion-oficial.json             tools/futgal/checkpoint-calendario.json tools/futgal/checkpoint-calendario-parcial.json
+          git add competicion.json clasificacion-oficial.json \
+            tools/futgal/competicion.json tools/futgal/clasificacion-oficial.json \
+            tools/futgal/checkpoint-calendario.json tools/futgal/checkpoint-calendario-parcial.json
           if git diff --cached --quiet; then
             echo "No hay cambios que publicar."
           else

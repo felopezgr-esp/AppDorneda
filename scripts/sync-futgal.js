@@ -380,7 +380,14 @@ async function runSync() {
     }));
   }
 
-  const scorersMap = {}; // { 'Jugador|Equipo': { jugador, equipo, goles, penaltis, pj } }
+  const normPlayerName = (name) => String(name || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toUpperCase()
+    .replace(/[^A-Z0-9Ñ]+/g, ' ')
+    .trim();
+
+  const scorersMap = {}; // { 'NORM_JUGADOR|EQUIPO': { jugador, equipo, goles, penaltis, partidosSet } }
 
   for (const lm of allPlayedLeagueMatches) {
     try {
@@ -392,24 +399,70 @@ async function runSync() {
         if (actaData.arbitro && !lm.arbitro) lm.arbitro = actaData.arbitro;
         if (actaData.campo && !lm.campo) lm.campo = actaData.campo;
 
+        const localRoster = new Set(
+          [...(actaData.localTitulares || []), ...(actaData.localSuplentes || [])]
+            .map(pl => normPlayerName(pl && (pl.nombre || pl.jugador)))
+            .filter(Boolean)
+        );
+        const visitRoster = new Set(
+          [...(actaData.visitTitulares || []), ...(actaData.visitSuplentes || [])]
+            .map(pl => normPlayerName(pl && (pl.nombre || pl.jugador)))
+            .filter(Boolean)
+        );
+
         // Procesar goles para la tabla de Pichichi / Goleadores de Liga
         if (actaData.allGoles && actaData.allGoles.length > 0) {
+          let prevL = 0;
+          let prevV = 0;
+          const matchId = `J${lm.jornada}|${lm.local}|${lm.visitante}`;
+
           actaData.allGoles.forEach(g => {
-            if (!g.rawScorer) return;
-            // Identificar equipo del goleador si es posible o usar local/visitante
-            const team = lm.dorneda ? (lm.condicionDorneda === 'Local' ? lm.local : lm.visitante) : (lm.local || 'Equipo');
-            const key = `${g.rawScorer}|${team}`;
+            let curL = prevL;
+            let curV = prevV;
+            const progMatch = String(g.scoreProgression || '').match(/(\d+)\s*-\s*(\d+)/);
+            if (progMatch) {
+              curL = parseInt(progMatch[1], 10);
+              curV = parseInt(progMatch[2], 10);
+            }
+
+            if (!g.rawScorer || g.propiaPuerta) {
+              prevL = curL;
+              prevV = curV;
+              return;
+            }
+
+            const scorerKey = normPlayerName(g.rawScorer);
+            const inLocal = localRoster.has(scorerKey);
+            const inVisit = visitRoster.has(scorerKey);
+            let team;
+            if (inLocal && !inVisit) {
+              team = lm.local;
+            } else if (inVisit && !inLocal) {
+              team = lm.visitante;
+            } else if (curL > prevL && curV === prevV) {
+              team = lm.local;
+            } else if (curV > prevV && curL === prevL) {
+              team = lm.visitante;
+            } else {
+              team = lm.local || 'Equipo';
+            }
+
+            prevL = curL;
+            prevV = curV;
+
+            const key = `${scorerKey}|${team}`;
             if (!scorersMap[key]) {
               scorersMap[key] = {
                 jugador: g.rawScorer,
                 equipo: team,
                 goles: 0,
                 penaltis: 0,
-                pj: 1
+                partidosSet: new Set()
               };
             }
             scorersMap[key].goles += 1;
             if (g.penalti) scorersMap[key].penaltis += 1;
+            scorersMap[key].partidosSet.add(matchId);
           });
         }
       }
@@ -420,10 +473,15 @@ async function runSync() {
   }
 
   // Convertir mapa de goleadores a lista ordenada
-  const leagueScorersList = Object.values(scorersMap).sort((a, b) => {
-    if (b.goles !== a.goles) return b.goles - a.goles;
-    return a.jugador.localeCompare(b.jugador);
-  });
+  const leagueScorersList = Object.values(scorersMap)
+    .map(({ partidosSet, ...rest }) => ({
+      ...rest,
+      pj: partidosSet.size
+    }))
+    .sort((a, b) => {
+      if (b.goles !== a.goles) return b.goles - a.goles;
+      return a.jugador.localeCompare(b.jugador);
+    });
 
   if (leagueScorersList.length > 0) {
     console.log(`  ✓ Tabla de Goleadores (Pichichi) compilada: ${leagueScorersList.length} goleadores.`);

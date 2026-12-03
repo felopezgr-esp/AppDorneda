@@ -12733,6 +12733,7 @@ function closeMobileSidebar(){
 
 function showSection(name, skipHashUpdate, skipScroll){
   currentSection = name;
+  window.currentSection = name;
   try {
     localStorage.setItem('dorneda_active_section', name);
     if(!skipHashUpdate && window.location.hash !== '#' + name){
@@ -13535,7 +13536,7 @@ function renderDashboardStats(){
     gc: filtered.reduce((sum,p)=>sum+(parseInt(p.gc)||0),0)
   };
 
-  var compLabel = dashCompFilter === 'Liga' ? 'Liga (0/30 J)' : (dashCompFilter === 'Pretemporada' ? 'Pretemporada' : (dashCompFilter === 'Copa' ? 'Copa' : 'General'));
+  var compLabel = dashCompFilter === 'Liga' ? ('Liga (' + s.total + '/30 J)') : (dashCompFilter === 'Pretemporada' ? 'Pretemporada' : (dashCompFilter === 'Copa' ? 'Copa' : 'General'));
 
   var el = document.getElementById('dashStats');
   if(!el) return;

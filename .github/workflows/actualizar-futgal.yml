@@ -149,7 +149,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add competicion.json tools/futgal/competicion.json clasificacion-oficial.json validacion-competicion.json \
+          git add competicion.json tools/futgal/competicion.json clasificacion-oficial.json tools/futgal/clasificacion-oficial.json validacion-competicion.json \
             diagnostico-cambios-calendario.json comparacion-goleadores.json \
             tools/futgal/checkpoint-actas.json tools/futgal/checkpoint-calendario.json \
             tools/futgal/checkpoint-calendario-parcial.json tools/futgal/comparacion-goleadores.json

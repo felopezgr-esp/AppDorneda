@@ -246,11 +246,40 @@
     } catch (e) {}
 
     try {
+      if (typeof window.renderClasificacion === 'function') {
+        window.renderClasificacion();
+      }
+    } catch (e) {
+      console.warn('No se pudo refrescar Clasificación:', e);
+    }
+
+    try {
+      if (typeof window.renderLigaGoleadoresView === 'function') {
+        window.renderLigaGoleadoresView();
+      }
+    } catch (e) {
+      console.warn('No se pudo refrescar Goleadores de Liga:', e);
+    }
+
+    try {
       if (typeof window.renderLigaResultadosView === 'function') {
         window.renderLigaResultadosView();
       }
     } catch (e) {
       console.warn('No se pudo refrescar Resultados y Búsqueda:', e);
+    }
+
+    try {
+      if (
+        typeof window.renderSection === 'function' &&
+        typeof window.currentSection === 'string' &&
+        window.currentSection &&
+        window.currentSection !== 'economia'
+      ) {
+        window.renderSection(window.currentSection);
+      }
+    } catch (e) {
+      console.warn('No se pudo refrescar la sección activa:', e);
     }
   }
 
