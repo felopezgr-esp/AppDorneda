@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-01T13:13:46.907Z",
+  "fecha": "2026-12-05T20:46:28.933Z",
   "arquitectura": "datos_frescos_dos_fases_checkpoint_solo_respaldo",
   "metodoArranque": "checkpoint_local_sin_arranque_futgal",
   "metodoRecorrido": "10E_fresco_url_directa_aislada_con_fallback_a_checkpoint",
@@ -7,8 +7,8 @@
   "jornadasIntegradas": 30,
   "partidosEsperados": 240,
   "partidosIntegrados": 240,
-  "actasDetectadas": 88,
-  "actasIntegradas": 88,
+  "actasDetectadas": 93,
+  "actasIntegradas": 93,
   "actasPendientes": [],
   "jornadasConFallback": [],
   "cambiosCalendarioDetectados": 0,
@@ -96,8 +96,8 @@
       "jornada": 12,
       "correcto": true,
       "errores": [],
-      "actasDetectadas": 0,
-      "actasIntegradas": 0
+      "actasDetectadas": 5,
+      "actasIntegradas": 5
     },
     {
       "jornada": 13,

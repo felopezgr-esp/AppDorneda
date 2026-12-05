@@ -1,18 +1,18 @@
 {
-  "fecha": "2026-12-01T13:14:06.205Z",
+  "fecha": "2026-12-05T20:46:38.757Z",
   "fuenteOficial": "FUTGAL",
   "fuenteLocal": "ACTAS_FUTGAL",
-  "totalFutgal": 145,
-  "totalActas": 145,
-  "coincidencias": 145,
+  "totalFutgal": 149,
+  "totalActas": 149,
+  "coincidencias": 149,
   "diferencias": 0,
   "filas": [
     {
       "jugador": "FERRO ROZAS, GONZALO",
       "equipoFutgal": "SADA F.C. A NOSA VIÑA",
       "equipoActas": "SADA F.C. A NOSA VIÑA",
-      "golesFutgal": 19,
-      "golesActas": 19,
+      "golesFutgal": 20,
+      "golesActas": 20,
       "diferencia": 0,
       "coincide": true,
       "soloFutgal": false,
@@ -22,6 +22,17 @@
       "jugador": "HERMIDA IGLESIAS, RAUL",
       "equipoFutgal": "U.D. NARAHIO",
       "equipoActas": "U.D. NARAHIO",
+      "golesFutgal": 12,
+      "golesActas": 12,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "MARTINEZ VARELA, ANGEL",
+      "equipoFutgal": "U.D. PAIOSACO H.AÑON",
+      "equipoActas": "U.D. PAIOSACO H.AÑON",
       "golesFutgal": 12,
       "golesActas": 12,
       "diferencia": 0,
@@ -63,9 +74,9 @@
       "soloActas": false
     },
     {
-      "jugador": "MARTINEZ VARELA, ANGEL",
-      "equipoFutgal": "U.D. PAIOSACO H.AÑON",
-      "equipoActas": "U.D. PAIOSACO H.AÑON",
+      "jugador": "SEGADE FANDIÑO, IVAN",
+      "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
       "golesFutgal": 8,
       "golesActas": 8,
       "diferencia": 0,
@@ -74,11 +85,11 @@
       "soloActas": false
     },
     {
-      "jugador": "SEGADE FANDIÑO, IVAN",
-      "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "golesFutgal": 8,
-      "golesActas": 8,
+      "jugador": "FREIRE LESTA, CESAR",
+      "equipoFutgal": "SADA F.C. A NOSA VIÑA",
+      "equipoActas": "SADA F.C. A NOSA VIÑA",
+      "golesFutgal": 7,
+      "golesActas": 7,
       "diferencia": 0,
       "coincide": true,
       "soloFutgal": false,
@@ -129,17 +140,6 @@
       "soloActas": false
     },
     {
-      "jugador": "FREIRE LESTA, CESAR",
-      "equipoFutgal": "SADA F.C. A NOSA VIÑA",
-      "equipoActas": "SADA F.C. A NOSA VIÑA",
-      "golesFutgal": 6,
-      "golesActas": 6,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
       "jugador": "FREIRE VAZQUEZ, JOSE L",
       "equipoFutgal": "BETANZOS NORTE",
       "equipoActas": "BETANZOS NORTE",
@@ -151,9 +151,31 @@
       "soloActas": false
     },
     {
+      "jugador": "LENDOIRO AGILDA, HECTOR",
+      "equipoFutgal": "OZA DE LOS RÍOS",
+      "equipoActas": "OZA DE LOS RÍOS",
+      "golesFutgal": 6,
+      "golesActas": 6,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "LOMBA MATA, FELIX",
       "equipoFutgal": "SAN MARTIÑO S.D.",
       "equipoActas": "SAN MARTIÑO S.D.",
+      "golesFutgal": 6,
+      "golesActas": 6,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "MEILAN SEOANE, IVAN",
+      "equipoFutgal": "XUVENTUDE DORNEDA",
+      "equipoActas": "XUVENTUDE DORNEDA",
       "golesFutgal": 6,
       "golesActas": 6,
       "diferencia": 0,
@@ -184,31 +206,20 @@
       "soloActas": false
     },
     {
+      "jugador": "REY CRIBEIRO, MATEO",
+      "equipoFutgal": "CEDEIRA S.D.",
+      "equipoActas": "CEDEIRA S.D.",
+      "golesFutgal": 6,
+      "golesActas": 6,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "ALONSO AÑON, JAVIER",
       "equipoFutgal": "U.D. PAIOSACO H.AÑON",
       "equipoActas": "U.D. PAIOSACO H.AÑON",
-      "golesFutgal": 5,
-      "golesActas": 5,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "LENDOIRO AGILDA, HECTOR",
-      "equipoFutgal": "OZA DE LOS RÍOS",
-      "equipoActas": "OZA DE LOS RÍOS",
-      "golesFutgal": 5,
-      "golesActas": 5,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "MEILAN SEOANE, IVAN",
-      "equipoFutgal": "XUVENTUDE DORNEDA",
-      "equipoActas": "XUVENTUDE DORNEDA",
       "golesFutgal": 5,
       "golesActas": 5,
       "diferencia": 0,
@@ -231,17 +242,6 @@
       "jugador": "PENA GOMEZ, JOSE",
       "equipoFutgal": "U.D. NARAHIO",
       "equipoActas": "U.D. NARAHIO",
-      "golesFutgal": 5,
-      "golesActas": 5,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "REY CRIBEIRO, MATEO",
-      "equipoFutgal": "CEDEIRA S.D.",
-      "equipoActas": "CEDEIRA S.D.",
       "golesFutgal": 5,
       "golesActas": 5,
       "diferencia": 0,
@@ -415,6 +415,17 @@
       "soloActas": false
     },
     {
+      "jugador": "CARRO VAZQUEZ, ALBERTO",
+      "equipoFutgal": "OZA DE LOS RÍOS",
+      "equipoActas": "OZA DE LOS RÍOS",
+      "golesFutgal": 3,
+      "golesActas": 3,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "CASAS VARELA, MARCOS M",
       "equipoFutgal": "SAN MARTIÑO S.D.",
       "equipoActas": "SAN MARTIÑO S.D.",
@@ -558,6 +569,17 @@
       "soloActas": false
     },
     {
+      "jugador": "SANCHEZ BLANCO, IVAN",
+      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
+      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
+      "golesFutgal": 3,
+      "golesActas": 3,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "SAR VARELA, JORGE",
       "equipoFutgal": "C.D. SIGRAS",
       "equipoActas": "C.D. SIGRAS",
@@ -679,7 +701,29 @@
       "soloActas": false
     },
     {
+      "jugador": "MARTINEZ VAZQUEZ, ALFONSO",
+      "equipoFutgal": "SADA F.C. A NOSA VIÑA",
+      "equipoActas": "SADA F.C. A NOSA VIÑA",
+      "golesFutgal": 2,
+      "golesActas": 2,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "MASEDA ALVAREZ, PABLO",
+      "equipoFutgal": "CEDEIRA S.D.",
+      "equipoActas": "CEDEIRA S.D.",
+      "golesFutgal": 2,
+      "golesActas": 2,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "NUÑEZ GONZALEZ, JAVIER",
       "equipoFutgal": "CEDEIRA S.D.",
       "equipoActas": "CEDEIRA S.D.",
       "golesFutgal": 2,
@@ -704,6 +748,17 @@
       "jugador": "RAMOS BOTANA, DANIEL",
       "equipoFutgal": "C.D. SIGRAS",
       "equipoActas": "C.D. SIGRAS",
+      "golesFutgal": 2,
+      "golesActas": 2,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "REI LACACI, MARIO",
+      "equipoFutgal": "XUVENTUDE DORNEDA",
+      "equipoActas": "XUVENTUDE DORNEDA",
       "golesFutgal": 2,
       "golesActas": 2,
       "diferencia": 0,
@@ -737,17 +792,6 @@
       "jugador": "ROJO ALONSO, DIEGO",
       "equipoFutgal": "C.D. SIGRAS",
       "equipoActas": "C.D. SIGRAS",
-      "golesFutgal": 2,
-      "golesActas": 2,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "SANCHEZ BLANCO, IVAN",
-      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
-      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
       "golesFutgal": 2,
       "golesActas": 2,
       "diferencia": 0,
@@ -899,6 +943,17 @@
       "soloActas": false
     },
     {
+      "jugador": "BLANCO VARELA, SERGIO",
+      "equipoFutgal": "XUVENTUDE DORNEDA",
+      "equipoActas": "XUVENTUDE DORNEDA",
+      "golesFutgal": 1,
+      "golesActas": 1,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "BOGO VARELA, JAVIER",
       "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
       "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
@@ -924,17 +979,6 @@
       "jugador": "CAMIÑOS PEREZ, DIEGO",
       "equipoFutgal": "C.C.D. CURTIS",
       "equipoActas": "C.C.D. CURTIS",
-      "golesFutgal": 1,
-      "golesActas": 1,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "CARRO VAZQUEZ, ALBERTO",
-      "equipoFutgal": "OZA DE LOS RÍOS",
-      "equipoActas": "OZA DE LOS RÍOS",
       "golesFutgal": 1,
       "golesActas": 1,
       "diferencia": 0,
@@ -1262,17 +1306,6 @@
       "soloActas": false
     },
     {
-      "jugador": "NUÑEZ GONZALEZ, JAVIER",
-      "equipoFutgal": "CEDEIRA S.D.",
-      "equipoActas": "CEDEIRA S.D.",
-      "golesFutgal": 1,
-      "golesActas": 1,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
       "jugador": "NUÑEZ PRIETO, DAVID",
       "equipoFutgal": "SPORTING BURGO",
       "equipoActas": "SPORTING BURGO",
@@ -1394,17 +1427,6 @@
       "soloActas": false
     },
     {
-      "jugador": "REI LACACI, MARIO",
-      "equipoFutgal": "XUVENTUDE DORNEDA",
-      "equipoActas": "XUVENTUDE DORNEDA",
-      "golesFutgal": 1,
-      "golesActas": 1,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
       "jugador": "REY AñON, SERGIO",
       "equipoFutgal": "U.D. PAIOSACO H.AÑON",
       "equipoActas": "U.D. PAIOSACO H.AÑON",
@@ -1441,6 +1463,17 @@
       "jugador": "ROJAS CEBALLOS, RICHARD ALEJANDRO",
       "equipoFutgal": "CEDEIRA S.D.",
       "equipoActas": "CEDEIRA S.D.",
+      "golesFutgal": 1,
+      "golesActas": 1,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "RUMBO BOEDO, CARLOS",
+      "equipoFutgal": "SAN MARTIÑO S.D.",
+      "equipoActas": "SAN MARTIÑO S.D.",
       "golesFutgal": 1,
       "golesActas": 1,
       "diferencia": 0,
@@ -1595,6 +1628,17 @@
       "jugador": "VEGA PEREZ, BORJA",
       "equipoFutgal": "C.C.D. CURTIS",
       "equipoActas": "C.C.D. CURTIS",
+      "golesFutgal": 1,
+      "golesActas": 1,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "VILELA PEREZ, JUAN",
+      "equipoFutgal": "CEDEIRA S.D.",
+      "equipoActas": "CEDEIRA S.D.",
       "golesFutgal": 1,
       "golesActas": 1,
       "diferencia": 0,
