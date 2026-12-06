@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-12-05T21:45:25.970Z",
+  "fechaExtraccion": "2026-12-06T16:49:11.822Z",
   "fuente": "FUTGAL",
   "temporada": "2026-2027",
   "competicion": "Veteranos - Primera Galicia",
@@ -23213,7 +23213,7 @@
             "local": 3,
             "visitante": 3,
             "texto": "3-3",
-            "fuente": "secuencia_goles_validada"
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
           },
           "acta": {
             "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478303&cod_acta=1478303",
@@ -24294,12 +24294,17 @@
           "campo": "Campo de Fútbol Universidad Laboral",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
-          "resultado": null,
+          "resultado": {
+            "local": 0,
+            "visitante": 2,
+            "texto": "0-2",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          },
           "acta": null
         }
       ],
       "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-12-05T21:45:25.970Z"
+      "fechaActualizacionRapida": "2026-12-06T16:49:11.822Z"
     },
     {
       "numero": 13,
@@ -26225,6 +26230,21 @@
     },
     {
       "pos": 3,
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "pts": 24,
+      "pj": 11,
+      "g": 7,
+      "e": 2,
+      "p": 2,
+      "gf": 36,
+      "gc": 18,
+      "dg": 18,
+      "puntosCalculados": 23,
+      "ajustePuntos": 1,
+      "fuente": "FUTGAL_OFICIAL"
+    },
+    {
+      "pos": 4,
       "equipo": "U.D. PAIOSACO H.AÑON",
       "pts": 24,
       "pj": 12,
@@ -26239,22 +26259,37 @@
       "fuente": "FUTGAL_OFICIAL"
     },
     {
-      "pos": 4,
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "pts": 23,
-      "pj": 11,
-      "g": 7,
-      "e": 2,
-      "p": 2,
-      "gf": 36,
-      "gc": 18,
-      "dg": 18,
-      "puntosCalculados": 23,
+      "pos": 5,
+      "equipo": "BETANZOS NORTE",
+      "pts": 24,
+      "pj": 12,
+      "g": 8,
+      "e": 0,
+      "p": 4,
+      "gf": 30,
+      "gc": 19,
+      "dg": 11,
+      "puntosCalculados": 24,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
-      "pos": 5,
+      "pos": 6,
+      "equipo": "U.D. NARAHIO",
+      "pts": 22,
+      "pj": 11,
+      "g": 6,
+      "e": 3,
+      "p": 2,
+      "gf": 28,
+      "gc": 13,
+      "dg": 15,
+      "puntosCalculados": 21,
+      "ajustePuntos": 1,
+      "fuente": "FUTGAL_OFICIAL"
+    },
+    {
+      "pos": 7,
       "equipo": "XUVENTUDE DORNEDA",
       "pts": 22,
       "pj": 12,
@@ -26265,36 +26300,6 @@
       "gc": 31,
       "dg": -2,
       "puntosCalculados": 22,
-      "ajustePuntos": 0,
-      "fuente": "FUTGAL_OFICIAL"
-    },
-    {
-      "pos": 6,
-      "equipo": "BETANZOS NORTE",
-      "pts": 21,
-      "pj": 11,
-      "g": 7,
-      "e": 0,
-      "p": 4,
-      "gf": 28,
-      "gc": 19,
-      "dg": 9,
-      "puntosCalculados": 21,
-      "ajustePuntos": 0,
-      "fuente": "FUTGAL_OFICIAL"
-    },
-    {
-      "pos": 7,
-      "equipo": "U.D. NARAHIO",
-      "pts": 21,
-      "pj": 11,
-      "g": 6,
-      "e": 3,
-      "p": 2,
-      "gf": 28,
-      "gc": 13,
-      "dg": 15,
-      "puntosCalculados": 21,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
@@ -26347,13 +26352,13 @@
       "pos": 11,
       "equipo": "LICEO DE MONELOS S.D.",
       "pts": 12,
-      "pj": 11,
+      "pj": 12,
       "g": 5,
       "e": 0,
-      "p": 6,
+      "p": 7,
       "gf": 33,
-      "gc": 28,
-      "dg": 5,
+      "gc": 30,
+      "dg": 3,
       "puntosCalculados": 15,
       "ajustePuntos": -3,
       "fuente": "FUTGAL_OFICIAL"
@@ -26391,7 +26396,7 @@
     {
       "pos": 14,
       "equipo": "PORTAZGO S.D.",
-      "pts": 7,
+      "pts": 10,
       "pj": 11,
       "g": 2,
       "e": 1,
@@ -26400,7 +26405,7 @@
       "gc": 32,
       "dg": -14,
       "puntosCalculados": 7,
-      "ajustePuntos": 0,
+      "ajustePuntos": 3,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
@@ -26434,17 +26439,17 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-12-05T21:45:31.034Z",
+  "fechaClasificacionOficial": "2026-12-06T16:49:16.051Z",
   "fuenteClasificacionOficial": "FUTGAL",
   "modoActualizacion": "fast",
   "jornadasObjetivoRapido": [
     12
   ],
   "ultimaActualizacionRapida": {
-    "fecha": "2026-12-05T21:45:25.970Z",
+    "fecha": "2026-12-06T16:49:11.822Z",
     "jornada": 12,
     "partidos": 8,
-    "resultadosLeidos": 0,
+    "resultadosLeidos": 2,
     "actasConsultadas": 0,
     "goleadoresActualizados": false
   }

@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-05T21:45:25.976Z",
+  "fecha": "2026-12-06T16:49:11.827Z",
   "metodo": "10E_futgal_fresco_con_checkpoint_solo_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -884,7 +884,13 @@
           "visitante": "CEDEIRA S.D.",
           "fecha": "05-12-2026",
           "hora": "16:00",
-          "campo": "Campo de Fútbol A Marola"
+          "campo": "Campo de Fútbol A Marola",
+          "resultado": {
+            "local": 3,
+            "visitante": 3,
+            "texto": "3-3",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          }
         },
         {
           "local": "OZA DE LOS RÍOS",
@@ -926,7 +932,13 @@
           "visitante": "BETANZOS NORTE",
           "fecha": "06-12-2026",
           "hora": "12:00",
-          "campo": "Campo de Fútbol Universidad Laboral"
+          "campo": "Campo de Fútbol Universidad Laboral",
+          "resultado": {
+            "local": 0,
+            "visitante": 2,
+            "texto": "0-2",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          }
         }
       ],
       "actaUrls": [
