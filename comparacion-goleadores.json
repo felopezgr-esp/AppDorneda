@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-05T20:46:38.757Z",
+  "fecha": "2026-12-07T04:07:44.300Z",
   "fuenteOficial": "FUTGAL",
   "fuenteLocal": "ACTAS_FUTGAL",
-  "totalFutgal": 149,
-  "totalActas": 149,
-  "coincidencias": 149,
+  "totalFutgal": 152,
+  "totalActas": 152,
+  "coincidencias": 152,
   "diferencias": 0,
   "filas": [
     {
@@ -558,6 +558,17 @@
       "soloActas": false
     },
     {
+      "jugador": "RAMOS BOTANA, DANIEL",
+      "equipoFutgal": "C.D. SIGRAS",
+      "equipoActas": "C.D. SIGRAS",
+      "golesFutgal": 3,
+      "golesActas": 3,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "RIOS MIRANDA, NOEL",
       "equipoFutgal": "C.D. SIGRAS",
       "equipoActas": "C.D. SIGRAS",
@@ -572,6 +583,17 @@
       "jugador": "SANCHEZ BLANCO, IVAN",
       "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
       "equipoActas": "CAMPANAL DE LOUREDA F. C.",
+      "golesFutgal": 3,
+      "golesActas": 3,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "SANCHEZ GOMEZ, DIEGO",
+      "equipoFutgal": "C.D. SIGRAS",
+      "equipoActas": "C.D. SIGRAS",
       "golesFutgal": 3,
       "golesActas": 3,
       "diferencia": 0,
@@ -745,9 +767,9 @@
       "soloActas": false
     },
     {
-      "jugador": "RAMOS BOTANA, DANIEL",
-      "equipoFutgal": "C.D. SIGRAS",
-      "equipoActas": "C.D. SIGRAS",
+      "jugador": "PAREDES CARRO, MARTIN",
+      "equipoFutgal": "BETANZOS NORTE",
+      "equipoActas": "BETANZOS NORTE",
       "golesFutgal": 2,
       "golesActas": 2,
       "diferencia": 0,
@@ -790,17 +812,6 @@
     },
     {
       "jugador": "ROJO ALONSO, DIEGO",
-      "equipoFutgal": "C.D. SIGRAS",
-      "equipoActas": "C.D. SIGRAS",
-      "golesFutgal": 2,
-      "golesActas": 2,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "SANCHEZ GOMEZ, DIEGO",
       "equipoFutgal": "C.D. SIGRAS",
       "equipoActas": "C.D. SIGRAS",
       "golesFutgal": 2,
@@ -979,6 +990,17 @@
       "jugador": "CAMIÑOS PEREZ, DIEGO",
       "equipoFutgal": "C.C.D. CURTIS",
       "equipoActas": "C.C.D. CURTIS",
+      "golesFutgal": 1,
+      "golesActas": 1,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "CANCELO MARTINEZ, MARCOS",
+      "equipoFutgal": "PORTAZGO S.D.",
+      "equipoActas": "PORTAZGO S.D.",
       "golesFutgal": 1,
       "golesActas": 1,
       "diferencia": 0,
@@ -1185,6 +1207,17 @@
       "soloActas": false
     },
     {
+      "jugador": "GRILLO SUAREZ, GONZALO M",
+      "equipoFutgal": "PORTAZGO S.D.",
+      "equipoActas": "PORTAZGO S.D.",
+      "golesFutgal": 1,
+      "golesActas": 1,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "IGLESIAS GARCIA, PABLO",
       "equipoFutgal": "C.D. SIGRAS",
       "equipoActas": "C.D. SIGRAS",
@@ -1309,17 +1342,6 @@
       "jugador": "NUÑEZ PRIETO, DAVID",
       "equipoFutgal": "SPORTING BURGO",
       "equipoActas": "SPORTING BURGO",
-      "golesFutgal": 1,
-      "golesActas": 1,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "PAREDES CARRO, MARTIN",
-      "equipoFutgal": "BETANZOS NORTE",
-      "equipoActas": "BETANZOS NORTE",
       "golesFutgal": 1,
       "golesActas": 1,
       "diferencia": 0,
@@ -1518,6 +1540,17 @@
       "jugador": "SALPURIDO GARCIA, DIEGO",
       "equipoFutgal": "XUVENTUDE DORNEDA",
       "equipoActas": "XUVENTUDE DORNEDA",
+      "golesFutgal": 1,
+      "golesActas": 1,
+      "diferencia": 0,
+      "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "SANCHES NETO, ELIAS",
+      "equipoFutgal": "PORTAZGO S.D.",
+      "equipoActas": "PORTAZGO S.D.",
       "golesFutgal": 1,
       "golesActas": 1,
       "diferencia": 0,
