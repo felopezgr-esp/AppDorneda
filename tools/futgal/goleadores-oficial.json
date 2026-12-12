@@ -1,20 +1,30 @@
 {
-  "fecha": "2026-12-12T17:28:53.236Z",
+  "fecha": "2026-12-12T21:24:49.479Z",
   "fuente": "FUTGAL",
   "competicion": "Veteranos - Primera Galicia",
   "grupo": "A Coruña | 1ª División Veteranos",
   "url": "https://www.futgal.es/pnfg/NPcd/NFG_CMP_Goleadores?cod_primaria=1000120&CodJornada=11&codcompeticion=26991153&codtemporada=22&codgrupo=28251751&cod_agrupacion=1",
-  "total": 152,
+  "total": 156,
   "goleadores": [
     {
       "jugador": "FERRO ROZAS, GONZALO",
       "equipo": "SADA F.C. A NOSA VIÑA",
-      "goles": 20
+      "goles": 21
+    },
+    {
+      "jugador": "CASTRO MARTINEZ, OSCAR",
+      "equipo": "BETANZOS NORTE",
+      "goles": 15
     },
     {
       "jugador": "MARTINEZ VARELA, ANGEL",
       "equipo": "U.D. PAIOSACO H.AÑON",
-      "goles": 12
+      "goles": 14
+    },
+    {
+      "jugador": "FERNANDEZ GARCIA, SENAR A",
+      "equipo": "SPORTING BURGO",
+      "goles": 13
     },
     {
       "jugador": "HERMIDA IGLESIAS, RAUL",
@@ -24,21 +34,21 @@
     {
       "jugador": "CALVO LOPEZ, DANIEL",
       "equipo": "U.D. PAIOSACO H.AÑON",
-      "goles": 11
-    },
-    {
-      "jugador": "FERNANDEZ GARCIA, SENAR A",
-      "equipo": "SPORTING BURGO",
-      "goles": 10
-    },
-    {
-      "jugador": "CASTRO MARTINEZ, OSCAR",
-      "equipo": "BETANZOS NORTE",
-      "goles": 10
+      "goles": 12
     },
     {
       "jugador": "SEGADE FANDIÑO, IVAN",
       "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 8
+    },
+    {
+      "jugador": "PISOS SOMESO, BRUNO",
+      "equipo": "LICEO DE MONELOS S.D.",
+      "goles": 8
+    },
+    {
+      "jugador": "ROCHA GESTAL, GONZALO",
+      "equipo": "LICEO DE MONELOS S.D.",
       "goles": 8
     },
     {
@@ -52,23 +62,13 @@
       "goles": 7
     },
     {
-      "jugador": "ROCHA GESTAL, GONZALO",
-      "equipo": "LICEO DE MONELOS S.D.",
-      "goles": 7
-    },
-    {
-      "jugador": "MEILAN SEOANE, IVAN",
+      "jugador": "AGUADO PERNAS, JOSE L",
       "equipo": "XUVENTUDE DORNEDA",
-      "goles": 6
+      "goles": 7
     },
     {
       "jugador": "BARDELLINI MOSCOSO, JAVIER FRANCISCO",
       "equipo": "BETANZOS NORTE",
-      "goles": 6
-    },
-    {
-      "jugador": "PISOS SOMESO, DANIEL",
-      "equipo": "LICEO DE MONELOS S.D.",
       "goles": 6
     },
     {
@@ -77,8 +77,13 @@
       "goles": 6
     },
     {
-      "jugador": "LENDOIRO AGILDA, HECTOR",
-      "equipo": "OZA DE LOS RÍOS",
+      "jugador": "MEILAN SEOANE, IVAN",
+      "equipo": "XUVENTUDE DORNEDA",
+      "goles": 6
+    },
+    {
+      "jugador": "PISOS SOMESO, DANIEL",
+      "equipo": "LICEO DE MONELOS S.D.",
       "goles": 6
     },
     {
@@ -87,13 +92,8 @@
       "goles": 6
     },
     {
-      "jugador": "PISOS SOMESO, BRUNO",
-      "equipo": "LICEO DE MONELOS S.D.",
-      "goles": 6
-    },
-    {
-      "jugador": "AGUADO PERNAS, JOSE L",
-      "equipo": "XUVENTUDE DORNEDA",
+      "jugador": "LENDOIRO AGILDA, HECTOR",
+      "equipo": "OZA DE LOS RÍOS",
       "goles": 6
     },
     {
@@ -103,6 +103,16 @@
     },
     {
       "jugador": "MOURIZ DOPICO, BRUNO",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 5
+    },
+    {
+      "jugador": "GONZALEZ COTO, MANUEL",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 5
+    },
+    {
+      "jugador": "FERNANDEZ PEREZ, ADRIAN M",
       "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "goles": 5
     },
@@ -142,16 +152,6 @@
       "goles": 4
     },
     {
-      "jugador": "GONZALEZ COTO, MANUEL",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "goles": 4
-    },
-    {
-      "jugador": "FERNANDEZ PEREZ, ADRIAN M",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "goles": 4
-    },
-    {
       "jugador": "GRAÑA PITA, PABLO",
       "equipo": "SADA F.C. A NOSA VIÑA",
       "goles": 4
@@ -167,13 +167,23 @@
       "goles": 4
     },
     {
-      "jugador": "VARELA BERTOA, RUBEN",
-      "equipo": "U.D. PAIOSACO H.AÑON",
+      "jugador": "RAMOS BOTANA, DANIEL",
+      "equipo": "C.D. SIGRAS",
+      "goles": 4
+    },
+    {
+      "jugador": "SAR VARELA, JORGE",
+      "equipo": "C.D. SIGRAS",
       "goles": 4
     },
     {
       "jugador": "DA SILVA ALVES, JONATHAN LOIS",
       "equipo": "PORTAZGO S.D.",
+      "goles": 4
+    },
+    {
+      "jugador": "VARELA BERTOA, RUBEN",
+      "equipo": "U.D. PAIOSACO H.AÑON",
       "goles": 4
     },
     {
@@ -207,18 +217,13 @@
       "goles": 3
     },
     {
-      "jugador": "BARRAL TABOAS, MARCOS",
-      "equipo": "SPORTING BURGO",
-      "goles": 3
-    },
-    {
       "jugador": "PORTO CAMBLOR, PABLO",
       "equipo": "PORTAZGO S.D.",
       "goles": 3
     },
     {
-      "jugador": "PARIS LABANDEIRA, DAMIAN",
-      "equipo": "SADA F.C. A NOSA VIÑA",
+      "jugador": "BARRAL TABOAS, MARCOS",
+      "equipo": "SPORTING BURGO",
       "goles": 3
     },
     {
@@ -227,18 +232,8 @@
       "goles": 3
     },
     {
-      "jugador": "RAMOS BOTANA, DANIEL",
-      "equipo": "C.D. SIGRAS",
-      "goles": 3
-    },
-    {
       "jugador": "COLLAZO PORTEIRO, OSCAR",
       "equipo": "LICEO DE MONELOS S.D.",
-      "goles": 3
-    },
-    {
-      "jugador": "RIOS MIRANDA, NOEL",
-      "equipo": "C.D. SIGRAS",
       "goles": 3
     },
     {
@@ -247,13 +242,23 @@
       "goles": 3
     },
     {
-      "jugador": "SAR VARELA, JORGE",
+      "jugador": "PARIS LABANDEIRA, DAMIAN",
+      "equipo": "SADA F.C. A NOSA VIÑA",
+      "goles": 3
+    },
+    {
+      "jugador": "RIOS MIRANDA, NOEL",
       "equipo": "C.D. SIGRAS",
       "goles": 3
     },
     {
       "jugador": "SANCHEZ BLANCO, IVAN",
       "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "goles": 3
+    },
+    {
+      "jugador": "VAZQUEZ LIÑEIRA, PABLO",
+      "equipo": "C.C.D. CURTIS",
       "goles": 3
     },
     {
@@ -292,8 +297,8 @@
       "goles": 2
     },
     {
-      "jugador": "REI LACACI, MARIO",
-      "equipo": "XUVENTUDE DORNEDA",
+      "jugador": "FREIRE NUÑEZ, Ivan",
+      "equipo": "C.C.D. CURTIS",
       "goles": 2
     },
     {
@@ -302,13 +307,13 @@
       "goles": 2
     },
     {
-      "jugador": "GONZALEZ SOUTO, DAVID",
-      "equipo": "PORTAZGO S.D.",
+      "jugador": "REI LACACI, MARIO",
+      "equipo": "XUVENTUDE DORNEDA",
       "goles": 2
     },
     {
-      "jugador": "SECO EDREIRA, JONATHAN",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "jugador": "GONZALEZ SOUTO, DAVID",
+      "equipo": "PORTAZGO S.D.",
       "goles": 2
     },
     {
@@ -317,13 +322,28 @@
       "goles": 2
     },
     {
-      "jugador": "GOMEZ LOPEZ, FRANCISCO J",
+      "jugador": "CASTRO VEIGA, IVAN",
+      "equipo": "C.C.D. CURTIS",
+      "goles": 2
+    },
+    {
+      "jugador": "RODRIGUEZ PERNAS, DANIEL",
+      "equipo": "CEDEIRA S.D.",
+      "goles": 2
+    },
+    {
+      "jugador": "SECO EDREIRA, JONATHAN",
       "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "goles": 2
     },
     {
-      "jugador": "CASTRO VEIGA, IVAN",
-      "equipo": "C.C.D. CURTIS",
+      "jugador": "OTERO RODRIGUEZ, OSCAR",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 2
+    },
+    {
+      "jugador": "GOMEZ LOPEZ, FRANCISCO J",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "goles": 2
     },
     {
@@ -332,8 +352,8 @@
       "goles": 2
     },
     {
-      "jugador": "RODRIGUEZ PERNAS, DANIEL",
-      "equipo": "CEDEIRA S.D.",
+      "jugador": "TOJO SANDÁ, UXÍO",
+      "equipo": "PORTAZGO S.D.",
       "goles": 2
     },
     {
@@ -347,18 +367,8 @@
       "goles": 2
     },
     {
-      "jugador": "OTERO RODRIGUEZ, OSCAR",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "goles": 2
-    },
-    {
-      "jugador": "VAZQUEZ LIÑEIRA, PABLO",
-      "equipo": "C.C.D. CURTIS",
-      "goles": 2
-    },
-    {
-      "jugador": "TOJO SANDÁ, UXÍO",
-      "equipo": "PORTAZGO S.D.",
+      "jugador": "PEREZ MIñO, DAVID",
+      "equipo": "OZA DE LOS RÍOS",
       "goles": 2
     },
     {
@@ -367,8 +377,8 @@
       "goles": 2
     },
     {
-      "jugador": "MARTINEZ VAZQUEZ, ALFONSO",
-      "equipo": "SADA F.C. A NOSA VIÑA",
+      "jugador": "GARCIA DAPIA, JOSE I",
+      "equipo": "XUVENTUDE DORNEDA",
       "goles": 2
     },
     {
@@ -382,13 +392,8 @@
       "goles": 2
     },
     {
-      "jugador": "RODRIGUEZ RICO, DAVID",
-      "equipo": "C.C.D. CURTIS",
-      "goles": 2
-    },
-    {
-      "jugador": "PAREDES CARRO, MARTIN",
-      "equipo": "BETANZOS NORTE",
+      "jugador": "MARTINEZ VAZQUEZ, ALFONSO",
+      "equipo": "SADA F.C. A NOSA VIÑA",
       "goles": 2
     },
     {
@@ -397,8 +402,23 @@
       "goles": 2
     },
     {
+      "jugador": "RODRIGUEZ RICO, DAVID",
+      "equipo": "C.C.D. CURTIS",
+      "goles": 2
+    },
+    {
       "jugador": "MAROÑO BOEDO, IVAN",
       "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "goles": 2
+    },
+    {
+      "jugador": "PAREDES CARRO, MARTIN",
+      "equipo": "BETANZOS NORTE",
+      "goles": 2
+    },
+    {
+      "jugador": "CASTRO FLORIANI, IVAN",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "goles": 2
     },
     {
@@ -409,16 +429,6 @@
     {
       "jugador": "MONTEAGUDO GOMEZ, ANDRES",
       "equipo": "PORTAZGO S.D.",
-      "goles": 1
-    },
-    {
-      "jugador": "FREIRE NUÑEZ, Ivan",
-      "equipo": "C.C.D. CURTIS",
-      "goles": 1
-    },
-    {
-      "jugador": "FERNANDEZ VIJANDE, LUIS A",
-      "equipo": "XUVENTUDE DORNEDA",
       "goles": 1
     },
     {
@@ -437,6 +447,11 @@
       "goles": 1
     },
     {
+      "jugador": "FERNANDEZ VIJANDE, LUIS A",
+      "equipo": "XUVENTUDE DORNEDA",
+      "goles": 1
+    },
+    {
       "jugador": "BLANCO MUIÑO, IAGO",
       "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 1
@@ -452,7 +467,7 @@
       "goles": 1
     },
     {
-      "jugador": "PUENTE LONGUEIRA, JORGE",
+      "jugador": "BARRENECHEA PADÍN, JUAN",
       "equipo": "XUVENTUDE DORNEDA",
       "goles": 1
     },
@@ -472,18 +487,13 @@
       "goles": 1
     },
     {
-      "jugador": "BOGO VARELA, JAVIER",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "goles": 1
-    },
-    {
-      "jugador": "ABUIN RODRIGUEZ, GERMAN",
-      "equipo": "SPORTING BURGO",
-      "goles": 1
-    },
-    {
       "jugador": "VEGA PEREZ, BORJA",
       "equipo": "C.C.D. CURTIS",
+      "goles": 1
+    },
+    {
+      "jugador": "PUENTE LONGUEIRA, JORGE",
+      "equipo": "XUVENTUDE DORNEDA",
       "goles": 1
     },
     {
@@ -492,13 +502,18 @@
       "goles": 1
     },
     {
-      "jugador": "SABIO SANCHEZ, RUBEN",
-      "equipo": "SPORTING BURGO",
+      "jugador": "FARIÑA IGLESIAS, CARLOS",
+      "equipo": "SAN MARTIÑO S.D.",
       "goles": 1
     },
     {
-      "jugador": "FARIÑA IGLESIAS, CARLOS",
-      "equipo": "SAN MARTIÑO S.D.",
+      "jugador": "BOGO VARELA, JAVIER",
+      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
+      "goles": 1
+    },
+    {
+      "jugador": "ABUIN RODRIGUEZ, GERMAN",
+      "equipo": "SPORTING BURGO",
       "goles": 1
     },
     {
@@ -517,8 +532,8 @@
       "goles": 1
     },
     {
-      "jugador": "BLANCO CANOSA, MANUEL",
-      "equipo": "XUVENTUDE DORNEDA",
+      "jugador": "SABIO SANCHEZ, RUBEN",
+      "equipo": "SPORTING BURGO",
       "goles": 1
     },
     {
@@ -527,8 +542,8 @@
       "goles": 1
     },
     {
-      "jugador": "MAGAN LABORA, MIGUEL",
-      "equipo": "SPORTING BURGO",
+      "jugador": "MOURELO MOUZO, DAVID",
+      "equipo": "SADA F.C. A NOSA VIÑA",
       "goles": 1
     },
     {
@@ -537,13 +552,8 @@
       "goles": 1
     },
     {
-      "jugador": "FARIñA CANITO, CARLOS",
-      "equipo": "SPORTING BURGO",
-      "goles": 1
-    },
-    {
-      "jugador": "GARCIA RODRIGUEZ, DAVID",
-      "equipo": "OZA DE LOS RÍOS",
+      "jugador": "BLANCO CANOSA, MANUEL",
+      "equipo": "XUVENTUDE DORNEDA",
       "goles": 1
     },
     {
@@ -552,8 +562,8 @@
       "goles": 1
     },
     {
-      "jugador": "RAMOS SANCHEZ, ADRIAN",
-      "equipo": "U.D. PAIOSACO H.AÑON",
+      "jugador": "PISOS COPPA, BORJA",
+      "equipo": "LICEO DE MONELOS S.D.",
       "goles": 1
     },
     {
@@ -572,8 +582,13 @@
       "goles": 1
     },
     {
-      "jugador": "FERNANDEZ SUERO, JOSE M",
-      "equipo": "LICEO DE MONELOS S.D.",
+      "jugador": "MAGAN LABORA, MIGUEL",
+      "equipo": "SPORTING BURGO",
+      "goles": 1
+    },
+    {
+      "jugador": "FARIñA CANITO, CARLOS",
+      "equipo": "SPORTING BURGO",
       "goles": 1
     },
     {
@@ -582,13 +597,18 @@
       "goles": 1
     },
     {
-      "jugador": "CUBEIRO FERNANDEZ, BRAIS",
-      "equipo": "SPORTING CAMBRE AS TRAVESAS",
+      "jugador": "GARCIA RODRIGUEZ, DAVID",
+      "equipo": "OZA DE LOS RÍOS",
       "goles": 1
     },
     {
-      "jugador": "UZAL GOLPE, JUAN M",
-      "equipo": "SPORTING BURGO",
+      "jugador": "RAMOS SANCHEZ, ADRIAN",
+      "equipo": "U.D. PAIOSACO H.AÑON",
+      "goles": 1
+    },
+    {
+      "jugador": "CUBEIRO FERNANDEZ, BRAIS",
+      "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
     {
@@ -612,13 +632,8 @@
       "goles": 1
     },
     {
-      "jugador": "BELLO GABIN, ADRIÁN J",
-      "equipo": "OZA DE LOS RÍOS",
-      "goles": 1
-    },
-    {
-      "jugador": "VEAS PEREZ DE TUDELA RODRIGUEZ, MIGUEL JOSE",
-      "equipo": "SPORTING BURGO",
+      "jugador": "FERNANDEZ SUERO, JOSE M",
+      "equipo": "LICEO DE MONELOS S.D.",
       "goles": 1
     },
     {
@@ -627,28 +642,13 @@
       "goles": 1
     },
     {
-      "jugador": "LENDOIRO AGILDA, EMILIO",
-      "equipo": "OZA DE LOS RÍOS",
-      "goles": 1
-    },
-    {
       "jugador": "BLANCO VARELA, SERGIO",
       "equipo": "XUVENTUDE DORNEDA",
       "goles": 1
     },
     {
-      "jugador": "PEREZ MIñO, DAVID",
-      "equipo": "OZA DE LOS RÍOS",
-      "goles": 1
-    },
-    {
-      "jugador": "GARCIA DAPIA, JOSE I",
-      "equipo": "XUVENTUDE DORNEDA",
-      "goles": 1
-    },
-    {
-      "jugador": "SALPURIDO GARCIA, DIEGO",
-      "equipo": "XUVENTUDE DORNEDA",
+      "jugador": "UZAL GOLPE, JUAN M",
+      "equipo": "SPORTING BURGO",
       "goles": 1
     },
     {
@@ -662,13 +662,13 @@
       "goles": 1
     },
     {
-      "jugador": "CASAL GAREA, LIONEL",
-      "equipo": "LICEO DE MONELOS S.D.",
+      "jugador": "BELLO GABIN, ADRIÁN J",
+      "equipo": "OZA DE LOS RÍOS",
       "goles": 1
     },
     {
-      "jugador": "MALLO LOPEZ, JOSE LUIS",
-      "equipo": "SADA F.C. A NOSA VIÑA",
+      "jugador": "VEAS PEREZ DE TUDELA RODRIGUEZ, MIGUEL JOSE",
+      "equipo": "SPORTING BURGO",
       "goles": 1
     },
     {
@@ -677,12 +677,7 @@
       "goles": 1
     },
     {
-      "jugador": "NUÑEZ PRIETO, DAVID",
-      "equipo": "SPORTING BURGO",
-      "goles": 1
-    },
-    {
-      "jugador": "PEREZ GARCIA, DIEGO",
+      "jugador": "LENDOIRO AGILDA, EMILIO",
       "equipo": "OZA DE LOS RÍOS",
       "goles": 1
     },
@@ -697,7 +692,7 @@
       "goles": 1
     },
     {
-      "jugador": "RUMBO SUAREZ, ROBERTO",
+      "jugador": "SALPURIDO GARCIA, DIEGO",
       "equipo": "XUVENTUDE DORNEDA",
       "goles": 1
     },
@@ -712,18 +707,18 @@
       "goles": 1
     },
     {
-      "jugador": "CAMIÑOS PEREZ, DIEGO",
-      "equipo": "C.C.D. CURTIS",
-      "goles": 1
-    },
-    {
       "jugador": "DEL RIO RODRIGUEZ, RAMON",
       "equipo": "CEDEIRA S.D.",
       "goles": 1
     },
     {
-      "jugador": "LAPORT RIVAS, FEDERICO",
-      "equipo": "XUVENTUDE DORNEDA",
+      "jugador": "CASAL GAREA, LIONEL",
+      "equipo": "LICEO DE MONELOS S.D.",
+      "goles": 1
+    },
+    {
+      "jugador": "MALLO LOPEZ, JOSE LUIS",
+      "equipo": "SADA F.C. A NOSA VIÑA",
       "goles": 1
     },
     {
@@ -732,8 +727,28 @@
       "goles": 1
     },
     {
+      "jugador": "NUÑEZ PRIETO, DAVID",
+      "equipo": "SPORTING BURGO",
+      "goles": 1
+    },
+    {
+      "jugador": "PEREZ GARCIA, DIEGO",
+      "equipo": "OZA DE LOS RÍOS",
+      "goles": 1
+    },
+    {
       "jugador": "RUMBO BOEDO, CARLOS",
       "equipo": "SAN MARTIÑO S.D.",
+      "goles": 1
+    },
+    {
+      "jugador": "VEIGA GARCIA, DAVID M",
+      "equipo": "OZA DE LOS RÍOS",
+      "goles": 1
+    },
+    {
+      "jugador": "RUMBO SUAREZ, ROBERTO",
+      "equipo": "XUVENTUDE DORNEDA",
       "goles": 1
     },
     {
@@ -747,12 +762,7 @@
       "goles": 1
     },
     {
-      "jugador": "CASTRO FLORIANI, IVAN",
-      "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "goles": 1
-    },
-    {
-      "jugador": "ESPIDO SANCHEZ, PEDRO JOSE",
+      "jugador": "CAMIÑOS PEREZ, DIEGO",
       "equipo": "C.C.D. CURTIS",
       "goles": 1
     },
@@ -764,6 +774,16 @@
     {
       "jugador": "CASTRO REGUEIRO, MIGUEL",
       "equipo": "SAN MARTIÑO S.D.",
+      "goles": 1
+    },
+    {
+      "jugador": "LAPORT RIVAS, FEDERICO",
+      "equipo": "XUVENTUDE DORNEDA",
+      "goles": 1
+    },
+    {
+      "jugador": "ESPIDO SANCHEZ, PEDRO JOSE",
+      "equipo": "C.C.D. CURTIS",
       "goles": 1
     }
   ]

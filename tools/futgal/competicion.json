@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-12-12T21:19:44.231Z",
+  "fechaExtraccion": "2026-12-12T21:24:28.524Z",
   "fuente": "FUTGAL",
   "temporada": "2026-2027",
   "competicion": "Veteranos - Primera Galicia",
@@ -26,8 +26,8 @@
   ],
   "totalJornadas": 30,
   "totalPartidos": 240,
-  "totalActasDetectadas": 97,
-  "totalActasIntegradas": 97,
+  "totalActasDetectadas": 102,
+  "totalActasIntegradas": 102,
   "jornadas": [
     {
       "numero": 1,
@@ -24933,8 +24933,8 @@
     {
       "numero": 13,
       "totalPartidos": 8,
-      "totalActasDetectadas": 1,
-      "totalActasIntegradas": 1,
+      "totalActasDetectadas": 6,
+      "totalActasIntegradas": 6,
       "actasPendientes": [],
       "partidos": [
         {
@@ -25130,10 +25130,265 @@
           "fecha": "12-12-2026",
           "hora": "18:00",
           "campo": "Porta Santa",
-          "estado": "PROGRAMADO",
-          "actaDisponible": false,
-          "resultado": null,
-          "acta": null
+          "estado": "FINALIZADO",
+          "actaDisponible": true,
+          "resultado": {
+            "local": 3,
+            "visitante": 2,
+            "texto": "3-2",
+            "fuente": "secuencia_goles_validada"
+          },
+          "acta": {
+            "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478305&cod_acta=1478305",
+            "arbitro": "RODRIGUEZ DE LOS SANTOS, MARK ANTHONY",
+            "estadio": "Porta Santa",
+            "ciudad": "Laracha (A)",
+            "goles": [
+              {
+                "marcador_raw": {
+                  "local": 1,
+                  "visitante": 0
+                },
+                "marcador": {
+                  "local": 1,
+                  "visitante": 0
+                },
+                "minuto": "11'",
+                "jugador": "MARTINEZ VARELA, ANGEL",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 0,
+                  "visitante": 0
+                },
+                "marcador": {
+                  "local": 2,
+                  "visitante": 0
+                },
+                "minuto": "13'",
+                "jugador": "CALVO LOPEZ, DANIEL",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "jugador_prioritario"
+              },
+              {
+                "marcador_raw": {
+                  "local": 3,
+                  "visitante": 0
+                },
+                "marcador": {
+                  "local": 3,
+                  "visitante": 0
+                },
+                "minuto": "84'",
+                "jugador": "MARTINEZ VARELA, ANGEL",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 3,
+                  "visitante": 1
+                },
+                "marcador": {
+                  "local": 3,
+                  "visitante": 1
+                },
+                "minuto": "88'",
+                "jugador": "VAZQUEZ LIÑEIRA, PABLO",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 3,
+                  "visitante": 2
+                },
+                "marcador": {
+                  "local": 3,
+                  "visitante": 2
+                },
+                "minuto": "89'",
+                "jugador": "FREIRE NUÑEZ, Ivan",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              }
+            ],
+            "equipo_local": {
+              "nombre": "U.D. PAIOSACO H.AÑON",
+              "titulares": [
+                {
+                  "dorsal": "1",
+                  "jugador": "VARELA VARELA, DIEGO"
+                },
+                {
+                  "dorsal": "2",
+                  "jugador": "SUAREZ LOPEZ, JOSE A"
+                },
+                {
+                  "dorsal": "3",
+                  "jugador": "AñON ROIBAL, JAIME"
+                },
+                {
+                  "dorsal": "6",
+                  "jugador": "OTERO REY, ROBERTO"
+                },
+                {
+                  "dorsal": "7",
+                  "jugador": "MARTINEZ VARELA, ANGEL"
+                },
+                {
+                  "dorsal": "12",
+                  "jugador": "FRAGA CARRACEDO, RAFAEL"
+                },
+                {
+                  "dorsal": "13",
+                  "jugador": "SANDE MOSQUERA, PABLO"
+                },
+                {
+                  "dorsal": "18",
+                  "jugador": "VARELA BERTOA, RUBEN"
+                },
+                {
+                  "dorsal": "19",
+                  "jugador": "CALVO LOPEZ, DANIEL"
+                },
+                {
+                  "dorsal": "21",
+                  "jugador": "MARTINEZ ESMORIS, ALBERTO"
+                },
+                {
+                  "dorsal": "27",
+                  "jugador": "RAMOS SANCHEZ, ADRIAN"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "25",
+                  "jugador": "BUSTO FRAGA, VICTOR M"
+                },
+                {
+                  "dorsal": "4",
+                  "jugador": "SANCHEZ RAMOS, ROBERTO"
+                },
+                {
+                  "dorsal": "11",
+                  "jugador": "VARELA VARELA, ESTEBAN"
+                },
+                {
+                  "dorsal": "15",
+                  "jugador": "TURNES FERNANDEZ, ANTONIO C"
+                },
+                {
+                  "dorsal": "26",
+                  "jugador": "NAYA REGUEIRA, OMAR"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "delegado": "SÁNCHEZ GRELA, ANTONIO",
+                "entrenador": "No presenta"
+              },
+              "tarjetas": [
+                {
+                  "tipo": "amarilla",
+                  "minuto": "35'",
+                  "jugador": "TURNES FERNANDEZ, ANTONIO C"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "42'",
+                  "jugador": "TURNES FERNANDEZ, ANTONIO C"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "50'",
+                  "jugador": "AñON ROIBAL, JAIME"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "77'",
+                  "jugador": "MARTINEZ VARELA, ANGEL"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "83'",
+                  "jugador": "SUAREZ LOPEZ, JOSE A"
+                }
+              ]
+            },
+            "equipo_visitante": {
+              "nombre": "C.C.D. CURTIS",
+              "titulares": [
+                {
+                  "dorsal": "1",
+                  "jugador": "BARRAL GARCIA, FRANCISCO J"
+                },
+                {
+                  "dorsal": "5",
+                  "jugador": "SANTOS PEREZ, CARLOS"
+                },
+                {
+                  "dorsal": "6",
+                  "jugador": "CORGO LIÑEIRA, DIEGO"
+                },
+                {
+                  "dorsal": "8",
+                  "jugador": "FREIRE SOUTO, JOSE ALVARO"
+                },
+                {
+                  "dorsal": "9",
+                  "jugador": "GUERRA VIGO, ANGEL"
+                },
+                {
+                  "dorsal": "11",
+                  "jugador": "RODRIGUEZ RICO, DAVID"
+                },
+                {
+                  "dorsal": "15",
+                  "jugador": "BOADO SUAREZ, JOSE A"
+                },
+                {
+                  "dorsal": "17",
+                  "jugador": "NEIRA CASTRO, JOSE MANUEL"
+                },
+                {
+                  "dorsal": "18",
+                  "jugador": "ESPIDO SANCHEZ, PEDRO JOSE"
+                },
+                {
+                  "dorsal": "21",
+                  "jugador": "FREIRE NUÑEZ, Ivan"
+                },
+                {
+                  "dorsal": "30",
+                  "jugador": "VAZQUEZ LIÑEIRA, PABLO"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "2",
+                  "jugador": "CAMIÑOS PEREZ, DIEGO"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "delegado": "CASES VAZQUEZ, OSCAR LUIS",
+                "entrenador": "No presenta"
+              },
+              "tarjetas": [
+                {
+                  "tipo": "amarilla",
+                  "minuto": "22'",
+                  "jugador": "CAMIÑOS PEREZ, DIEGO"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "45'",
+                  "jugador": "BARRAL GARCIA, FRANCISCO J"
+                }
+              ]
+            }
+          }
         },
         {
           "orden": 3,
@@ -25142,10 +25397,278 @@
           "fecha": "12-12-2026",
           "hora": "18:00",
           "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo",
-          "estado": "PROGRAMADO",
-          "actaDisponible": false,
-          "resultado": null,
-          "acta": null
+          "estado": "FINALIZADO",
+          "actaDisponible": true,
+          "resultado": {
+            "local": 3,
+            "visitante": 3,
+            "texto": "3-3",
+            "fuente": "secuencia_goles_validada"
+          },
+          "acta": {
+            "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478306&cod_acta=1478306",
+            "arbitro": "BELMONTE MARTELL, GONZALO",
+            "estadio": "Campo de Fútbol Municipal A Lavandeira en Culleredo",
+            "ciudad": "Culleredo",
+            "goles": [
+              {
+                "marcador_raw": {
+                  "local": 1,
+                  "visitante": 0
+                },
+                "marcador": {
+                  "local": 1,
+                  "visitante": 0
+                },
+                "minuto": "20'",
+                "jugador": "FERNANDEZ GARCIA, SENAR A",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 1,
+                  "visitante": 0
+                },
+                "marcador": {
+                  "local": 2,
+                  "visitante": 0
+                },
+                "minuto": "26'",
+                "jugador": "FERNANDEZ GARCIA, SENAR A",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "jugador_prioritario"
+              },
+              {
+                "marcador_raw": {
+                  "local": 2,
+                  "visitante": 1
+                },
+                "marcador": {
+                  "local": 2,
+                  "visitante": 1
+                },
+                "minuto": "49'",
+                "jugador": "CASTRO FLORIANI, IVAN",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 3,
+                  "visitante": 1
+                },
+                "marcador": {
+                  "local": 3,
+                  "visitante": 1
+                },
+                "minuto": "77'",
+                "jugador": "FERNANDEZ GARCIA, SENAR A",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 3,
+                  "visitante": 2
+                },
+                "marcador": {
+                  "local": 3,
+                  "visitante": 2
+                },
+                "minuto": "84'",
+                "jugador": "FERNANDEZ PEREZ, ADRIAN M",
+                "tipo_gol": "Gol de penalti",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 3,
+                  "visitante": 3
+                },
+                "marcador": {
+                  "local": 3,
+                  "visitante": 3
+                },
+                "minuto": "90'",
+                "jugador": "GONZALEZ COTO, MANUEL",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              }
+            ],
+            "equipo_local": {
+              "nombre": "SPORTING BURGO",
+              "titulares": [
+                {
+                  "dorsal": "1",
+                  "jugador": "RODRIGUEZ PARADA, ALEJANDRO"
+                },
+                {
+                  "dorsal": "4",
+                  "jugador": "NUÑEZ PRIETO, DAVID"
+                },
+                {
+                  "dorsal": "6",
+                  "jugador": "FERNANDEZ GARCIA, SENAR A"
+                },
+                {
+                  "dorsal": "7",
+                  "jugador": "RODRIGUEZ GIAO, JAVIER"
+                },
+                {
+                  "dorsal": "9",
+                  "jugador": "BARRAL TABOAS, MARCOS"
+                },
+                {
+                  "dorsal": "10",
+                  "jugador": "SABIO SANCHEZ, RUBEN"
+                },
+                {
+                  "dorsal": "14",
+                  "jugador": "VEAS PEREZ DE TUDELA RODRIGUEZ, MIGUEL JOSE"
+                },
+                {
+                  "dorsal": "17",
+                  "jugador": "GARCIA RAMOS, RAMIRO"
+                },
+                {
+                  "dorsal": "24",
+                  "jugador": "ABUIN RODRIGUEZ, GERMAN"
+                },
+                {
+                  "dorsal": "26",
+                  "jugador": "UZAL GOLPE, JUAN M"
+                },
+                {
+                  "dorsal": "29",
+                  "jugador": "LAREO ARIAS, EVARISTO"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "3",
+                  "jugador": "MONTANS FRESCO, FERNANDO"
+                },
+                {
+                  "dorsal": "5",
+                  "jugador": "BARBEITO RODRIGUEZ, SERGIO"
+                },
+                {
+                  "dorsal": "12",
+                  "jugador": "GARCIA MENDEZ, JOSE L"
+                },
+                {
+                  "dorsal": "13",
+                  "jugador": "GARCÍA TORREIRO, OSCAR"
+                },
+                {
+                  "dorsal": "15",
+                  "jugador": "LOURO GOMEZ, JOSE ANTONIO"
+                },
+                {
+                  "dorsal": "18",
+                  "jugador": "MAGAN LABORA, MIGUEL"
+                },
+                {
+                  "dorsal": "21",
+                  "jugador": "FARIñA CANITO, CARLOS"
+                },
+                {
+                  "dorsal": "22",
+                  "jugador": "GONZALEZ BAñA, PABLO"
+                },
+                {
+                  "dorsal": "28",
+                  "jugador": "PITA PATIÑO, DIEGO"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "delegado": "OTERO LOPEZ, ARTURO",
+                "entrenador": "No presenta"
+              },
+              "tarjetas": []
+            },
+            "equipo_visitante": {
+              "nombre": "CLUB DEPORTIVO NARON SILVER CATERING",
+              "titulares": [
+                {
+                  "dorsal": "13",
+                  "jugador": "MUIÑO CALVO, DAVID"
+                },
+                {
+                  "dorsal": "5",
+                  "jugador": "LOPEZ BALADO, FRANCISCO J"
+                },
+                {
+                  "dorsal": "6",
+                  "jugador": "SEDES LORENZO, CARLOS"
+                },
+                {
+                  "dorsal": "7",
+                  "jugador": "SECO EDREIRA, JONATHAN"
+                },
+                {
+                  "dorsal": "8",
+                  "jugador": "BOGO VARELA, JAVIER"
+                },
+                {
+                  "dorsal": "12",
+                  "jugador": "SANCHEZ SEOANE, MARCOS"
+                },
+                {
+                  "dorsal": "14",
+                  "jugador": "CASTRO FLORIANI, IVAN"
+                },
+                {
+                  "dorsal": "15",
+                  "jugador": "FERNANDEZ PEREZ, ADRIAN M"
+                },
+                {
+                  "dorsal": "17",
+                  "jugador": "GONZALEZ COTO, MANUEL"
+                },
+                {
+                  "dorsal": "21",
+                  "jugador": "LANDROVE GOMEZ, PABLO"
+                },
+                {
+                  "dorsal": "25",
+                  "jugador": "PIÑEIRO PENA, ENRIQUE MIGUEL"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "1",
+                  "jugador": "PEREZ BREIJO, MARCOS"
+                },
+                {
+                  "dorsal": "2",
+                  "jugador": "AGUIAR CARREIRA, JOSE F"
+                },
+                {
+                  "dorsal": "19",
+                  "jugador": "MOURIZ DOPICO, BRUNO"
+                },
+                {
+                  "dorsal": "20",
+                  "jugador": "FERNANDEZ PEREZ, FRANCISCO J"
+                },
+                {
+                  "dorsal": "29",
+                  "jugador": "GOMEZ LOPEZ, FRANCISCO J"
+                },
+                {
+                  "dorsal": "30",
+                  "jugador": "DIAZ R NIDAGUILA, RUBEN"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "delegado": "BARCIA BARCIA, PABLO",
+                "entrenador": "No presenta"
+              },
+              "tarjetas": []
+            }
+          }
         },
         {
           "orden": 4,
@@ -25154,10 +25677,276 @@
           "fecha": "12-12-2026",
           "hora": "18:00",
           "campo": "Os Pinares, (Brexo Lema)",
-          "estado": "PROGRAMADO",
-          "actaDisponible": false,
-          "resultado": null,
-          "acta": null
+          "estado": "FINALIZADO",
+          "actaDisponible": true,
+          "resultado": {
+            "local": 2,
+            "visitante": 4,
+            "texto": "2-4",
+            "fuente": "secuencia_goles_validada"
+          },
+          "acta": {
+            "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478309&cod_acta=1478309",
+            "arbitro": "NUÑEZ FIUZA, JUAN",
+            "estadio": "Os Pinares, (Brexo Lema)",
+            "ciudad": "Cambre",
+            "goles": [
+              {
+                "marcador_raw": {
+                  "local": 0,
+                  "visitante": 0
+                },
+                "marcador": {
+                  "local": 0,
+                  "visitante": 1
+                },
+                "minuto": "19'",
+                "jugador": "ROCHA GESTAL, GONZALO",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "jugador_prioritario"
+              },
+              {
+                "marcador_raw": {
+                  "local": 0,
+                  "visitante": 2
+                },
+                "marcador": {
+                  "local": 0,
+                  "visitante": 2
+                },
+                "minuto": "32'",
+                "jugador": "PISOS SOMESO, BRUNO",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 0,
+                  "visitante": 3
+                },
+                "marcador": {
+                  "local": 0,
+                  "visitante": 3
+                },
+                "minuto": "49'",
+                "jugador": "PISOS COPPA, BORJA",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 1,
+                  "visitante": 3
+                },
+                "marcador": {
+                  "local": 1,
+                  "visitante": 3
+                },
+                "minuto": "56'",
+                "jugador": "RAMOS BOTANA, DANIEL",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 1,
+                  "visitante": 4
+                },
+                "marcador": {
+                  "local": 1,
+                  "visitante": 4
+                },
+                "minuto": "66'",
+                "jugador": "PISOS SOMESO, BRUNO",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 0,
+                  "visitante": 3
+                },
+                "marcador": {
+                  "local": 2,
+                  "visitante": 4
+                },
+                "minuto": "74'",
+                "jugador": "SAR VARELA, JORGE",
+                "tipo_gol": "Gol de penalti",
+                "marcador_fuente": "jugador_prioritario"
+              }
+            ],
+            "equipo_local": {
+              "nombre": "C.D. SIGRAS",
+              "titulares": [
+                {
+                  "dorsal": "13",
+                  "jugador": "PULLEIRO GARABATO, IVAN"
+                },
+                {
+                  "dorsal": "4",
+                  "jugador": "TEIXEIRA SANMARTIN, RUI M"
+                },
+                {
+                  "dorsal": "6",
+                  "jugador": "RIOS RODRIGUEZ, MIGUEL A"
+                },
+                {
+                  "dorsal": "12",
+                  "jugador": "CONCHEIRO MESIAS, ROBERTO"
+                },
+                {
+                  "dorsal": "15",
+                  "jugador": "PAZOS BLANCO, HUGO"
+                },
+                {
+                  "dorsal": "20",
+                  "jugador": "ROJO ALONSO, DIEGO"
+                },
+                {
+                  "dorsal": "21",
+                  "jugador": "SAR VARELA, JORGE"
+                },
+                {
+                  "dorsal": "22",
+                  "jugador": "RIOS MIRANDA, NOEL"
+                },
+                {
+                  "dorsal": "26",
+                  "jugador": "SANCHEZ GOMEZ, DIEGO"
+                },
+                {
+                  "dorsal": "28",
+                  "jugador": "BOO IGLESIAS, BRUNO"
+                },
+                {
+                  "dorsal": "30",
+                  "jugador": "RAMOS BOTANA, DANIEL"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "3",
+                  "jugador": "SANCHEZ GOMEZ, DANIEL"
+                },
+                {
+                  "dorsal": "8",
+                  "jugador": "RODRIGUEZ GESTAL, ANTOLIN"
+                },
+                {
+                  "dorsal": "9",
+                  "jugador": "GRAÑA TEJO, SANTI"
+                },
+                {
+                  "dorsal": "16",
+                  "jugador": "GRUNFELD RIUS, ANTONIO"
+                },
+                {
+                  "dorsal": "23",
+                  "jugador": "REGUEIRO LOPEZ, BRAIS"
+                },
+                {
+                  "dorsal": "24",
+                  "jugador": "IGLESIAS LOVELLE, SANTIAGO"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "delegado": "BARREIRO GAREA, NATALIA",
+                "entrenador": "No presenta"
+              },
+              "tarjetas": [
+                {
+                  "tipo": "amarilla",
+                  "minuto": "69'",
+                  "jugador": "TEIXEIRA SANMARTIN, RUI M"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "72'",
+                  "jugador": "GRUNFELD RIUS, ANTONIO"
+                }
+              ]
+            },
+            "equipo_visitante": {
+              "nombre": "LICEO DE MONELOS S.D.",
+              "titulares": [
+                {
+                  "dorsal": "1",
+                  "jugador": "CHAAITANI ARES, HASSAN M"
+                },
+                {
+                  "dorsal": "2",
+                  "jugador": "CASAL GAREA, LIONEL"
+                },
+                {
+                  "dorsal": "3",
+                  "jugador": "RAMOS CARBALLEDO, FRANCO"
+                },
+                {
+                  "dorsal": "4",
+                  "jugador": "PEDROSA FIGUEROA, ARTURO"
+                },
+                {
+                  "dorsal": "5",
+                  "jugador": "CONCHADO PARDO, EDUARDO"
+                },
+                {
+                  "dorsal": "6",
+                  "jugador": "LOPEZ TEIJO, ALEJANDRO"
+                },
+                {
+                  "dorsal": "7",
+                  "jugador": "PISOS COPPA, BORJA"
+                },
+                {
+                  "dorsal": "8",
+                  "jugador": "PISOS SOMESO, DANIEL"
+                },
+                {
+                  "dorsal": "9",
+                  "jugador": "MEXIGOS PRUDENCIO, JOSE"
+                },
+                {
+                  "dorsal": "10",
+                  "jugador": "PISOS SOMESO, BRUNO"
+                },
+                {
+                  "dorsal": "11",
+                  "jugador": "ROCHA GESTAL, GONZALO"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "12",
+                  "jugador": "GARCIA FERNANDEZ, ALBERTO"
+                },
+                {
+                  "dorsal": "15",
+                  "jugador": "SANCHEZ SOTO, MANUEL"
+                },
+                {
+                  "dorsal": "16",
+                  "jugador": "FERNANDEZ SUERO, JOSE M"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "delegado": "GONZALEZ CORTES, CARLOS M",
+                "entrenador": "No presenta"
+              },
+              "tarjetas": [
+                {
+                  "tipo": "amarilla",
+                  "minuto": "78'",
+                  "jugador": "PISOS SOMESO, BRUNO"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "80'",
+                  "jugador": "PISOS COPPA, BORJA"
+                }
+              ]
+            }
+          }
         },
         {
           "orden": 5,
@@ -25166,10 +25955,265 @@
           "fecha": "12-12-2026",
           "hora": "18:15",
           "campo": "O Loureiro (Oza De Los Ríos)",
-          "estado": "PROGRAMADO",
-          "actaDisponible": false,
-          "resultado": null,
-          "acta": null
+          "estado": "FINALIZADO",
+          "actaDisponible": true,
+          "resultado": {
+            "local": 2,
+            "visitante": 2,
+            "texto": "2-2",
+            "fuente": "secuencia_goles_validada"
+          },
+          "acta": {
+            "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478304&cod_acta=1478304",
+            "arbitro": "FERREIRO VARELA, JOSE LUIS",
+            "estadio": "O Loureiro (Oza De Los Ríos)",
+            "ciudad": "Oza Dos Ríos",
+            "goles": [
+              {
+                "marcador_raw": {
+                  "local": 0,
+                  "visitante": 1
+                },
+                "marcador": {
+                  "local": 0,
+                  "visitante": 1
+                },
+                "minuto": "20'",
+                "jugador": "FERRO ROZAS, GONZALO",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 1,
+                  "visitante": 1
+                },
+                "marcador": {
+                  "local": 1,
+                  "visitante": 1
+                },
+                "minuto": "36'",
+                "jugador": "PEREZ MIñO, DAVID",
+                "tipo_gol": "Gol de penalti",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 2,
+                  "visitante": 1
+                },
+                "marcador": {
+                  "local": 2,
+                  "visitante": 1
+                },
+                "minuto": "53'",
+                "jugador": "VEIGA GARCIA, DAVID M",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 1,
+                  "visitante": 2
+                },
+                "marcador": {
+                  "local": 2,
+                  "visitante": 2
+                },
+                "minuto": "68'",
+                "jugador": "MOURELO MOUZO, DAVID",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "jugador_prioritario"
+              }
+            ],
+            "equipo_local": {
+              "nombre": "OZA DE LOS RÍOS",
+              "titulares": [
+                {
+                  "dorsal": "13",
+                  "jugador": "LOPEZ TAIN, MARCOS"
+                },
+                {
+                  "dorsal": "4",
+                  "jugador": "SANMARTIN OTERO, RUBEN"
+                },
+                {
+                  "dorsal": "6",
+                  "jugador": "RAMOS VARELA, SAMUEL"
+                },
+                {
+                  "dorsal": "11",
+                  "jugador": "LENDOIRO AGILDA, EMILIO"
+                },
+                {
+                  "dorsal": "15",
+                  "jugador": "BOCIJA PEDREIRA, ROBERTO"
+                },
+                {
+                  "dorsal": "16",
+                  "jugador": "BEADE VILA, JORGE"
+                },
+                {
+                  "dorsal": "17",
+                  "jugador": "VEIGA GARCIA, DAVID M"
+                },
+                {
+                  "dorsal": "21",
+                  "jugador": "LENDOIRO AGILDA, HECTOR"
+                },
+                {
+                  "dorsal": "23",
+                  "jugador": "GARCIA RODRIGUEZ, DAVID"
+                },
+                {
+                  "dorsal": "27",
+                  "jugador": "BELLO GABIN, ADRIÁN J"
+                },
+                {
+                  "dorsal": "30",
+                  "jugador": "PEREZ MIñO, DAVID"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "2",
+                  "jugador": "INAREJO SIXTO, DANIEL"
+                },
+                {
+                  "dorsal": "5",
+                  "jugador": "LAGO MATO, JOSE MARIA"
+                },
+                {
+                  "dorsal": "7",
+                  "jugador": "CARRO VAZQUEZ, ALBERTO"
+                },
+                {
+                  "dorsal": "8",
+                  "jugador": "LOPEZ BRA, FRANCISCO J"
+                },
+                {
+                  "dorsal": "9",
+                  "jugador": "PEREZ GARCIA, DIEGO"
+                },
+                {
+                  "dorsal": "26",
+                  "jugador": "IGLESIAS CASTRO, JORGE JOSE"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "delegado": "PEREZ VEIGA, SERGIO",
+                "entrenador": "No presenta"
+              },
+              "tarjetas": []
+            },
+            "equipo_visitante": {
+              "nombre": "SADA F.C. A NOSA VIÑA",
+              "titulares": [
+                {
+                  "dorsal": "1",
+                  "jugador": "CAAMAÑO CAMBON, CARLOS"
+                },
+                {
+                  "dorsal": "2",
+                  "jugador": "GAREA PARGA, MIGUEL A"
+                },
+                {
+                  "dorsal": "3",
+                  "jugador": "MOURELO MOUZO, DAVID"
+                },
+                {
+                  "dorsal": "4",
+                  "jugador": "MARTINEZ VAZQUEZ, ALFONSO"
+                },
+                {
+                  "dorsal": "7",
+                  "jugador": "AMOR HAZ, MIGUEL"
+                },
+                {
+                  "dorsal": "10",
+                  "jugador": "FERRO ROZAS, GONZALO"
+                },
+                {
+                  "dorsal": "11",
+                  "jugador": "BOO FERNANDEZ, MIGUEL A"
+                },
+                {
+                  "dorsal": "16",
+                  "jugador": "GOMEZ CAGIAO, ENRIQUE BERNARDO"
+                },
+                {
+                  "dorsal": "17",
+                  "jugador": "ALBARRACIN, MIGUEL ANGEL"
+                },
+                {
+                  "dorsal": "22",
+                  "jugador": "PARIS LABANDEIRA, DAMIAN"
+                },
+                {
+                  "dorsal": "23",
+                  "jugador": "FREIRE LESTA, CESAR"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "14",
+                  "jugador": "SEIJO CANCELO, SANTIAGO"
+                },
+                {
+                  "dorsal": "19",
+                  "jugador": "MALLO LOPEZ, JOSE LUIS"
+                },
+                {
+                  "dorsal": "20",
+                  "jugador": "IGLESIAS CASTRO, MARCOS"
+                },
+                {
+                  "dorsal": "21",
+                  "jugador": "SEOANE BARROS, ANTONIO M"
+                },
+                {
+                  "dorsal": "25",
+                  "jugador": "ROIBAS NAVEIRO, ALBERTO"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "delegado": "NAVEIRA GARCÍA, FRANCISCO",
+                "entrenador": "No presenta"
+              },
+              "tarjetas": [
+                {
+                  "tipo": "amarilla",
+                  "minuto": "42'",
+                  "jugador": "FREIRE LESTA, CESAR"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "42'",
+                  "jugador": "SEIJO CANCELO, SANTIAGO"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "42'",
+                  "jugador": "FERRO ROZAS, GONZALO"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "53'",
+                  "jugador": "ROIBAS NAVEIRO, ALBERTO"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "58'",
+                  "jugador": "FERRO ROZAS, GONZALO"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "88'",
+                  "jugador": "GOMEZ CAGIAO, ENRIQUE BERNARDO"
+                }
+              ]
+            }
+          }
         },
         {
           "orden": 6,
@@ -25178,10 +26222,296 @@
           "fecha": "12-12-2026",
           "hora": "20:00",
           "campo": "O Carregal (Betanzos)",
-          "estado": "PROGRAMADO",
-          "actaDisponible": false,
-          "resultado": null,
-          "acta": null
+          "estado": "FINALIZADO",
+          "actaDisponible": true,
+          "resultado": {
+            "local": 5,
+            "visitante": 3,
+            "texto": "5-3",
+            "fuente": "secuencia_goles_validada"
+          },
+          "acta": {
+            "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478310&cod_acta=1478310",
+            "arbitro": "RODRIGUEZ CAMPOS, FCO XABIER",
+            "estadio": "O Carregal (Betanzos)",
+            "ciudad": "Betanzos",
+            "goles": [
+              {
+                "marcador_raw": {
+                  "local": 1,
+                  "visitante": 0
+                },
+                "marcador": {
+                  "local": 1,
+                  "visitante": 0
+                },
+                "minuto": "27'",
+                "jugador": "CASTRO MARTINEZ, OSCAR",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 1,
+                  "visitante": 1
+                },
+                "marcador": {
+                  "local": 1,
+                  "visitante": 1
+                },
+                "minuto": "41'",
+                "jugador": "GARCIA DAPIA, JOSE I",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 2,
+                  "visitante": 1
+                },
+                "marcador": {
+                  "local": 2,
+                  "visitante": 1
+                },
+                "minuto": "50'",
+                "jugador": "CASTRO MARTINEZ, OSCAR",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 3,
+                  "visitante": 1
+                },
+                "marcador": {
+                  "local": 3,
+                  "visitante": 1
+                },
+                "minuto": "62'",
+                "jugador": "CASTRO MARTINEZ, OSCAR",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 4,
+                  "visitante": 1
+                },
+                "marcador": {
+                  "local": 4,
+                  "visitante": 1
+                },
+                "minuto": "76'",
+                "jugador": "CASTRO MARTINEZ, OSCAR",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 4,
+                  "visitante": 2
+                },
+                "marcador": {
+                  "local": 4,
+                  "visitante": 2
+                },
+                "minuto": "80'",
+                "jugador": "AGUADO PERNAS, JOSE L",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 5,
+                  "visitante": 2
+                },
+                "marcador": {
+                  "local": 5,
+                  "visitante": 2
+                },
+                "minuto": "89'",
+                "jugador": "CASTRO MARTINEZ, OSCAR",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              },
+              {
+                "marcador_raw": {
+                  "local": 5,
+                  "visitante": 3
+                },
+                "marcador": {
+                  "local": 5,
+                  "visitante": 3
+                },
+                "minuto": "90'",
+                "jugador": "BARRENECHEA PADÍN, JUAN",
+                "tipo_gol": "Gol normal",
+                "marcador_fuente": "raw_y_jugador_coherentes"
+              }
+            ],
+            "equipo_local": {
+              "nombre": "BETANZOS NORTE",
+              "titulares": [
+                {
+                  "dorsal": "1",
+                  "jugador": "GONZALEZ PICADO, LUIS A"
+                },
+                {
+                  "dorsal": "3",
+                  "jugador": "ZAS LOPEZ, CARLOS"
+                },
+                {
+                  "dorsal": "4",
+                  "jugador": "FERNÁNDEZ MOSTEIRO, DIEGO"
+                },
+                {
+                  "dorsal": "6",
+                  "jugador": "VALIÑO REMUIÑAN, MATEO"
+                },
+                {
+                  "dorsal": "8",
+                  "jugador": "LOPEZ FANDIñO, MANUEL A"
+                },
+                {
+                  "dorsal": "11",
+                  "jugador": "SANCHEZ CAMPOS, RUBEN"
+                },
+                {
+                  "dorsal": "12",
+                  "jugador": "CODESAL CRESPO, JOSE A"
+                },
+                {
+                  "dorsal": "15",
+                  "jugador": "BRAñAS FREIRE, RUBEN"
+                },
+                {
+                  "dorsal": "17",
+                  "jugador": "DEIBE BRAÑAS, IVAN"
+                },
+                {
+                  "dorsal": "18",
+                  "jugador": "RUZO RAMOS, ANTONIO"
+                },
+                {
+                  "dorsal": "22",
+                  "jugador": "CASTRO MARTINEZ, OSCAR"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "7",
+                  "jugador": "DOPICO GERMADE, FRANCISCO JAVIER"
+                },
+                {
+                  "dorsal": "10",
+                  "jugador": "PAREDES CARRO, MARTIN"
+                },
+                {
+                  "dorsal": "16",
+                  "jugador": "VIA MARTINEZ, JOSE M"
+                },
+                {
+                  "dorsal": "24",
+                  "jugador": "MALCA FASAVI, REIDER HUMBERTO"
+                },
+                {
+                  "dorsal": "26",
+                  "jugador": "BRA CARRO, PEDRO"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "entrenador": "No presenta"
+              },
+              "tarjetas": []
+            },
+            "equipo_visitante": {
+              "nombre": "XUVENTUDE DORNEDA",
+              "titulares": [
+                {
+                  "dorsal": "1",
+                  "jugador": "CASADO GONZALEZ, DAVID"
+                },
+                {
+                  "dorsal": "2",
+                  "jugador": "VAZQUEZ RIVERA, JOSE A"
+                },
+                {
+                  "dorsal": "3",
+                  "jugador": "CERNADAS SOUTO, OSCAR"
+                },
+                {
+                  "dorsal": "4",
+                  "jugador": "MEILAN SEOANE, IVAN"
+                },
+                {
+                  "dorsal": "8",
+                  "jugador": "AGUADO PERNAS, JOSE L"
+                },
+                {
+                  "dorsal": "10",
+                  "jugador": "LOPEZ GRAÑA, FELIX"
+                },
+                {
+                  "dorsal": "12",
+                  "jugador": "REI LACACI, MARIO"
+                },
+                {
+                  "dorsal": "14",
+                  "jugador": "RUMBO SUAREZ, ROBERTO"
+                },
+                {
+                  "dorsal": "18",
+                  "jugador": "TORREIRO COUSO, ROMAN G"
+                },
+                {
+                  "dorsal": "22",
+                  "jugador": "CASAL VARELA, SERGIO J"
+                },
+                {
+                  "dorsal": "24",
+                  "jugador": "LAPORT RIVAS, FEDERICO"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "5",
+                  "jugador": "SALPURIDO GARCIA, DIEGO"
+                },
+                {
+                  "dorsal": "9",
+                  "jugador": "GARCIA DAPIA, JOSE I"
+                },
+                {
+                  "dorsal": "11",
+                  "jugador": "BERGONDO MORENO, JOSE M"
+                },
+                {
+                  "dorsal": "16",
+                  "jugador": "BLANCO CANOSA, MANUEL"
+                },
+                {
+                  "dorsal": "23",
+                  "jugador": "FERNANDEZ VIJANDE, LUIS A"
+                },
+                {
+                  "dorsal": "25",
+                  "jugador": "PUENTE LONGUEIRA, JORGE"
+                },
+                {
+                  "dorsal": "26",
+                  "jugador": "GARABAL CALLON, SANTIAGO"
+                },
+                {
+                  "dorsal": "29",
+                  "jugador": "BARRENECHEA PADÍN, JUAN"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "entrenador": "No presenta"
+              },
+              "tarjetas": []
+            }
+          }
         },
         {
           "orden": 7,
@@ -25207,9 +26537,7 @@
           "resultado": null,
           "acta": null
         }
-      ],
-      "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-12-12T21:19:44.231Z"
+      ]
     },
     {
       "numero": 14,
@@ -27002,45 +28330,45 @@
       "pos": 1,
       "equipo": "SADA F.C. A NOSA VIÑA",
       "pts": 30,
-      "pj": 12,
+      "pj": 13,
       "g": 9,
-      "e": 2,
+      "e": 3,
       "p": 1,
-      "gf": 43,
-      "gc": 17,
+      "gf": 45,
+      "gc": 19,
       "dg": 26,
-      "puntosCalculados": 29,
-      "ajustePuntos": 1,
+      "puntosCalculados": 30,
+      "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
       "pos": 2,
       "equipo": "U.D. PAIOSACO H.AÑON",
       "pts": 27,
-      "pj": 12,
-      "g": 7,
+      "pj": 13,
+      "g": 8,
       "e": 3,
       "p": 2,
-      "gf": 41,
-      "gc": 24,
-      "dg": 17,
-      "puntosCalculados": 24,
-      "ajustePuntos": 3,
+      "gf": 44,
+      "gc": 26,
+      "dg": 18,
+      "puntosCalculados": 27,
+      "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
       "pos": 3,
       "equipo": "BETANZOS NORTE",
       "pts": 27,
-      "pj": 12,
-      "g": 8,
+      "pj": 13,
+      "g": 9,
       "e": 0,
       "p": 4,
-      "gf": 30,
-      "gc": 19,
-      "dg": 11,
-      "puntosCalculados": 24,
-      "ajustePuntos": 3,
+      "gf": 35,
+      "gc": 22,
+      "dg": 13,
+      "puntosCalculados": 27,
+      "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
@@ -27062,15 +28390,15 @@
       "pos": 5,
       "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "pts": 25,
-      "pj": 12,
+      "pj": 13,
       "g": 7,
-      "e": 3,
+      "e": 4,
       "p": 2,
-      "gf": 36,
-      "gc": 18,
+      "gf": 39,
+      "gc": 21,
       "dg": 18,
-      "puntosCalculados": 24,
-      "ajustePuntos": 1,
+      "puntosCalculados": 25,
+      "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
@@ -27092,13 +28420,13 @@
       "pos": 7,
       "equipo": "XUVENTUDE DORNEDA",
       "pts": 22,
-      "pj": 12,
+      "pj": 13,
       "g": 7,
       "e": 1,
-      "p": 4,
-      "gf": 29,
-      "gc": 31,
-      "dg": -2,
+      "p": 5,
+      "gf": 32,
+      "gc": 36,
+      "dg": -4,
       "puntosCalculados": 22,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
@@ -27107,43 +28435,43 @@
       "pos": 8,
       "equipo": "SPORTING BURGO",
       "pts": 18,
-      "pj": 12,
+      "pj": 13,
       "g": 5,
-      "e": 2,
+      "e": 3,
       "p": 5,
-      "gf": 25,
-      "gc": 30,
+      "gf": 28,
+      "gc": 33,
       "dg": -5,
-      "puntosCalculados": 17,
-      "ajustePuntos": 1,
+      "puntosCalculados": 18,
+      "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
       "pos": 9,
       "equipo": "LICEO DE MONELOS S.D.",
       "pts": 15,
-      "pj": 12,
-      "g": 5,
+      "pj": 13,
+      "g": 6,
       "e": 0,
       "p": 7,
-      "gf": 33,
-      "gc": 30,
-      "dg": 3,
-      "puntosCalculados": 15,
-      "ajustePuntos": 0,
+      "gf": 37,
+      "gc": 32,
+      "dg": 5,
+      "puntosCalculados": 18,
+      "ajustePuntos": -3,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
       "pos": 10,
       "equipo": "C.C.D. CURTIS",
       "pts": 14,
-      "pj": 12,
+      "pj": 13,
       "g": 2,
       "e": 5,
-      "p": 5,
-      "gf": 14,
-      "gc": 20,
-      "dg": -6,
+      "p": 6,
+      "gf": 16,
+      "gc": 23,
+      "dg": -7,
       "puntosCalculados": 11,
       "ajustePuntos": 3,
       "fuente": "FUTGAL_OFICIAL"
@@ -27167,15 +28495,15 @@
       "pos": 12,
       "equipo": "OZA DE LOS RÍOS",
       "pts": 13,
-      "pj": 12,
+      "pj": 13,
       "g": 4,
-      "e": 0,
+      "e": 1,
       "p": 8,
-      "gf": 19,
-      "gc": 33,
+      "gf": 21,
+      "gc": 35,
       "dg": -14,
-      "puntosCalculados": 12,
-      "ajustePuntos": 1,
+      "puntosCalculados": 13,
+      "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
@@ -27227,30 +28555,18 @@
       "pos": 16,
       "equipo": "C.D. SIGRAS",
       "pts": 6,
-      "pj": 12,
+      "pj": 13,
       "g": 2,
       "e": 0,
-      "p": 10,
-      "gf": 16,
-      "gc": 40,
-      "dg": -24,
+      "p": 11,
+      "gf": 18,
+      "gc": 44,
+      "dg": -26,
       "puntosCalculados": 6,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-12-12T21:19:49.131Z",
-  "fuenteClasificacionOficial": "FUTGAL",
-  "modoActualizacion": "fast",
-  "jornadasObjetivoRapido": [
-    13
-  ],
-  "ultimaActualizacionRapida": {
-    "fecha": "2026-12-12T21:19:44.231Z",
-    "jornada": 13,
-    "partidos": 8,
-    "resultadosLeidos": 0,
-    "actasConsultadas": 0,
-    "goleadoresActualizados": false
-  }
+  "fechaClasificacionOficial": "2026-12-12T21:24:42.586Z",
+  "fuenteClasificacionOficial": "FUTGAL"
 }
