@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-12-12T17:28:35.319Z",
+  "fechaExtraccion": "2026-12-12T21:19:44.231Z",
   "fuente": "FUTGAL",
   "temporada": "2026-2027",
   "competicion": "Veteranos - Primera Galicia",
@@ -25207,7 +25207,9 @@
           "resultado": null,
           "acta": null
         }
-      ]
+      ],
+      "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
+      "fechaActualizacionRapida": "2026-12-12T21:19:44.231Z"
     },
     {
       "numero": 14,
@@ -26999,7 +27001,7 @@
     {
       "pos": 1,
       "equipo": "SADA F.C. A NOSA VIÑA",
-      "pts": 29,
+      "pts": 30,
       "pj": 12,
       "g": 9,
       "e": 2,
@@ -27008,11 +27010,41 @@
       "gc": 17,
       "dg": 26,
       "puntosCalculados": 29,
-      "ajustePuntos": 0,
+      "ajustePuntos": 1,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
       "pos": 2,
+      "equipo": "U.D. PAIOSACO H.AÑON",
+      "pts": 27,
+      "pj": 12,
+      "g": 7,
+      "e": 3,
+      "p": 2,
+      "gf": 41,
+      "gc": 24,
+      "dg": 17,
+      "puntosCalculados": 24,
+      "ajustePuntos": 3,
+      "fuente": "FUTGAL_OFICIAL"
+    },
+    {
+      "pos": 3,
+      "equipo": "BETANZOS NORTE",
+      "pts": 27,
+      "pj": 12,
+      "g": 8,
+      "e": 0,
+      "p": 4,
+      "gf": 30,
+      "gc": 19,
+      "dg": 11,
+      "puntosCalculados": 24,
+      "ajustePuntos": 3,
+      "fuente": "FUTGAL_OFICIAL"
+    },
+    {
+      "pos": 4,
       "equipo": "CEDEIRA S.D.",
       "pts": 27,
       "pj": 13,
@@ -27027,9 +27059,9 @@
       "fuente": "FUTGAL_OFICIAL"
     },
     {
-      "pos": 3,
+      "pos": 5,
       "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "pts": 24,
+      "pts": 25,
       "pj": 12,
       "g": 7,
       "e": 3,
@@ -27038,37 +27070,7 @@
       "gc": 18,
       "dg": 18,
       "puntosCalculados": 24,
-      "ajustePuntos": 0,
-      "fuente": "FUTGAL_OFICIAL"
-    },
-    {
-      "pos": 4,
-      "equipo": "U.D. PAIOSACO H.AÑON",
-      "pts": 24,
-      "pj": 12,
-      "g": 7,
-      "e": 3,
-      "p": 2,
-      "gf": 41,
-      "gc": 24,
-      "dg": 17,
-      "puntosCalculados": 24,
-      "ajustePuntos": 0,
-      "fuente": "FUTGAL_OFICIAL"
-    },
-    {
-      "pos": 5,
-      "equipo": "BETANZOS NORTE",
-      "pts": 24,
-      "pj": 12,
-      "g": 8,
-      "e": 0,
-      "p": 4,
-      "gf": 30,
-      "gc": 19,
-      "dg": 11,
-      "puntosCalculados": 24,
-      "ajustePuntos": 0,
+      "ajustePuntos": 1,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
@@ -27104,7 +27106,7 @@
     {
       "pos": 8,
       "equipo": "SPORTING BURGO",
-      "pts": 17,
+      "pts": 18,
       "pj": 12,
       "g": 5,
       "e": 2,
@@ -27113,11 +27115,26 @@
       "gc": 30,
       "dg": -5,
       "puntosCalculados": 17,
-      "ajustePuntos": 0,
+      "ajustePuntos": 1,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
       "pos": 9,
+      "equipo": "LICEO DE MONELOS S.D.",
+      "pts": 15,
+      "pj": 12,
+      "g": 5,
+      "e": 0,
+      "p": 7,
+      "gf": 33,
+      "gc": 30,
+      "dg": 3,
+      "puntosCalculados": 15,
+      "ajustePuntos": 0,
+      "fuente": "FUTGAL_OFICIAL"
+    },
+    {
+      "pos": 10,
       "equipo": "C.C.D. CURTIS",
       "pts": 14,
       "pj": 12,
@@ -27132,7 +27149,7 @@
       "fuente": "FUTGAL_OFICIAL"
     },
     {
-      "pos": 10,
+      "pos": 11,
       "equipo": "SAN MARTIÑO S.D.",
       "pts": 14,
       "pj": 13,
@@ -27147,22 +27164,22 @@
       "fuente": "FUTGAL_OFICIAL"
     },
     {
-      "pos": 11,
-      "equipo": "LICEO DE MONELOS S.D.",
-      "pts": 12,
+      "pos": 12,
+      "equipo": "OZA DE LOS RÍOS",
+      "pts": 13,
       "pj": 12,
-      "g": 5,
+      "g": 4,
       "e": 0,
-      "p": 7,
-      "gf": 33,
-      "gc": 30,
-      "dg": 3,
-      "puntosCalculados": 15,
-      "ajustePuntos": -3,
+      "p": 8,
+      "gf": 19,
+      "gc": 33,
+      "dg": -14,
+      "puntosCalculados": 12,
+      "ajustePuntos": 1,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
-      "pos": 12,
+      "pos": 13,
       "equipo": "CAMPANAL DE LOUREDA F. C.",
       "pts": 12,
       "pj": 12,
@@ -27172,21 +27189,6 @@
       "gf": 22,
       "gc": 28,
       "dg": -6,
-      "puntosCalculados": 12,
-      "ajustePuntos": 0,
-      "fuente": "FUTGAL_OFICIAL"
-    },
-    {
-      "pos": 13,
-      "equipo": "OZA DE LOS RÍOS",
-      "pts": 12,
-      "pj": 12,
-      "g": 4,
-      "e": 0,
-      "p": 8,
-      "gf": 19,
-      "gc": 33,
-      "dg": -14,
       "puntosCalculados": 12,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
@@ -27237,6 +27239,18 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-12-12T17:28:46.816Z",
-  "fuenteClasificacionOficial": "FUTGAL"
+  "fechaClasificacionOficial": "2026-12-12T21:19:49.131Z",
+  "fuenteClasificacionOficial": "FUTGAL",
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    13
+  ],
+  "ultimaActualizacionRapida": {
+    "fecha": "2026-12-12T21:19:44.231Z",
+    "jornada": 13,
+    "partidos": 8,
+    "resultadosLeidos": 0,
+    "actasConsultadas": 0,
+    "goleadoresActualizados": false
+  }
 }
