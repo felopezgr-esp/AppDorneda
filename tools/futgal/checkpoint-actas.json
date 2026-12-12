@@ -53857,5 +53857,285 @@
       ]
     },
     "fuente": "extraido_10B"
+  },
+  "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478311&cod_acta=1478311": {
+    "ok": true,
+    "jornada": 13,
+    "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478311&cod_acta=1478311",
+    "acta": {
+      "temporada": "2026-2027",
+      "jornada": 13,
+      "fecha": "12-12-2026",
+      "hora": "16:00",
+      "local": "SAN MARTIÑO S.D.",
+      "visitante": "CEDEIRA S.D.",
+      "resultado_principal_raw": {
+        "local": null,
+        "visitante": null
+      },
+      "resultado": {
+        "local": 0,
+        "visitante": 0,
+        "texto": "0-0",
+        "fuente": "sin_goles"
+      },
+      "arbitro": "JUNCAL GARCIA, YANNICK",
+      "estadio": "As Tinajas Encrobas (Ayto Cerceda)",
+      "ciudad": "Cerceda",
+      "goles": [],
+      "equipo_local": {
+        "nombre": "SAN MARTIÑO S.D.",
+        "titulares": [
+          {
+            "dorsal": "1",
+            "jugador": "GONZALEZ LISTA, NICOLAS"
+          },
+          {
+            "dorsal": "3",
+            "jugador": "LOMBA MATA, FELIX"
+          },
+          {
+            "dorsal": "5",
+            "jugador": "RUMBO BOEDO, CARLOS"
+          },
+          {
+            "dorsal": "8",
+            "jugador": "CANEDO NIEVES, JOSE"
+          },
+          {
+            "dorsal": "9",
+            "jugador": "LAMAS SEÑARIS, GABINO J"
+          },
+          {
+            "dorsal": "10",
+            "jugador": "LAMAS CASTRO, ANGEL"
+          },
+          {
+            "dorsal": "11",
+            "jugador": "CASAS VARELA, MARCOS M"
+          },
+          {
+            "dorsal": "17",
+            "jugador": "QUEIJO ALVAREZ, DANIEL"
+          },
+          {
+            "dorsal": "21",
+            "jugador": "GESTO REGUEIRO, ALEJANDRO"
+          },
+          {
+            "dorsal": "26",
+            "jugador": "FARIÑA COSTA, JOSE A"
+          },
+          {
+            "dorsal": "28",
+            "jugador": "MOSQUERA CANOSA, MANUEL A"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "14",
+            "jugador": "ALONSO VAZQUEZ, ALEJANDRO"
+          },
+          {
+            "dorsal": "20",
+            "jugador": "CASTRO REGUEIRO, MIGUEL"
+          },
+          {
+            "dorsal": "23",
+            "jugador": "GUARDADO GESTO, JOSE MIGUEL"
+          },
+          {
+            "dorsal": "29",
+            "jugador": "LISTE OTERO, RICARDO A"
+          },
+          {
+            "dorsal": "30",
+            "jugador": "VAZQUEZ BERTOA, JOSE MANUEL"
+          }
+        ],
+        "cuerpo_tecnico": {
+          "delegado": "QUEIJO GONZALEZ, ALEJANDRO",
+          "entrenador": "No presenta"
+        },
+        "tarjetas": []
+      },
+      "equipo_visitante": {
+        "nombre": "CEDEIRA S.D.",
+        "titulares": [
+          {
+            "dorsal": "1",
+            "jugador": "YAñEZ PEREZ, JOSE"
+          },
+          {
+            "dorsal": "2",
+            "jugador": "LOPEZ RODRIGUEZ, JUAN M"
+          },
+          {
+            "dorsal": "3",
+            "jugador": "REY VICARIO, IGNACIO"
+          },
+          {
+            "dorsal": "9",
+            "jugador": "LOPEZ CASAL, VICTOR"
+          },
+          {
+            "dorsal": "10",
+            "jugador": "SERANTES PEREZ, IAGO"
+          },
+          {
+            "dorsal": "12",
+            "jugador": "MASEDA ALVAREZ, PABLO"
+          },
+          {
+            "dorsal": "15",
+            "jugador": "DORADO MARIÑA, OSCAR"
+          },
+          {
+            "dorsal": "16",
+            "jugador": "REY CRIBEIRO, MATEO"
+          },
+          {
+            "dorsal": "26",
+            "jugador": "NUÑEZ GONZALEZ, JAVIER"
+          },
+          {
+            "dorsal": "28",
+            "jugador": "VILELA PEREZ, JUAN"
+          },
+          {
+            "dorsal": "31",
+            "jugador": "ROJAS CEBALLOS, RICHARD ALEJANDRO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "13",
+            "jugador": "PITA LEONARDO, JESUS"
+          },
+          {
+            "dorsal": "8",
+            "jugador": "SANDE PUMAR, IVAN"
+          },
+          {
+            "dorsal": "19",
+            "jugador": "DEL RIO RODRIGUEZ, RAMON"
+          },
+          {
+            "dorsal": "21",
+            "jugador": "FERRERO PÉREZ, RUBÉN"
+          },
+          {
+            "dorsal": "22",
+            "jugador": "MARTINEZ LOPEZ, ALEJANDRO"
+          }
+        ],
+        "cuerpo_tecnico": {
+          "delegado": "ABELLA BOUZA, DAVID",
+          "entrenador": "No presenta"
+        },
+        "tarjetas": [
+          {
+            "tipo": "amarilla",
+            "minuto": "78'",
+            "jugador": "REY CRIBEIRO, MATEO"
+          },
+          {
+            "tipo": "amarilla",
+            "minuto": "81'",
+            "jugador": "SANDE PUMAR, IVAN"
+          }
+        ]
+      }
+    },
+    "validacion": {
+      "correcto": true,
+      "errores": [],
+      "pruebas": [
+        {
+          "prueba": "Temporada presente",
+          "ok": true,
+          "obtenido": "2026-2027"
+        },
+        {
+          "prueba": "Jornada presente",
+          "ok": true,
+          "obtenido": 13
+        },
+        {
+          "prueba": "Fecha presente",
+          "ok": true,
+          "obtenido": "12-12-2026"
+        },
+        {
+          "prueba": "Hora presente",
+          "ok": true,
+          "obtenido": "16:00"
+        },
+        {
+          "prueba": "Equipo local presente",
+          "ok": true,
+          "obtenido": "SAN MARTIÑO S.D."
+        },
+        {
+          "prueba": "Equipo visitante presente",
+          "ok": true,
+          "obtenido": "CEDEIRA S.D."
+        },
+        {
+          "prueba": "Resultado completo",
+          "ok": true,
+          "obtenido": "0-0"
+        },
+        {
+          "prueba": "Árbitro presente",
+          "ok": true,
+          "obtenido": "JUNCAL GARCIA, YANNICK"
+        },
+        {
+          "prueba": "Estadio presente",
+          "ok": true,
+          "obtenido": "As Tinajas Encrobas (Ayto Cerceda)"
+        },
+        {
+          "prueba": "Titulares local razonables",
+          "ok": true,
+          "obtenido": 11
+        },
+        {
+          "prueba": "Titulares visitante razonables",
+          "ok": true,
+          "obtenido": 11
+        },
+        {
+          "prueba": "Secuencia de goles coherente",
+          "ok": true,
+          "obtenido": []
+        },
+        {
+          "prueba": "Goleadores asignados al equipo correcto",
+          "ok": true,
+          "obtenido": []
+        },
+        {
+          "prueba": "Sin goles equivale a 0-0",
+          "ok": true,
+          "obtenido": "0-0"
+        },
+        {
+          "prueba": "Número de goles coincide con resultado",
+          "ok": true,
+          "obtenido": {
+            "filasGol": 0,
+            "totalMarcador": 0
+          }
+        },
+        {
+          "prueba": "Ningún marcador sin resolver",
+          "ok": true,
+          "obtenido": []
+        }
+      ]
+    },
+    "fuente": "extraido_10B"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-07T04:07:44.300Z",
+  "fecha": "2026-12-12T17:28:53.236Z",
   "fuente": "FUTGAL",
   "competicion": "Veteranos - Primera Galicia",
   "grupo": "A Coruña | 1ª División Veteranos",
@@ -72,11 +72,6 @@
       "goles": 6
     },
     {
-      "jugador": "REY CRIBEIRO, MATEO",
-      "equipo": "CEDEIRA S.D.",
-      "goles": 6
-    },
-    {
       "jugador": "FREIRE VAZQUEZ, JOSE L",
       "equipo": "BETANZOS NORTE",
       "goles": 6
@@ -84,6 +79,11 @@
     {
       "jugador": "LENDOIRO AGILDA, HECTOR",
       "equipo": "OZA DE LOS RÍOS",
+      "goles": 6
+    },
+    {
+      "jugador": "REY CRIBEIRO, MATEO",
+      "equipo": "CEDEIRA S.D.",
       "goles": 6
     },
     {
@@ -212,11 +212,6 @@
       "goles": 3
     },
     {
-      "jugador": "CASAS VARELA, MARCOS M",
-      "equipo": "SAN MARTIÑO S.D.",
-      "goles": 3
-    },
-    {
       "jugador": "PORTO CAMBLOR, PABLO",
       "equipo": "PORTAZGO S.D.",
       "goles": 3
@@ -224,6 +219,11 @@
     {
       "jugador": "PARIS LABANDEIRA, DAMIAN",
       "equipo": "SADA F.C. A NOSA VIÑA",
+      "goles": 3
+    },
+    {
+      "jugador": "CASAS VARELA, MARCOS M",
+      "equipo": "SAN MARTIÑO S.D.",
       "goles": 3
     },
     {
@@ -292,13 +292,13 @@
       "goles": 2
     },
     {
-      "jugador": "NUÑEZ GONZALEZ, JAVIER",
-      "equipo": "CEDEIRA S.D.",
+      "jugador": "REI LACACI, MARIO",
+      "equipo": "XUVENTUDE DORNEDA",
       "goles": 2
     },
     {
-      "jugador": "REI LACACI, MARIO",
-      "equipo": "XUVENTUDE DORNEDA",
+      "jugador": "NUÑEZ GONZALEZ, JAVIER",
+      "equipo": "CEDEIRA S.D.",
       "goles": 2
     },
     {
@@ -352,16 +352,6 @@
       "goles": 2
     },
     {
-      "jugador": "DORADO MARIÑA, OSCAR",
-      "equipo": "CEDEIRA S.D.",
-      "goles": 2
-    },
-    {
-      "jugador": "MASEDA ALVAREZ, PABLO",
-      "equipo": "CEDEIRA S.D.",
-      "goles": 2
-    },
-    {
       "jugador": "VAZQUEZ LIÑEIRA, PABLO",
       "equipo": "C.C.D. CURTIS",
       "goles": 2
@@ -372,8 +362,18 @@
       "goles": 2
     },
     {
+      "jugador": "DORADO MARIÑA, OSCAR",
+      "equipo": "CEDEIRA S.D.",
+      "goles": 2
+    },
+    {
       "jugador": "MARTINEZ VAZQUEZ, ALFONSO",
       "equipo": "SADA F.C. A NOSA VIÑA",
+      "goles": 2
+    },
+    {
+      "jugador": "MASEDA ALVAREZ, PABLO",
+      "equipo": "CEDEIRA S.D.",
       "goles": 2
     },
     {
@@ -602,11 +602,6 @@
       "goles": 1
     },
     {
-      "jugador": "ROJAS CEBALLOS, RICHARD ALEJANDRO",
-      "equipo": "CEDEIRA S.D.",
-      "goles": 1
-    },
-    {
       "jugador": "RODO VERDIA, OSCAR",
       "equipo": "U.D. PAIOSACO H.AÑON",
       "goles": 1
@@ -662,7 +657,7 @@
       "goles": 1
     },
     {
-      "jugador": "DEL RIO RODRIGUEZ, RAMON",
+      "jugador": "ROJAS CEBALLOS, RICHARD ALEJANDRO",
       "equipo": "CEDEIRA S.D.",
       "goles": 1
     },
@@ -702,18 +697,8 @@
       "goles": 1
     },
     {
-      "jugador": "RUMBO BOEDO, CARLOS",
-      "equipo": "SAN MARTIÑO S.D.",
-      "goles": 1
-    },
-    {
       "jugador": "RUMBO SUAREZ, ROBERTO",
       "equipo": "XUVENTUDE DORNEDA",
-      "goles": 1
-    },
-    {
-      "jugador": "VILELA PEREZ, JUAN",
-      "equipo": "CEDEIRA S.D.",
       "goles": 1
     },
     {
@@ -732,8 +717,8 @@
       "goles": 1
     },
     {
-      "jugador": "CASTRO REGUEIRO, MIGUEL",
-      "equipo": "SAN MARTIÑO S.D.",
+      "jugador": "DEL RIO RODRIGUEZ, RAMON",
+      "equipo": "CEDEIRA S.D.",
       "goles": 1
     },
     {
@@ -747,8 +732,18 @@
       "goles": 1
     },
     {
+      "jugador": "RUMBO BOEDO, CARLOS",
+      "equipo": "SAN MARTIÑO S.D.",
+      "goles": 1
+    },
+    {
       "jugador": "SANDE DOPAZO, YAGO",
       "equipo": "U.D. NARAHIO",
+      "goles": 1
+    },
+    {
+      "jugador": "VILELA PEREZ, JUAN",
+      "equipo": "CEDEIRA S.D.",
       "goles": 1
     },
     {
@@ -764,6 +759,11 @@
     {
       "jugador": "CHICO LAGO, MARCOS",
       "equipo": "XUVENTUDE DORNEDA",
+      "goles": 1
+    },
+    {
+      "jugador": "CASTRO REGUEIRO, MIGUEL",
+      "equipo": "SAN MARTIÑO S.D.",
       "goles": 1
     }
   ]

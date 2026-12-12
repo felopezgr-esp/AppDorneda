@@ -1,7 +1,7 @@
 {
-  "fechaExtraccion": "2026-12-12T17:24:12.352Z",
+  "fechaExtraccion": "2026-12-12T17:28:46.816Z",
   "fuente": "FUTGAL",
-  "jornada": 12,
+  "jornada": 13,
   "filas": [
     {
       "pos": 1,
@@ -21,15 +21,15 @@
     {
       "pos": 2,
       "equipo": "CEDEIRA S.D.",
-      "pts": 26,
-      "pj": 12,
+      "pts": 27,
+      "pj": 13,
       "g": 8,
-      "e": 2,
+      "e": 3,
       "p": 2,
       "gf": 33,
       "gc": 23,
       "dg": 10,
-      "puntosCalculados": 26,
+      "puntosCalculados": 27,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
@@ -141,15 +141,15 @@
     {
       "pos": 10,
       "equipo": "SAN MARTIÑO S.D.",
-      "pts": 13,
-      "pj": 12,
+      "pts": 14,
+      "pj": 13,
       "g": 4,
-      "e": 1,
+      "e": 2,
       "p": 7,
       "gf": 19,
       "gc": 30,
       "dg": -11,
-      "puntosCalculados": 13,
+      "puntosCalculados": 14,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },

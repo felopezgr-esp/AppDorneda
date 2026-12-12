@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-12-12T17:24:06.512Z",
+  "fechaExtraccion": "2026-12-12T17:28:35.319Z",
   "fuente": "FUTGAL",
   "temporada": "2026-2027",
   "competicion": "Veteranos - Primera Galicia",
@@ -26,8 +26,8 @@
   ],
   "totalJornadas": 30,
   "totalPartidos": 240,
-  "totalActasDetectadas": 96,
-  "totalActasIntegradas": 96,
+  "totalActasDetectadas": 97,
+  "totalActasIntegradas": 97,
   "jornadas": [
     {
       "numero": 1,
@@ -24933,60 +24933,198 @@
     {
       "numero": 13,
       "totalPartidos": 8,
-      "totalActasDetectadas": 0,
-      "totalActasIntegradas": 0,
+      "totalActasDetectadas": 1,
+      "totalActasIntegradas": 1,
       "actasPendientes": [],
       "partidos": [
         {
           "orden": 1,
-          "local": "OZA DE LOS RÍOS",
-          "visitante": "SADA F.C. A NOSA VIÑA",
-          "fecha": "12-12-2026",
-          "hora": "18:15",
-          "campo": "O Loureiro (Oza De Los Ríos)",
-          "estado": "PROGRAMADO",
-          "actaDisponible": false,
-          "resultado": null,
-          "acta": null
-        },
-        {
-          "orden": 2,
-          "local": "SPORTING BURGO",
-          "visitante": "CLUB DEPORTIVO NARON SILVER CATERING",
-          "fecha": "12-12-2026",
-          "hora": "18:00",
-          "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo",
-          "estado": "PROGRAMADO",
-          "actaDisponible": false,
-          "resultado": null,
-          "acta": null
-        },
-        {
-          "orden": 3,
-          "local": "BETANZOS NORTE",
-          "visitante": "XUVENTUDE DORNEDA",
-          "fecha": "12-12-2026",
-          "hora": "20:00",
-          "campo": "O Carregal (Betanzos)",
-          "estado": "PROGRAMADO",
-          "actaDisponible": false,
-          "resultado": null,
-          "acta": null
-        },
-        {
-          "orden": 4,
           "local": "SAN MARTIÑO S.D.",
           "visitante": "CEDEIRA S.D.",
           "fecha": "12-12-2026",
           "hora": "16:00",
           "campo": "As Tinajas Encrobas (Ayto Cerceda)",
-          "estado": "PROGRAMADO",
-          "actaDisponible": false,
-          "resultado": null,
-          "acta": null
+          "estado": "FINALIZADO",
+          "actaDisponible": true,
+          "resultado": {
+            "local": 0,
+            "visitante": 0,
+            "texto": "0-0",
+            "fuente": "sin_goles"
+          },
+          "acta": {
+            "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478311&cod_acta=1478311",
+            "arbitro": "JUNCAL GARCIA, YANNICK",
+            "estadio": "As Tinajas Encrobas (Ayto Cerceda)",
+            "ciudad": "Cerceda",
+            "goles": [],
+            "equipo_local": {
+              "nombre": "SAN MARTIÑO S.D.",
+              "titulares": [
+                {
+                  "dorsal": "1",
+                  "jugador": "GONZALEZ LISTA, NICOLAS"
+                },
+                {
+                  "dorsal": "3",
+                  "jugador": "LOMBA MATA, FELIX"
+                },
+                {
+                  "dorsal": "5",
+                  "jugador": "RUMBO BOEDO, CARLOS"
+                },
+                {
+                  "dorsal": "8",
+                  "jugador": "CANEDO NIEVES, JOSE"
+                },
+                {
+                  "dorsal": "9",
+                  "jugador": "LAMAS SEÑARIS, GABINO J"
+                },
+                {
+                  "dorsal": "10",
+                  "jugador": "LAMAS CASTRO, ANGEL"
+                },
+                {
+                  "dorsal": "11",
+                  "jugador": "CASAS VARELA, MARCOS M"
+                },
+                {
+                  "dorsal": "17",
+                  "jugador": "QUEIJO ALVAREZ, DANIEL"
+                },
+                {
+                  "dorsal": "21",
+                  "jugador": "GESTO REGUEIRO, ALEJANDRO"
+                },
+                {
+                  "dorsal": "26",
+                  "jugador": "FARIÑA COSTA, JOSE A"
+                },
+                {
+                  "dorsal": "28",
+                  "jugador": "MOSQUERA CANOSA, MANUEL A"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "14",
+                  "jugador": "ALONSO VAZQUEZ, ALEJANDRO"
+                },
+                {
+                  "dorsal": "20",
+                  "jugador": "CASTRO REGUEIRO, MIGUEL"
+                },
+                {
+                  "dorsal": "23",
+                  "jugador": "GUARDADO GESTO, JOSE MIGUEL"
+                },
+                {
+                  "dorsal": "29",
+                  "jugador": "LISTE OTERO, RICARDO A"
+                },
+                {
+                  "dorsal": "30",
+                  "jugador": "VAZQUEZ BERTOA, JOSE MANUEL"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "delegado": "QUEIJO GONZALEZ, ALEJANDRO",
+                "entrenador": "No presenta"
+              },
+              "tarjetas": []
+            },
+            "equipo_visitante": {
+              "nombre": "CEDEIRA S.D.",
+              "titulares": [
+                {
+                  "dorsal": "1",
+                  "jugador": "YAñEZ PEREZ, JOSE"
+                },
+                {
+                  "dorsal": "2",
+                  "jugador": "LOPEZ RODRIGUEZ, JUAN M"
+                },
+                {
+                  "dorsal": "3",
+                  "jugador": "REY VICARIO, IGNACIO"
+                },
+                {
+                  "dorsal": "9",
+                  "jugador": "LOPEZ CASAL, VICTOR"
+                },
+                {
+                  "dorsal": "10",
+                  "jugador": "SERANTES PEREZ, IAGO"
+                },
+                {
+                  "dorsal": "12",
+                  "jugador": "MASEDA ALVAREZ, PABLO"
+                },
+                {
+                  "dorsal": "15",
+                  "jugador": "DORADO MARIÑA, OSCAR"
+                },
+                {
+                  "dorsal": "16",
+                  "jugador": "REY CRIBEIRO, MATEO"
+                },
+                {
+                  "dorsal": "26",
+                  "jugador": "NUÑEZ GONZALEZ, JAVIER"
+                },
+                {
+                  "dorsal": "28",
+                  "jugador": "VILELA PEREZ, JUAN"
+                },
+                {
+                  "dorsal": "31",
+                  "jugador": "ROJAS CEBALLOS, RICHARD ALEJANDRO"
+                }
+              ],
+              "suplentes": [
+                {
+                  "dorsal": "13",
+                  "jugador": "PITA LEONARDO, JESUS"
+                },
+                {
+                  "dorsal": "8",
+                  "jugador": "SANDE PUMAR, IVAN"
+                },
+                {
+                  "dorsal": "19",
+                  "jugador": "DEL RIO RODRIGUEZ, RAMON"
+                },
+                {
+                  "dorsal": "21",
+                  "jugador": "FERRERO PÉREZ, RUBÉN"
+                },
+                {
+                  "dorsal": "22",
+                  "jugador": "MARTINEZ LOPEZ, ALEJANDRO"
+                }
+              ],
+              "cuerpo_tecnico": {
+                "delegado": "ABELLA BOUZA, DAVID",
+                "entrenador": "No presenta"
+              },
+              "tarjetas": [
+                {
+                  "tipo": "amarilla",
+                  "minuto": "78'",
+                  "jugador": "REY CRIBEIRO, MATEO"
+                },
+                {
+                  "tipo": "amarilla",
+                  "minuto": "81'",
+                  "jugador": "SANDE PUMAR, IVAN"
+                }
+              ]
+            }
+          }
         },
         {
-          "orden": 5,
+          "orden": 2,
           "local": "U.D. PAIOSACO H.AÑON",
           "visitante": "C.C.D. CURTIS",
           "fecha": "12-12-2026",
@@ -24998,12 +25136,48 @@
           "acta": null
         },
         {
-          "orden": 6,
+          "orden": 3,
+          "local": "SPORTING BURGO",
+          "visitante": "CLUB DEPORTIVO NARON SILVER CATERING",
+          "fecha": "12-12-2026",
+          "hora": "18:00",
+          "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo",
+          "estado": "PROGRAMADO",
+          "actaDisponible": false,
+          "resultado": null,
+          "acta": null
+        },
+        {
+          "orden": 4,
           "local": "C.D. SIGRAS",
           "visitante": "LICEO DE MONELOS S.D.",
           "fecha": "12-12-2026",
           "hora": "18:00",
           "campo": "Os Pinares, (Brexo Lema)",
+          "estado": "PROGRAMADO",
+          "actaDisponible": false,
+          "resultado": null,
+          "acta": null
+        },
+        {
+          "orden": 5,
+          "local": "OZA DE LOS RÍOS",
+          "visitante": "SADA F.C. A NOSA VIÑA",
+          "fecha": "12-12-2026",
+          "hora": "18:15",
+          "campo": "O Loureiro (Oza De Los Ríos)",
+          "estado": "PROGRAMADO",
+          "actaDisponible": false,
+          "resultado": null,
+          "acta": null
+        },
+        {
+          "orden": 6,
+          "local": "BETANZOS NORTE",
+          "visitante": "XUVENTUDE DORNEDA",
+          "fecha": "12-12-2026",
+          "hora": "20:00",
+          "campo": "O Carregal (Betanzos)",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
@@ -25033,9 +25207,7 @@
           "resultado": null,
           "acta": null
         }
-      ],
-      "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-12-12T17:24:06.512Z"
+      ]
     },
     {
       "numero": 14,
@@ -26842,15 +27014,15 @@
     {
       "pos": 2,
       "equipo": "CEDEIRA S.D.",
-      "pts": 26,
-      "pj": 12,
+      "pts": 27,
+      "pj": 13,
       "g": 8,
-      "e": 2,
+      "e": 3,
       "p": 2,
       "gf": 33,
       "gc": 23,
       "dg": 10,
-      "puntosCalculados": 26,
+      "puntosCalculados": 27,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
@@ -26962,15 +27134,15 @@
     {
       "pos": 10,
       "equipo": "SAN MARTIÑO S.D.",
-      "pts": 13,
-      "pj": 12,
+      "pts": 14,
+      "pj": 13,
       "g": 4,
-      "e": 1,
+      "e": 2,
       "p": 7,
       "gf": 19,
       "gc": 30,
       "dg": -11,
-      "puntosCalculados": 13,
+      "puntosCalculados": 14,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
@@ -27065,18 +27237,6 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-12-12T17:24:12.352Z",
-  "fuenteClasificacionOficial": "FUTGAL",
-  "modoActualizacion": "fast",
-  "jornadasObjetivoRapido": [
-    13
-  ],
-  "ultimaActualizacionRapida": {
-    "fecha": "2026-12-12T17:24:06.512Z",
-    "jornada": 13,
-    "partidos": 8,
-    "resultadosLeidos": 0,
-    "actasConsultadas": 0,
-    "goleadoresActualizados": false
-  }
+  "fechaClasificacionOficial": "2026-12-12T17:28:46.816Z",
+  "fuenteClasificacionOficial": "FUTGAL"
 }
