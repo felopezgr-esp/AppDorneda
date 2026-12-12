@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-07T04:07:12.628Z",
+  "fecha": "2026-12-12T17:24:06.518Z",
   "metodo": "10E_futgal_fresco_con_checkpoint_solo_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -954,29 +954,29 @@
           "local": "OZA DE LOS RÍOS",
           "visitante": "SADA F.C. A NOSA VIÑA",
           "fecha": "12-12-2026",
-          "hora": null,
+          "hora": "18:15",
           "campo": "O Loureiro (Oza De Los Ríos)"
         },
         {
           "local": "SPORTING BURGO",
           "visitante": "CLUB DEPORTIVO NARON SILVER CATERING",
           "fecha": "12-12-2026",
-          "hora": null,
+          "hora": "18:00",
           "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo"
         },
         {
           "local": "BETANZOS NORTE",
           "visitante": "XUVENTUDE DORNEDA",
           "fecha": "12-12-2026",
-          "hora": null,
+          "hora": "20:00",
           "campo": "O Carregal (Betanzos)"
         },
         {
           "local": "SAN MARTIÑO S.D.",
           "visitante": "CEDEIRA S.D.",
           "fecha": "12-12-2026",
-          "hora": null,
-          "campo": "A Revolta (Queixas)"
+          "hora": "16:00",
+          "campo": "As Tinajas Encrobas (Ayto Cerceda)"
         },
         {
           "local": "U.D. PAIOSACO H.AÑON",
@@ -2184,5 +2184,9 @@
       "origenDatos": "FUTGAL_FRESCO",
       "fechaLecturaFresca": "2026-12-07T04:07:10.424Z"
     }
+  ],
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    13
   ]
 }
