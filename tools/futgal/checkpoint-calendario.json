@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-13T16:10:18.500Z",
+  "fecha": "2026-12-13T16:14:14.978Z",
   "metodo": "10E_futgal_fresco_con_checkpoint_solo_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -82,7 +82,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478211&cod_acta=1478211"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:05:41.285Z"
+      "fechaLecturaFresca": "2026-12-13T16:10:59.348Z"
     },
     {
       "numero": 2,
@@ -160,7 +160,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478217&cod_acta=1478217"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:05:46.844Z"
+      "fechaLecturaFresca": "2026-12-13T16:11:03.865Z"
     },
     {
       "numero": 3,
@@ -238,7 +238,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478229&cod_acta=1478229"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:05:52.831Z"
+      "fechaLecturaFresca": "2026-12-13T16:11:08.554Z"
     },
     {
       "numero": 4,
@@ -316,7 +316,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478237&cod_acta=1478237"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:05:59.570Z"
+      "fechaLecturaFresca": "2026-12-13T16:11:13.032Z"
     },
     {
       "numero": 5,
@@ -394,7 +394,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478244&cod_acta=1478244"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:06:13.440Z"
+      "fechaLecturaFresca": "2026-12-13T16:11:26.085Z"
     },
     {
       "numero": 6,
@@ -472,7 +472,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478248&cod_acta=1478248"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:06:19.042Z"
+      "fechaLecturaFresca": "2026-12-13T16:11:31.003Z"
     },
     {
       "numero": 7,
@@ -550,7 +550,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478263&cod_acta=1478263"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:06:24.595Z"
+      "fechaLecturaFresca": "2026-12-13T16:11:35.949Z"
     },
     {
       "numero": 8,
@@ -628,7 +628,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478269&cod_acta=1478269"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:06:29.992Z"
+      "fechaLecturaFresca": "2026-12-13T16:11:40.295Z"
     },
     {
       "numero": 9,
@@ -706,7 +706,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478274&cod_acta=1478274"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:06:43.415Z"
+      "fechaLecturaFresca": "2026-12-13T16:11:52.687Z"
     },
     {
       "numero": 10,
@@ -784,7 +784,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478402&cod_acta=1478402"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:06:48.808Z"
+      "fechaLecturaFresca": "2026-12-13T16:11:57.152Z"
     },
     {
       "numero": 11,
@@ -862,7 +862,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478291&cod_acta=1478291"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:06:54.261Z"
+      "fechaLecturaFresca": "2026-12-13T16:12:02.081Z"
     },
     {
       "numero": 12,
@@ -940,7 +940,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478302&cod_acta=1478302"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:06:59.794Z"
+      "fechaLecturaFresca": "2026-12-13T16:12:06.683Z"
     },
     {
       "numero": 13,
@@ -983,13 +983,7 @@
           "visitante": "SADA F.C. A NOSA VIÑA",
           "fecha": "12-12-2026",
           "hora": "18:15",
-          "campo": "O Loureiro (Oza De Los Ríos)",
-          "resultado": {
-            "local": 2,
-            "visitante": 2,
-            "texto": "2-2",
-            "fuente": "FUTGAL_JORNADA_RAPIDA"
-          }
+          "campo": "O Loureiro (Oza De Los Ríos)"
         },
         {
           "local": "BETANZOS NORTE",
@@ -1024,7 +1018,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478308&cod_acta=1478308"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:07:13.125Z"
+      "fechaLecturaFresca": "2026-12-13T16:12:19.270Z"
     },
     {
       "numero": 14,
@@ -1093,7 +1087,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:07:19.624Z"
+      "fechaLecturaFresca": "2026-12-13T16:12:24.375Z"
     },
     {
       "numero": 15,
@@ -1162,7 +1156,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:07:25.418Z"
+      "fechaLecturaFresca": "2026-12-13T16:12:28.954Z"
     },
     {
       "numero": 16,
@@ -1231,7 +1225,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:07:30.962Z"
+      "fechaLecturaFresca": "2026-12-13T16:12:33.862Z"
     },
     {
       "numero": 17,
@@ -1300,7 +1294,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:07:44.768Z"
+      "fechaLecturaFresca": "2026-12-13T16:12:46.475Z"
     },
     {
       "numero": 18,
@@ -1369,7 +1363,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:07:50.638Z"
+      "fechaLecturaFresca": "2026-12-13T16:12:51.286Z"
     },
     {
       "numero": 19,
@@ -1438,7 +1432,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:07:56.042Z"
+      "fechaLecturaFresca": "2026-12-13T16:12:55.897Z"
     },
     {
       "numero": 20,
@@ -1507,7 +1501,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:08:02.353Z"
+      "fechaLecturaFresca": "2026-12-13T16:13:00.833Z"
     },
     {
       "numero": 21,
@@ -1576,7 +1570,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:08:15.775Z"
+      "fechaLecturaFresca": "2026-12-13T16:13:13.506Z"
     },
     {
       "numero": 22,
@@ -1645,7 +1639,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:08:21.177Z"
+      "fechaLecturaFresca": "2026-12-13T16:13:18.085Z"
     },
     {
       "numero": 23,
@@ -1714,7 +1708,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:08:26.591Z"
+      "fechaLecturaFresca": "2026-12-13T16:13:22.659Z"
     },
     {
       "numero": 24,
@@ -1783,7 +1777,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:08:31.978Z"
+      "fechaLecturaFresca": "2026-12-13T16:13:27.752Z"
     },
     {
       "numero": 25,
@@ -1852,7 +1846,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:08:45.311Z"
+      "fechaLecturaFresca": "2026-12-13T16:13:40.605Z"
     },
     {
       "numero": 26,
@@ -1921,7 +1915,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:08:51.214Z"
+      "fechaLecturaFresca": "2026-12-13T16:13:45.214Z"
     },
     {
       "numero": 27,
@@ -1990,7 +1984,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:08:57.578Z"
+      "fechaLecturaFresca": "2026-12-13T16:13:50.464Z"
     },
     {
       "numero": 28,
@@ -2059,7 +2053,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:09:03.325Z"
+      "fechaLecturaFresca": "2026-12-13T16:13:55.532Z"
     },
     {
       "numero": 29,
@@ -2128,7 +2122,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:09:16.842Z"
+      "fechaLecturaFresca": "2026-12-13T16:14:08.189Z"
     },
     {
       "numero": 30,
@@ -2197,11 +2191,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:09:22.520Z"
+      "fechaLecturaFresca": "2026-12-13T16:14:12.773Z"
     }
-  ],
-  "modoActualizacion": "fast",
-  "jornadasObjetivoRapido": [
-    13
   ]
 }

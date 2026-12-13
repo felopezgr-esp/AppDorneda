@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-12-13T16:10:18.496Z",
+  "fechaExtraccion": "2026-12-13T16:14:14.996Z",
   "fuente": "FUTGAL",
   "temporada": "2026-2027",
   "competicion": "Veteranos - Primera Galicia",
@@ -25961,7 +25961,7 @@
             "local": 2,
             "visitante": 2,
             "texto": "2-2",
-            "fuente": "FUTGAL_JORNADA_RAPIDA"
+            "fuente": "secuencia_goles_validada"
           },
           "acta": {
             "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478304&cod_acta=1478304",
@@ -27002,9 +27002,7 @@
             }
           }
         }
-      ],
-      "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-12-13T16:10:18.495Z"
+      ]
     },
     {
       "numero": 14,
@@ -29034,18 +29032,6 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-12-13T16:10:23.656Z",
-  "fuenteClasificacionOficial": "FUTGAL",
-  "modoActualizacion": "fast",
-  "jornadasObjetivoRapido": [
-    13
-  ],
-  "ultimaActualizacionRapida": {
-    "fecha": "2026-12-13T16:10:18.496Z",
-    "jornada": 13,
-    "partidos": 8,
-    "resultadosLeidos": 1,
-    "actasConsultadas": 0,
-    "goleadoresActualizados": false
-  }
+  "fechaClasificacionOficial": "2026-12-13T16:14:30.670Z",
+  "fuenteClasificacionOficial": "FUTGAL"
 }
