@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-12-12T21:27:50.775Z",
+  "fechaExtraccion": "2026-12-13T05:31:38.905Z",
   "fuente": "FUTGAL",
   "temporada": "2026-2027",
   "competicion": "Veteranos - Primera Galicia",
@@ -26537,7 +26537,9 @@
           "resultado": null,
           "acta": null
         }
-      ]
+      ],
+      "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
+      "fechaActualizacionRapida": "2026-12-13T05:31:38.904Z"
     },
     {
       "numero": 14,
@@ -28567,6 +28569,18 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-12-12T21:25:16.424Z",
-  "fuenteClasificacionOficial": "FUTGAL_ULTIMA_VALIDA"
+  "fechaClasificacionOficial": "2026-12-13T05:31:44.365Z",
+  "fuenteClasificacionOficial": "FUTGAL",
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    13
+  ],
+  "ultimaActualizacionRapida": {
+    "fecha": "2026-12-13T05:31:38.905Z",
+    "jornada": 13,
+    "partidos": 8,
+    "resultadosLeidos": 0,
+    "actasConsultadas": 0,
+    "goleadoresActualizados": false
+  }
 }
