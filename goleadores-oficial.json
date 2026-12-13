@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-12T21:24:49.479Z",
+  "fecha": "2026-12-13T16:10:01.184Z",
   "fuente": "FUTGAL",
   "competicion": "Veteranos - Primera Galicia",
   "grupo": "A Coruña | 1ª División Veteranos",
@@ -49,6 +49,11 @@
     {
       "jugador": "ROCHA GESTAL, GONZALO",
       "equipo": "LICEO DE MONELOS S.D.",
+      "goles": 8
+    },
+    {
+      "jugador": "TUSET ARIJON, RUBEN",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 8
     },
     {
@@ -117,18 +122,18 @@
       "goles": 5
     },
     {
-      "jugador": "PENA GOMEZ, JOSE",
-      "equipo": "U.D. NARAHIO",
-      "goles": 5
-    },
-    {
       "jugador": "ALONSO AÑON, JAVIER",
       "equipo": "U.D. PAIOSACO H.AÑON",
       "goles": 5
     },
     {
-      "jugador": "TUSET ARIJON, RUBEN",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "jugador": "PENA GOMEZ, JOSE",
+      "equipo": "U.D. NARAHIO",
+      "goles": 5
+    },
+    {
+      "jugador": "DA SILVA ALVES, JONATHAN LOIS",
+      "equipo": "PORTAZGO S.D.",
       "goles": 5
     },
     {
@@ -137,13 +142,13 @@
       "goles": 4
     },
     {
-      "jugador": "RIOS LAMAS, DANIEL",
-      "equipo": "U.D. NARAHIO",
+      "jugador": "LÓPEZ FERNÁNDEZ, MARCOS",
+      "equipo": "PORTAZGO S.D.",
       "goles": 4
     },
     {
-      "jugador": "LÓPEZ FERNÁNDEZ, MARCOS",
-      "equipo": "PORTAZGO S.D.",
+      "jugador": "RIOS LAMAS, DANIEL",
+      "equipo": "U.D. NARAHIO",
       "goles": 4
     },
     {
@@ -172,18 +177,23 @@
       "goles": 4
     },
     {
+      "jugador": "GOMEZ CASTRO, JOSE M",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "goles": 4
+    },
+    {
       "jugador": "SAR VARELA, JORGE",
       "equipo": "C.D. SIGRAS",
       "goles": 4
     },
     {
-      "jugador": "DA SILVA ALVES, JONATHAN LOIS",
-      "equipo": "PORTAZGO S.D.",
+      "jugador": "VARELA BERTOA, RUBEN",
+      "equipo": "U.D. PAIOSACO H.AÑON",
       "goles": 4
     },
     {
-      "jugador": "VARELA BERTOA, RUBEN",
-      "equipo": "U.D. PAIOSACO H.AÑON",
+      "jugador": "SOTO MIRANDA, OSCAR",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 4
     },
     {
@@ -217,11 +227,6 @@
       "goles": 3
     },
     {
-      "jugador": "PORTO CAMBLOR, PABLO",
-      "equipo": "PORTAZGO S.D.",
-      "goles": 3
-    },
-    {
       "jugador": "BARRAL TABOAS, MARCOS",
       "equipo": "SPORTING BURGO",
       "goles": 3
@@ -237,8 +242,8 @@
       "goles": 3
     },
     {
-      "jugador": "GOMEZ CASTRO, JOSE M",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "jugador": "PORTO CAMBLOR, PABLO",
+      "equipo": "PORTAZGO S.D.",
       "goles": 3
     },
     {
@@ -252,13 +257,13 @@
       "goles": 3
     },
     {
-      "jugador": "SANCHEZ BLANCO, IVAN",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "jugador": "VAZQUEZ LIÑEIRA, PABLO",
+      "equipo": "C.C.D. CURTIS",
       "goles": 3
     },
     {
-      "jugador": "VAZQUEZ LIÑEIRA, PABLO",
-      "equipo": "C.C.D. CURTIS",
+      "jugador": "SANCHEZ BLANCO, IVAN",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 3
     },
     {
@@ -312,6 +317,11 @@
       "goles": 2
     },
     {
+      "jugador": "SANCHES NETO, ELIAS",
+      "equipo": "PORTAZGO S.D.",
+      "goles": 2
+    },
+    {
       "jugador": "GONZALEZ SOUTO, DAVID",
       "equipo": "PORTAZGO S.D.",
       "goles": 2
@@ -357,6 +367,11 @@
       "goles": 2
     },
     {
+      "jugador": "SANTISO LOPEZ, BORJA",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "goles": 2
+    },
+    {
       "jugador": "ROJO ALONSO, DIEGO",
       "equipo": "C.D. SIGRAS",
       "goles": 2
@@ -397,23 +412,18 @@
       "goles": 2
     },
     {
-      "jugador": "SOTO MIRANDA, OSCAR",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
-      "goles": 2
-    },
-    {
       "jugador": "RODRIGUEZ RICO, DAVID",
       "equipo": "C.C.D. CURTIS",
       "goles": 2
     },
     {
-      "jugador": "MAROÑO BOEDO, IVAN",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "jugador": "PAREDES CARRO, MARTIN",
+      "equipo": "BETANZOS NORTE",
       "goles": 2
     },
     {
-      "jugador": "PAREDES CARRO, MARTIN",
-      "equipo": "BETANZOS NORTE",
+      "jugador": "MAROÑO BOEDO, IVAN",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 2
     },
     {
@@ -452,18 +462,8 @@
       "goles": 1
     },
     {
-      "jugador": "BLANCO MUIÑO, IAGO",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
-      "goles": 1
-    },
-    {
       "jugador": "IGLESIAS GARCIA, PABLO",
       "equipo": "C.D. SIGRAS",
-      "goles": 1
-    },
-    {
-      "jugador": "GRILLO SUAREZ, GONZALO M",
-      "equipo": "PORTAZGO S.D.",
       "goles": 1
     },
     {
@@ -487,6 +487,16 @@
       "goles": 1
     },
     {
+      "jugador": "BLANCO MUIÑO, IAGO",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "goles": 1
+    },
+    {
+      "jugador": "GRILLO SUAREZ, GONZALO M",
+      "equipo": "PORTAZGO S.D.",
+      "goles": 1
+    },
+    {
       "jugador": "VEGA PEREZ, BORJA",
       "equipo": "C.C.D. CURTIS",
       "goles": 1
@@ -494,11 +504,6 @@
     {
       "jugador": "PUENTE LONGUEIRA, JORGE",
       "equipo": "XUVENTUDE DORNEDA",
-      "goles": 1
-    },
-    {
-      "jugador": "VARELA GEREMIAS, DAVID",
-      "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
     {
@@ -517,11 +522,6 @@
       "goles": 1
     },
     {
-      "jugador": "SANCHES NETO, ELIAS",
-      "equipo": "PORTAZGO S.D.",
-      "goles": 1
-    },
-    {
       "jugador": "CASTRO VARELA, IAGO",
       "equipo": "CLUB DEPORTIVO NARON SILVER CATERING",
       "goles": 1
@@ -532,13 +532,13 @@
       "goles": 1
     },
     {
-      "jugador": "SABIO SANCHEZ, RUBEN",
-      "equipo": "SPORTING BURGO",
+      "jugador": "VARELA GEREMIAS, DAVID",
+      "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
     {
-      "jugador": "CANCELO MARTINEZ, MARCOS",
-      "equipo": "PORTAZGO S.D.",
+      "jugador": "SABIO SANCHEZ, RUBEN",
+      "equipo": "SPORTING BURGO",
       "goles": 1
     },
     {
@@ -562,6 +562,11 @@
       "goles": 1
     },
     {
+      "jugador": "CANCELO MARTINEZ, MARCOS",
+      "equipo": "PORTAZGO S.D.",
+      "goles": 1
+    },
+    {
       "jugador": "PISOS COPPA, BORJA",
       "equipo": "LICEO DE MONELOS S.D.",
       "goles": 1
@@ -577,11 +582,6 @@
       "goles": 1
     },
     {
-      "jugador": "LOPEZ BAO, JUAN M",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
-      "goles": 1
-    },
-    {
       "jugador": "MAGAN LABORA, MIGUEL",
       "equipo": "SPORTING BURGO",
       "goles": 1
@@ -589,11 +589,6 @@
     {
       "jugador": "FARIñA CANITO, CARLOS",
       "equipo": "SPORTING BURGO",
-      "goles": 1
-    },
-    {
-      "jugador": "ALVAREZ GACIO, GABRIEL",
-      "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
     {
@@ -612,12 +607,7 @@
       "goles": 1
     },
     {
-      "jugador": "PENA SEIJAS, SERGIO",
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
-      "goles": 1
-    },
-    {
-      "jugador": "SANTISO LOPEZ, BORJA",
+      "jugador": "LOPEZ BAO, JUAN M",
       "equipo": "CAMPANAL DE LOUREDA F. C.",
       "goles": 1
     },
@@ -627,17 +617,12 @@
       "goles": 1
     },
     {
-      "jugador": "FERNANDEZ GOMEZ, CESAR",
-      "equipo": "SPORTING CAMBRE AS TRAVESAS",
-      "goles": 1
-    },
-    {
       "jugador": "FERNANDEZ SUERO, JOSE M",
       "equipo": "LICEO DE MONELOS S.D.",
       "goles": 1
     },
     {
-      "jugador": "ABRUÑEDO DEBER, JESUS",
+      "jugador": "ALVAREZ GACIO, GABRIEL",
       "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
@@ -657,8 +642,18 @@
       "goles": 1
     },
     {
+      "jugador": "PENA SEIJAS, SERGIO",
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "goles": 1
+    },
+    {
       "jugador": "ROJAS CEBALLOS, RICHARD ALEJANDRO",
       "equipo": "CEDEIRA S.D.",
+      "goles": 1
+    },
+    {
+      "jugador": "FERNANDEZ GOMEZ, CESAR",
+      "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
     {
@@ -672,18 +667,13 @@
       "goles": 1
     },
     {
-      "jugador": "SOUTO PERNAS, MIGUEL",
+      "jugador": "ABRUÑEDO DEBER, JESUS",
       "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
     {
       "jugador": "LENDOIRO AGILDA, EMILIO",
       "equipo": "OZA DE LOS RÍOS",
-      "goles": 1
-    },
-    {
-      "jugador": "IGLESIAS RIOBOO, FRANCISCO J",
-      "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
     {
@@ -702,11 +692,6 @@
       "goles": 1
     },
     {
-      "jugador": "RAMOS RAMOS, JULIAN",
-      "equipo": "U.D. NARAHIO",
-      "goles": 1
-    },
-    {
       "jugador": "DEL RIO RODRIGUEZ, RAMON",
       "equipo": "CEDEIRA S.D.",
       "goles": 1
@@ -722,7 +707,7 @@
       "goles": 1
     },
     {
-      "jugador": "NAVARRETE PENA, DIEGO H",
+      "jugador": "SOUTO PERNAS, MIGUEL",
       "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
@@ -734,6 +719,11 @@
     {
       "jugador": "PEREZ GARCIA, DIEGO",
       "equipo": "OZA DE LOS RÍOS",
+      "goles": 1
+    },
+    {
+      "jugador": "IGLESIAS RIOBOO, FRANCISCO J",
+      "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
     {
@@ -762,6 +752,11 @@
       "goles": 1
     },
     {
+      "jugador": "RAMOS RAMOS, JULIAN",
+      "equipo": "U.D. NARAHIO",
+      "goles": 1
+    },
+    {
       "jugador": "CAMIÑOS PEREZ, DIEGO",
       "equipo": "C.C.D. CURTIS",
       "goles": 1
@@ -779,6 +774,11 @@
     {
       "jugador": "LAPORT RIVAS, FEDERICO",
       "equipo": "XUVENTUDE DORNEDA",
+      "goles": 1
+    },
+    {
+      "jugador": "NAVARRETE PENA, DIEGO H",
+      "equipo": "SPORTING CAMBRE AS TRAVESAS",
       "goles": 1
     },
     {
