@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-13T16:14:14.978Z",
+  "fecha": "2026-12-13T23:29:29.021Z",
   "metodo": "10E_futgal_fresco_con_checkpoint_solo_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -2193,5 +2193,9 @@
       "origenDatos": "FUTGAL_FRESCO",
       "fechaLecturaFresca": "2026-12-13T16:14:12.773Z"
     }
+  ],
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    14
   ]
 }
