@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-13T16:09:22.520Z",
+  "fecha": "2026-12-13T16:10:18.501Z",
   "modo": "10E_fresco_con_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -981,7 +981,13 @@
           "visitante": "SADA F.C. A NOSA VIÑA",
           "fecha": "12-12-2026",
           "hora": "18:15",
-          "campo": "O Loureiro (Oza De Los Ríos)"
+          "campo": "O Loureiro (Oza De Los Ríos)",
+          "resultado": {
+            "local": 2,
+            "visitante": 2,
+            "texto": "2-2",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          }
         },
         {
           "local": "BETANZOS NORTE",
@@ -2191,5 +2197,9 @@
       "origenDatos": "FUTGAL_FRESCO",
       "fechaLecturaFresca": "2026-12-13T16:09:22.520Z"
     }
+  ],
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    13
   ]
 }
