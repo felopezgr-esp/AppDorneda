@@ -7652,9 +7652,7 @@ let cloudSyncTimeout = null;
 let firestoreUnsubscribe = null;
 let firebaseAuthUnsubscribe = null;
 let firebaseAuthReady = false;
-let isAdminMode = true;
-const EDITOR_USER = 'Administrador';
-const EDITOR_PASSWORD = '1234';
+let isAdminMode = false;
 const EDITOR_SESSION_KEY = 'dorneda_editor_session';
 
 const DEFAULT_DATA={
@@ -12440,11 +12438,15 @@ function initFirebaseSync(){
 
     firebaseAuthUnsubscribe=firebaseAuth.onAuthStateChanged(function(user){
       if(user && user.uid===FIREBASE_ADMIN_UID){
+        isAdminMode = true;
+        updateAdminModeUI();
         updateCloudStatusUI('syncing','Conectando…');
         connectAuthorizedFirestore();
         return;
       }
 
+      isAdminMode = false;
+      updateAdminModeUI();
       disconnectFirestoreListener();
 
       if(user && user.uid!==FIREBASE_ADMIN_UID){
@@ -12646,43 +12648,41 @@ window.getPlantillaSyncStatus = getPlantillaSyncStatus;
 
 
 function applyAccessModeUI(){
-  isAdminMode=true;
   var body=document.body;
   if(body){
-    body.classList.remove('reader-mode');
-    body.classList.add('editor-mode');
+    body.classList.toggle('reader-mode', !isAdminMode);
+    body.classList.toggle('editor-mode', !!isAdminMode);
   }
 
   var econ=document.getElementById('nav-economia');
   var mecon=document.getElementById('mnav-economia');
-  if(econ) econ.style.display='';
-  if(mecon) mecon.style.display='';
+  if(econ) econ.style.display=isAdminMode ? '' : 'none';
+  if(mecon) mecon.style.display=isAdminMode ? '' : 'none';
 
   var form=document.getElementById('formJugador');
   if(form){
     form.querySelectorAll('input,textarea,select').forEach(function(el){
-      el.disabled=false;
+      el.disabled=!isAdminMode;
     });
   }
 }
 window.applyAccessModeUI=applyAccessModeUI;
-window.applyAccessModeUI=applyAccessModeUI;
 
 function requireEditor(action){
-  return true;
+  if(isAdminMode) return true;
+  if(typeof toast==='function') toast('Inicia sesión como administrador para editar.','info');
+  return false;
 }
-window.requireEditor=requireEditor;
 window.requireEditor=requireEditor;
 
 // ==========================================
 // LECTOR / EDITOR ACCESS
 // ==========================================
 function updateAdminModeUI(){
-  isAdminMode=true;
   applyAccessModeUI();
 
   var mode=document.getElementById('dashAccessMode');
-  if(mode) mode.textContent='EDICIÓN';
+  if(mode) mode.textContent=isAdminMode ? 'EDICIÓN' : 'LECTURA';
 
   if(currentSection === 'dashboard'){
     try{ renderDashboard(); }catch(e){ console.warn('Dashboard:',e); }
@@ -24612,7 +24612,6 @@ function initApp(){
   initTheme();
   updateEconLockUI();
 
-  isAdminMode = true;
   initFirebaseSync();
   updateAdminModeUI();
 
