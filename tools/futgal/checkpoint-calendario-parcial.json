@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-14T09:44:39.199Z",
+  "fecha": "2026-12-14T09:48:56.005Z",
   "modo": "10E_fresco_con_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -80,7 +80,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478211&cod_acta=1478211"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:10:59.348Z"
+      "fechaLecturaFresca": "2026-12-14T09:45:25.622Z"
     },
     {
       "numero": 2,
@@ -158,7 +158,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478217&cod_acta=1478217"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:11:03.865Z"
+      "fechaLecturaFresca": "2026-12-14T09:45:31.919Z"
     },
     {
       "numero": 3,
@@ -236,7 +236,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478229&cod_acta=1478229"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:11:08.554Z"
+      "fechaLecturaFresca": "2026-12-14T09:45:37.131Z"
     },
     {
       "numero": 4,
@@ -314,7 +314,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478237&cod_acta=1478237"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:11:13.032Z"
+      "fechaLecturaFresca": "2026-12-14T09:45:42.163Z"
     },
     {
       "numero": 5,
@@ -392,7 +392,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478244&cod_acta=1478244"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:11:26.085Z"
+      "fechaLecturaFresca": "2026-12-14T09:45:55.455Z"
     },
     {
       "numero": 6,
@@ -470,7 +470,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478248&cod_acta=1478248"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:11:31.003Z"
+      "fechaLecturaFresca": "2026-12-14T09:46:00.622Z"
     },
     {
       "numero": 7,
@@ -548,7 +548,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478263&cod_acta=1478263"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:11:35.949Z"
+      "fechaLecturaFresca": "2026-12-14T09:46:05.772Z"
     },
     {
       "numero": 8,
@@ -626,7 +626,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478269&cod_acta=1478269"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:11:40.295Z"
+      "fechaLecturaFresca": "2026-12-14T09:46:11.084Z"
     },
     {
       "numero": 9,
@@ -704,7 +704,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478274&cod_acta=1478274"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:11:52.687Z"
+      "fechaLecturaFresca": "2026-12-14T09:46:24.525Z"
     },
     {
       "numero": 10,
@@ -782,7 +782,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478402&cod_acta=1478402"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:11:57.152Z"
+      "fechaLecturaFresca": "2026-12-14T09:46:29.936Z"
     },
     {
       "numero": 11,
@@ -860,7 +860,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478291&cod_acta=1478291"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:12:02.081Z"
+      "fechaLecturaFresca": "2026-12-14T09:46:35.563Z"
     },
     {
       "numero": 12,
@@ -938,7 +938,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478302&cod_acta=1478302"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:12:06.683Z"
+      "fechaLecturaFresca": "2026-12-14T09:46:41.036Z"
     },
     {
       "numero": 13,
@@ -1016,7 +1016,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478308&cod_acta=1478308"
       ],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:12:19.270Z"
+      "fechaLecturaFresca": "2026-12-14T09:46:55.179Z"
     },
     {
       "numero": 14,
@@ -1069,23 +1069,23 @@
           "campo": "Víctor Fernández Alonso - Antigua Leyma"
         },
         {
-          "local": "XUVENTUDE DORNEDA",
-          "visitante": "C.D. SIGRAS",
-          "fecha": "19-12-2026",
-          "hora": "16:00",
-          "campo": "Campo de Fútbol A Marola"
-        },
-        {
           "local": "CEDEIRA S.D.",
           "visitante": "BETANZOS NORTE",
           "fecha": "19-12-2026",
           "hora": null,
           "campo": "Municipal Carmen Maseda (O Beco)"
+        },
+        {
+          "local": "XUVENTUDE DORNEDA",
+          "visitante": "C.D. SIGRAS",
+          "fecha": "19-12-2026",
+          "hora": "16:00",
+          "campo": "Campo de Fútbol A Marola"
         }
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:12:24.375Z"
+      "fechaLecturaFresca": "2026-12-14T09:47:00.991Z"
     },
     {
       "numero": 15,
@@ -1110,13 +1110,6 @@
           "campo": "O Loureiro (Oza De Los Ríos)"
         },
         {
-          "local": "U.D. PAIOSACO H.AÑON",
-          "visitante": "SPORTING CAMBRE AS TRAVESAS",
-          "fecha": "09-01-2027",
-          "hora": null,
-          "campo": "Porta Santa"
-        },
-        {
           "local": "SPORTING BURGO",
           "visitante": "PORTAZGO S.D.",
           "fecha": "09-01-2027",
@@ -1138,6 +1131,13 @@
           "campo": "Os Pinares, (Brexo Lema)"
         },
         {
+          "local": "U.D. PAIOSACO H.AÑON",
+          "visitante": "SPORTING CAMBRE AS TRAVESAS",
+          "fecha": "09-01-2027",
+          "hora": "20:00",
+          "campo": "Porta Santa"
+        },
+        {
           "local": "U.D. NARAHIO",
           "visitante": "LICEO DE MONELOS S.D.",
           "fecha": "10-01-2027",
@@ -1154,7 +1154,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:12:28.954Z"
+      "fechaLecturaFresca": "2026-12-14T09:47:06.150Z"
     },
     {
       "numero": 16,
@@ -1177,13 +1177,6 @@
           "fecha": "16-01-2027",
           "hora": null,
           "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo"
-        },
-        {
-          "local": "U.D. PAIOSACO H.AÑON",
-          "visitante": "PORTAZGO S.D.",
-          "fecha": "16-01-2027",
-          "hora": null,
-          "campo": "Porta Santa"
         },
         {
           "local": "OZA DE LOS RÍOS",
@@ -1214,6 +1207,13 @@
           "campo": "Os Pinares, (Brexo Lema)"
         },
         {
+          "local": "U.D. PAIOSACO H.AÑON",
+          "visitante": "PORTAZGO S.D.",
+          "fecha": "16-01-2027",
+          "hora": "18:00",
+          "campo": "Porta Santa"
+        },
+        {
           "local": "U.D. NARAHIO",
           "visitante": "XUVENTUDE DORNEDA",
           "fecha": "17-01-2027",
@@ -1223,7 +1223,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:12:33.862Z"
+      "fechaLecturaFresca": "2026-12-14T09:47:11.154Z"
     },
     {
       "numero": 17,
@@ -1292,7 +1292,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:12:46.475Z"
+      "fechaLecturaFresca": "2026-12-14T09:47:24.131Z"
     },
     {
       "numero": 18,
@@ -1308,13 +1308,6 @@
           "fecha": "30-01-2027",
           "hora": null,
           "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo"
-        },
-        {
-          "local": "U.D. PAIOSACO H.AÑON",
-          "visitante": "XUVENTUDE DORNEDA",
-          "fecha": "30-01-2027",
-          "hora": null,
-          "campo": "Porta Santa"
         },
         {
           "local": "OZA DE LOS RÍOS",
@@ -1345,6 +1338,13 @@
           "campo": "O Cadaval"
         },
         {
+          "local": "U.D. PAIOSACO H.AÑON",
+          "visitante": "XUVENTUDE DORNEDA",
+          "fecha": "30-01-2027",
+          "hora": "18:00",
+          "campo": "Porta Santa"
+        },
+        {
           "local": "CAMPANAL DE LOUREDA F. C.",
           "visitante": "C.D. SIGRAS",
           "fecha": "31-01-2027",
@@ -1361,7 +1361,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:12:51.286Z"
+      "fechaLecturaFresca": "2026-12-14T09:47:29.537Z"
     },
     {
       "numero": 19,
@@ -1430,7 +1430,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:12:55.897Z"
+      "fechaLecturaFresca": "2026-12-14T09:47:35.056Z"
     },
     {
       "numero": 20,
@@ -1499,7 +1499,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:13:00.833Z"
+      "fechaLecturaFresca": "2026-12-14T09:47:40.025Z"
     },
     {
       "numero": 21,
@@ -1568,7 +1568,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:13:13.506Z"
+      "fechaLecturaFresca": "2026-12-14T09:47:53.366Z"
     },
     {
       "numero": 22,
@@ -1637,7 +1637,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:13:18.085Z"
+      "fechaLecturaFresca": "2026-12-14T09:47:58.496Z"
     },
     {
       "numero": 23,
@@ -1706,7 +1706,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:13:22.659Z"
+      "fechaLecturaFresca": "2026-12-14T09:48:03.573Z"
     },
     {
       "numero": 24,
@@ -1775,7 +1775,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:13:27.752Z"
+      "fechaLecturaFresca": "2026-12-14T09:48:08.822Z"
     },
     {
       "numero": 25,
@@ -1844,7 +1844,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:13:40.605Z"
+      "fechaLecturaFresca": "2026-12-14T09:48:21.822Z"
     },
     {
       "numero": 26,
@@ -1913,7 +1913,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:13:45.214Z"
+      "fechaLecturaFresca": "2026-12-14T09:48:26.837Z"
     },
     {
       "numero": 27,
@@ -1982,7 +1982,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:13:50.464Z"
+      "fechaLecturaFresca": "2026-12-14T09:48:31.902Z"
     },
     {
       "numero": 28,
@@ -2051,7 +2051,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:13:55.532Z"
+      "fechaLecturaFresca": "2026-12-14T09:48:37.462Z"
     },
     {
       "numero": 29,
@@ -2120,7 +2120,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:14:08.189Z"
+      "fechaLecturaFresca": "2026-12-14T09:48:50.457Z"
     },
     {
       "numero": 30,
@@ -2189,11 +2189,7 @@
       ],
       "actaUrls": [],
       "origenDatos": "FUTGAL_FRESCO",
-      "fechaLecturaFresca": "2026-12-13T16:14:12.773Z"
+      "fechaLecturaFresca": "2026-12-14T09:48:56.005Z"
     }
-  ],
-  "modoActualizacion": "fast",
-  "jornadasObjetivoRapido": [
-    14
   ]
 }

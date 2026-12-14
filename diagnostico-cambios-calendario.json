@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "jornada": 15,
+    "cambios": [
+      {
+        "tipo": "cambio_programacion",
+        "local": "U.D. PAIOSACO H.AÑON",
+        "visitante": "SPORTING CAMBRE AS TRAVESAS",
+        "diferencias": {
+          "hora": {
+            "antes": null,
+            "ahora": "20:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "jornada": 16,
+    "cambios": [
+      {
+        "tipo": "cambio_programacion",
+        "local": "U.D. PAIOSACO H.AÑON",
+        "visitante": "PORTAZGO S.D.",
+        "diferencias": {
+          "hora": {
+            "antes": null,
+            "ahora": "18:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "jornada": 18,
+    "cambios": [
+      {
+        "tipo": "cambio_programacion",
+        "local": "U.D. PAIOSACO H.AÑON",
+        "visitante": "XUVENTUDE DORNEDA",
+        "diferencias": {
+          "hora": {
+            "antes": null,
+            "ahora": "18:00"
+          }
+        }
+      }
+    ]
+  }
+]
