@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-14T10:35:53.502Z",
+  "fecha": "2026-12-14T21:13:55.897Z",
   "metodo": "10E_futgal_fresco_con_checkpoint_solo_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -1053,7 +1053,7 @@
           "local": "SPORTING CAMBRE AS TRAVESAS",
           "visitante": "SPORTING BURGO",
           "fecha": "19-12-2026",
-          "hora": null,
+          "hora": "18:00",
           "campo": "Dani Mallo (Cambre)"
         },
         {
@@ -2193,5 +2193,9 @@
       "origenDatos": "FUTGAL_FRESCO",
       "fechaLecturaFresca": "2026-12-14T10:35:51.298Z"
     }
+  ],
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    14
   ]
 }
