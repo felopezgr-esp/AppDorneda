@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-13T23:29:29.022Z",
+  "fecha": "2026-12-14T09:44:39.199Z",
   "modo": "10E_fresco_con_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -1072,7 +1072,7 @@
           "local": "XUVENTUDE DORNEDA",
           "visitante": "C.D. SIGRAS",
           "fecha": "19-12-2026",
-          "hora": null,
+          "hora": "16:00",
           "campo": "Campo de Fútbol A Marola"
         },
         {

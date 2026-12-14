@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-12-13T23:29:29.014Z",
+  "fechaExtraccion": "2026-12-14T09:44:39.185Z",
   "fuente": "FUTGAL",
   "temporada": "2026-2027",
   "competicion": "Veteranos - Primera Galicia",
@@ -27088,7 +27088,7 @@
           "local": "XUVENTUDE DORNEDA",
           "visitante": "C.D. SIGRAS",
           "fecha": "19-12-2026",
-          "hora": null,
+          "hora": "16:00",
           "campo": "Campo de Fútbol A Marola",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
@@ -27109,7 +27109,7 @@
         }
       ],
       "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-12-13T23:29:29.014Z"
+      "fechaActualizacionRapida": "2026-12-14T09:44:39.185Z"
     },
     {
       "numero": 15,
@@ -29034,14 +29034,14 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-12-13T23:29:34.113Z",
+  "fechaClasificacionOficial": "2026-12-14T09:44:45.639Z",
   "fuenteClasificacionOficial": "FUTGAL",
   "modoActualizacion": "fast",
   "jornadasObjetivoRapido": [
     14
   ],
   "ultimaActualizacionRapida": {
-    "fecha": "2026-12-13T23:29:29.014Z",
+    "fecha": "2026-12-14T09:44:39.185Z",
     "jornada": 14,
     "partidos": 8,
     "resultadosLeidos": 0,
