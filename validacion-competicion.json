@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-14T21:23:48.980Z",
+  "fecha": "2026-12-21T01:56:37.187Z",
   "arquitectura": "datos_frescos_dos_fases_checkpoint_solo_respaldo",
   "metodoArranque": "checkpoint_local_sin_arranque_futgal",
   "metodoRecorrido": "10E_fresco_url_directa_aislada_con_fallback_a_checkpoint",
@@ -10,7 +10,9 @@
   "actasDetectadas": 104,
   "actasIntegradas": 104,
   "actasPendientes": [],
-  "jornadasConFallback": [],
+  "jornadasConFallback": [
+    14
+  ],
   "cambiosCalendarioDetectados": 0,
   "todasCorrectas": true,
   "erroresGlobales": [],

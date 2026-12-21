@@ -1,11 +1,11 @@
 {
-  "fecha": "2026-12-14T21:24:07.069Z",
+  "fecha": "2026-12-21T01:56:57.316Z",
   "fuenteOficial": "FUTGAL",
   "fuenteLocal": "ACTAS_FUTGAL",
-  "totalFutgal": 156,
+  "totalFutgal": 158,
   "totalActas": 156,
-  "coincidencias": 156,
-  "diferencias": 0,
+  "coincidencias": 143,
+  "diferencias": 15,
   "filas": [
     {
       "jugador": "FERRO ROZAS, GONZALO",
@@ -74,18 +74,51 @@
       "soloActas": false
     },
     {
-      "jugador": "PISOS SOMESO, BRUNO",
-      "equipoFutgal": "LICEO DE MONELOS S.D.",
-      "equipoActas": "LICEO DE MONELOS S.D.",
-      "golesFutgal": 8,
-      "golesActas": 8,
-      "diferencia": 0,
-      "coincide": true,
+      "jugador": "LENDOIRO AGILDA, HECTOR",
+      "equipoFutgal": "OZA DE LOS RÍOS",
+      "equipoActas": "OZA DE LOS RÍOS",
+      "golesFutgal": 9,
+      "golesActas": 6,
+      "diferencia": 3,
+      "coincide": false,
       "soloFutgal": false,
       "soloActas": false
     },
     {
       "jugador": "ROCHA GESTAL, GONZALO",
+      "equipoFutgal": "LICEO DE MONELOS S.D.",
+      "equipoActas": "LICEO DE MONELOS S.D.",
+      "golesFutgal": 9,
+      "golesActas": 8,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "TUSET ARIJON, RUBEN",
+      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
+      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
+      "golesFutgal": 9,
+      "golesActas": 8,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "LAMAS SEÑARIS, GABINO J",
+      "equipoFutgal": "SAN MARTIÑO S.D.",
+      "equipoActas": "SAN MARTIÑO S.D.",
+      "golesFutgal": 8,
+      "golesActas": 7,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "PISOS SOMESO, BRUNO",
       "equipoFutgal": "LICEO DE MONELOS S.D.",
       "equipoActas": "LICEO DE MONELOS S.D.",
       "golesFutgal": 8,
@@ -99,17 +132,6 @@
       "jugador": "SEGADE FANDIÑO, IVAN",
       "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
       "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "golesFutgal": 8,
-      "golesActas": 8,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "TUSET ARIJON, RUBEN",
-      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
-      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
       "golesFutgal": 8,
       "golesActas": 8,
       "diferencia": 0,
@@ -140,13 +162,24 @@
       "soloActas": false
     },
     {
-      "jugador": "LAMAS SEÑARIS, GABINO J",
+      "jugador": "LOMBA MATA, FELIX",
       "equipoFutgal": "SAN MARTIÑO S.D.",
       "equipoActas": "SAN MARTIÑO S.D.",
       "golesFutgal": 7,
-      "golesActas": 7,
-      "diferencia": 0,
-      "coincide": true,
+      "golesActas": 6,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "PISOS SOMESO, DANIEL",
+      "equipoFutgal": "LICEO DE MONELOS S.D.",
+      "equipoActas": "LICEO DE MONELOS S.D.",
+      "golesFutgal": 7,
+      "golesActas": 6,
+      "diferencia": 1,
+      "coincide": false,
       "soloFutgal": false,
       "soloActas": false
     },
@@ -173,42 +206,9 @@
       "soloActas": false
     },
     {
-      "jugador": "LENDOIRO AGILDA, HECTOR",
-      "equipoFutgal": "OZA DE LOS RÍOS",
-      "equipoActas": "OZA DE LOS RÍOS",
-      "golesFutgal": 6,
-      "golesActas": 6,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "LOMBA MATA, FELIX",
-      "equipoFutgal": "SAN MARTIÑO S.D.",
-      "equipoActas": "SAN MARTIÑO S.D.",
-      "golesFutgal": 6,
-      "golesActas": 6,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
       "jugador": "MEILAN SEOANE, IVAN",
       "equipoFutgal": "XUVENTUDE DORNEDA",
       "equipoActas": "XUVENTUDE DORNEDA",
-      "golesFutgal": 6,
-      "golesActas": 6,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "PISOS SOMESO, DANIEL",
-      "equipoFutgal": "LICEO DE MONELOS S.D.",
-      "equipoActas": "LICEO DE MONELOS S.D.",
       "golesFutgal": 6,
       "golesActas": 6,
       "diferencia": 0,
@@ -261,6 +261,17 @@
       "soloActas": false
     },
     {
+      "jugador": "GOMEZ CASTRO, JOSE M",
+      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
+      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
+      "golesFutgal": 5,
+      "golesActas": 4,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "GONZALEZ COTO, MANUEL",
       "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
       "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
@@ -283,6 +294,17 @@
       "soloActas": false
     },
     {
+      "jugador": "PARIS LABANDEIRA, DAMIAN",
+      "equipoFutgal": "SADA F.C. A NOSA VIÑA",
+      "equipoActas": "SADA F.C. A NOSA VIÑA",
+      "golesFutgal": 5,
+      "golesActas": 3,
+      "diferencia": 2,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "PENA GOMEZ, JOSE",
       "equipoFutgal": "U.D. NARAHIO",
       "equipoActas": "U.D. NARAHIO",
@@ -294,13 +316,24 @@
       "soloActas": false
     },
     {
-      "jugador": "GOMEZ CASTRO, JOSE M",
-      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
-      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
-      "golesFutgal": 4,
+      "jugador": "POUSADA NION, DIEGO",
+      "equipoFutgal": "LICEO DE MONELOS S.D.",
+      "equipoActas": "LICEO DE MONELOS S.D.",
+      "golesFutgal": 5,
       "golesActas": 4,
-      "diferencia": 0,
-      "coincide": true,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "CARRO VAZQUEZ, ALBERTO",
+      "equipoFutgal": "OZA DE LOS RÍOS",
+      "equipoActas": "OZA DE LOS RÍOS",
+      "golesFutgal": 4,
+      "golesActas": 3,
+      "diferencia": 1,
+      "coincide": false,
       "soloFutgal": false,
       "soloActas": false
     },
@@ -349,13 +382,13 @@
       "soloActas": false
     },
     {
-      "jugador": "POUSADA NION, DIEGO",
-      "equipoFutgal": "LICEO DE MONELOS S.D.",
-      "equipoActas": "LICEO DE MONELOS S.D.",
+      "jugador": "PENA SEIJAS, SERGIO",
+      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
+      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
       "golesFutgal": 4,
-      "golesActas": 4,
-      "diferencia": 0,
-      "coincide": true,
+      "golesActas": 1,
+      "diferencia": 3,
+      "coincide": false,
       "soloFutgal": false,
       "soloActas": false
     },
@@ -459,17 +492,6 @@
       "soloActas": false
     },
     {
-      "jugador": "CARRO VAZQUEZ, ALBERTO",
-      "equipoFutgal": "OZA DE LOS RÍOS",
-      "equipoActas": "OZA DE LOS RÍOS",
-      "golesFutgal": 3,
-      "golesActas": 3,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
       "jugador": "CASAS VARELA, MARCOS M",
       "equipoFutgal": "SAN MARTIÑO S.D.",
       "equipoActas": "SAN MARTIÑO S.D.",
@@ -536,6 +558,17 @@
       "soloActas": false
     },
     {
+      "jugador": "FREIRE NUÑEZ, Ivan",
+      "equipoFutgal": "C.C.D. CURTIS",
+      "equipoActas": "C.C.D. CURTIS",
+      "golesFutgal": 3,
+      "golesActas": 2,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
       "jugador": "LANDROVE GOMEZ, PABLO",
       "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
       "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
@@ -550,17 +583,6 @@
       "jugador": "LOPEZ ROCHA, OSCAR",
       "equipoFutgal": "CLUB DEPORTIVO NARON SILVER CATERING",
       "equipoActas": "CLUB DEPORTIVO NARON SILVER CATERING",
-      "golesFutgal": 3,
-      "golesActas": 3,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "PARIS LABANDEIRA, DAMIAN",
-      "equipoFutgal": "SADA F.C. A NOSA VIÑA",
-      "equipoActas": "SADA F.C. A NOSA VIÑA",
       "golesFutgal": 3,
       "golesActas": 3,
       "diferencia": 0,
@@ -701,17 +723,6 @@
       "soloActas": false
     },
     {
-      "jugador": "FREIRE NUÑEZ, Ivan",
-      "equipoFutgal": "C.C.D. CURTIS",
-      "equipoActas": "C.C.D. CURTIS",
-      "golesFutgal": 2,
-      "golesActas": 2,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
       "jugador": "FREIRE SOUTO, JOSE ALVARO",
       "equipoFutgal": "C.C.D. CURTIS",
       "equipoActas": "C.C.D. CURTIS",
@@ -829,6 +840,17 @@
       "golesActas": 2,
       "diferencia": 0,
       "coincide": true,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "PEREZ GARCIA, DIEGO",
+      "equipoFutgal": "OZA DE LOS RÍOS",
+      "equipoActas": "OZA DE LOS RÍOS",
+      "golesFutgal": 2,
+      "golesActas": 1,
+      "diferencia": 1,
+      "coincide": false,
       "soloFutgal": false,
       "soloActas": false
     },
@@ -973,6 +995,17 @@
       "diferencia": 0,
       "coincide": true,
       "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "ALLER DE ALMEIDA, MICAEL",
+      "equipoFutgal": "C.C.D. CURTIS",
+      "equipoActas": "",
+      "golesFutgal": 1,
+      "golesActas": 0,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": true,
       "soloActas": false
     },
     {
@@ -1127,6 +1160,17 @@
       "diferencia": 0,
       "coincide": true,
       "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "CORGO LIÑEIRA, DIEGO",
+      "equipoFutgal": "C.C.D. CURTIS",
+      "equipoActas": "",
+      "golesFutgal": 1,
+      "golesActas": 0,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": true,
       "soloActas": false
     },
     {
@@ -1397,28 +1441,6 @@
       "jugador": "NUÑEZ PRIETO, DAVID",
       "equipoFutgal": "SPORTING BURGO",
       "equipoActas": "SPORTING BURGO",
-      "golesFutgal": 1,
-      "golesActas": 1,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "PENA SEIJAS, SERGIO",
-      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
-      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
-      "golesFutgal": 1,
-      "golesActas": 1,
-      "diferencia": 0,
-      "coincide": true,
-      "soloFutgal": false,
-      "soloActas": false
-    },
-    {
-      "jugador": "PEREZ GARCIA, DIEGO",
-      "equipoFutgal": "OZA DE LOS RÍOS",
-      "equipoActas": "OZA DE LOS RÍOS",
       "golesFutgal": 1,
       "golesActas": 1,
       "diferencia": 0,
@@ -1724,5 +1746,171 @@
       "soloActas": false
     }
   ],
-  "detalleDiferencias": []
+  "detalleDiferencias": [
+    {
+      "jugador": "LENDOIRO AGILDA, HECTOR",
+      "equipoFutgal": "OZA DE LOS RÍOS",
+      "equipoActas": "OZA DE LOS RÍOS",
+      "golesFutgal": 9,
+      "golesActas": 6,
+      "diferencia": 3,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "ROCHA GESTAL, GONZALO",
+      "equipoFutgal": "LICEO DE MONELOS S.D.",
+      "equipoActas": "LICEO DE MONELOS S.D.",
+      "golesFutgal": 9,
+      "golesActas": 8,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "TUSET ARIJON, RUBEN",
+      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
+      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
+      "golesFutgal": 9,
+      "golesActas": 8,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "LAMAS SEÑARIS, GABINO J",
+      "equipoFutgal": "SAN MARTIÑO S.D.",
+      "equipoActas": "SAN MARTIÑO S.D.",
+      "golesFutgal": 8,
+      "golesActas": 7,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "LOMBA MATA, FELIX",
+      "equipoFutgal": "SAN MARTIÑO S.D.",
+      "equipoActas": "SAN MARTIÑO S.D.",
+      "golesFutgal": 7,
+      "golesActas": 6,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "PISOS SOMESO, DANIEL",
+      "equipoFutgal": "LICEO DE MONELOS S.D.",
+      "equipoActas": "LICEO DE MONELOS S.D.",
+      "golesFutgal": 7,
+      "golesActas": 6,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "GOMEZ CASTRO, JOSE M",
+      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
+      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
+      "golesFutgal": 5,
+      "golesActas": 4,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "PARIS LABANDEIRA, DAMIAN",
+      "equipoFutgal": "SADA F.C. A NOSA VIÑA",
+      "equipoActas": "SADA F.C. A NOSA VIÑA",
+      "golesFutgal": 5,
+      "golesActas": 3,
+      "diferencia": 2,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "POUSADA NION, DIEGO",
+      "equipoFutgal": "LICEO DE MONELOS S.D.",
+      "equipoActas": "LICEO DE MONELOS S.D.",
+      "golesFutgal": 5,
+      "golesActas": 4,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "CARRO VAZQUEZ, ALBERTO",
+      "equipoFutgal": "OZA DE LOS RÍOS",
+      "equipoActas": "OZA DE LOS RÍOS",
+      "golesFutgal": 4,
+      "golesActas": 3,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "PENA SEIJAS, SERGIO",
+      "equipoFutgal": "CAMPANAL DE LOUREDA F. C.",
+      "equipoActas": "CAMPANAL DE LOUREDA F. C.",
+      "golesFutgal": 4,
+      "golesActas": 1,
+      "diferencia": 3,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "FREIRE NUÑEZ, Ivan",
+      "equipoFutgal": "C.C.D. CURTIS",
+      "equipoActas": "C.C.D. CURTIS",
+      "golesFutgal": 3,
+      "golesActas": 2,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "PEREZ GARCIA, DIEGO",
+      "equipoFutgal": "OZA DE LOS RÍOS",
+      "equipoActas": "OZA DE LOS RÍOS",
+      "golesFutgal": 2,
+      "golesActas": 1,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": false,
+      "soloActas": false
+    },
+    {
+      "jugador": "ALLER DE ALMEIDA, MICAEL",
+      "equipoFutgal": "C.C.D. CURTIS",
+      "equipoActas": "",
+      "golesFutgal": 1,
+      "golesActas": 0,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": true,
+      "soloActas": false
+    },
+    {
+      "jugador": "CORGO LIÑEIRA, DIEGO",
+      "equipoFutgal": "C.C.D. CURTIS",
+      "equipoActas": "",
+      "golesFutgal": 1,
+      "golesActas": 0,
+      "diferencia": 1,
+      "coincide": false,
+      "soloFutgal": true,
+      "soloActas": false
+    }
+  ]
 }
