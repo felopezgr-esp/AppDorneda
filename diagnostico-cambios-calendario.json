@@ -1,1 +1,114 @@
-[]
+[
+  {
+    "jornada": 16,
+    "cambios": [
+      {
+        "tipo": "cambio_programacion",
+        "local": "SPORTING BURGO",
+        "visitante": "LICEO DE MONELOS S.D.",
+        "diferencias": {
+          "hora": {
+            "antes": null,
+            "ahora": "18:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "jornada": 18,
+    "cambios": [
+      {
+        "tipo": "cambio_programacion",
+        "local": "SPORTING BURGO",
+        "visitante": "CEDEIRA S.D.",
+        "diferencias": {
+          "hora": {
+            "antes": null,
+            "ahora": "18:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "jornada": 20,
+    "cambios": [
+      {
+        "tipo": "cambio_programacion",
+        "local": "SPORTING BURGO",
+        "visitante": "C.D. SIGRAS",
+        "diferencias": {
+          "hora": {
+            "antes": null,
+            "ahora": "18:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "jornada": 22,
+    "cambios": [
+      {
+        "tipo": "cambio_programacion",
+        "local": "SPORTING BURGO",
+        "visitante": "U.D. NARAHIO",
+        "diferencias": {
+          "hora": {
+            "antes": null,
+            "ahora": "18:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "jornada": 25,
+    "cambios": [
+      {
+        "tipo": "cambio_programacion",
+        "local": "SPORTING BURGO",
+        "visitante": "OZA DE LOS RÍOS",
+        "diferencias": {
+          "hora": {
+            "antes": null,
+            "ahora": "18:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "jornada": 27,
+    "cambios": [
+      {
+        "tipo": "cambio_programacion",
+        "local": "SPORTING BURGO",
+        "visitante": "C.C.D. CURTIS",
+        "diferencias": {
+          "hora": {
+            "antes": null,
+            "ahora": "18:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "jornada": 29,
+    "cambios": [
+      {
+        "tipo": "cambio_programacion",
+        "local": "SPORTING BURGO",
+        "visitante": "SPORTING CAMBRE AS TRAVESAS",
+        "diferencias": {
+          "hora": {
+            "antes": null,
+            "ahora": "18:00"
+          }
+        }
+      }
+    ]
+  }
+]

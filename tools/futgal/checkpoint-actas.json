@@ -58476,5 +58476,2069 @@
       ]
     },
     "fuente": "extraido_10B"
+  },
+  "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478313&cod_acta=1478313": {
+    "ok": true,
+    "jornada": 14,
+    "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478313&cod_acta=1478313",
+    "acta": {
+      "temporada": "2026-2027",
+      "jornada": 14,
+      "fecha": "19-12-2026",
+      "hora": "17:15",
+      "local": "C.C.D. CURTIS",
+      "visitante": "OZA DE LOS RÍOS",
+      "resultado_principal_raw": {
+        "local": null,
+        "visitante": null
+      },
+      "resultado": {
+        "local": 3,
+        "visitante": 5,
+        "texto": "3-5",
+        "fuente": "secuencia_goles_validada"
+      },
+      "arbitro": "JUNCAL GARCIA, YANNICK",
+      "estadio": "Novo ( Curtis )",
+      "ciudad": "Curtis",
+      "goles": [
+        {
+          "marcador_raw": {
+            "local": 0,
+            "visitante": 1
+          },
+          "marcador": {
+            "local": 0,
+            "visitante": 1
+          },
+          "minuto": "5'",
+          "jugador": "LENDOIRO AGILDA, HECTOR",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 1,
+            "visitante": 1
+          },
+          "marcador": {
+            "local": 1,
+            "visitante": 1
+          },
+          "minuto": "20'",
+          "jugador": "FREIRE NUÑEZ, Ivan",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 1,
+            "visitante": 2
+          },
+          "marcador": {
+            "local": 1,
+            "visitante": 2
+          },
+          "minuto": "21'",
+          "jugador": "LENDOIRO AGILDA, HECTOR",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 2,
+            "visitante": 2
+          },
+          "marcador": {
+            "local": 2,
+            "visitante": 2
+          },
+          "minuto": "44'",
+          "jugador": "CORGO LIÑEIRA, DIEGO",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 2,
+            "visitante": 3
+          },
+          "marcador": {
+            "local": 2,
+            "visitante": 3
+          },
+          "minuto": "61'",
+          "jugador": "CARRO VAZQUEZ, ALBERTO",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 2,
+            "visitante": 4
+          },
+          "marcador": {
+            "local": 2,
+            "visitante": 4
+          },
+          "minuto": "78'",
+          "jugador": "LENDOIRO AGILDA, HECTOR",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 1,
+            "visitante": 5
+          },
+          "marcador": {
+            "local": 2,
+            "visitante": 5
+          },
+          "minuto": "82'",
+          "jugador": "PEREZ GARCIA, DIEGO",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "jugador_prioritario"
+        },
+        {
+          "marcador_raw": {
+            "local": 3,
+            "visitante": 5
+          },
+          "marcador": {
+            "local": 3,
+            "visitante": 5
+          },
+          "minuto": "87'",
+          "jugador": "ALLER DE ALMEIDA, MICAEL",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        }
+      ],
+      "equipo_local": {
+        "nombre": "C.C.D. CURTIS",
+        "titulares": [
+          {
+            "dorsal": "31",
+            "jugador": "GUERRA VIGO, ANGEL"
+          },
+          {
+            "dorsal": "6",
+            "jugador": "CORGO LIÑEIRA, DIEGO"
+          },
+          {
+            "dorsal": "7",
+            "jugador": "ALLER DE ALMEIDA, MICAEL"
+          },
+          {
+            "dorsal": "8",
+            "jugador": "FREIRE SOUTO, JOSE ALVARO"
+          },
+          {
+            "dorsal": "11",
+            "jugador": "RODRIGUEZ RICO, DAVID"
+          },
+          {
+            "dorsal": "14",
+            "jugador": "CASTRO VEIGA, IVAN"
+          },
+          {
+            "dorsal": "17",
+            "jugador": "NEIRA CASTRO, JOSE MANUEL"
+          },
+          {
+            "dorsal": "19",
+            "jugador": "NEIRA BOTANA, NICOLAS"
+          },
+          {
+            "dorsal": "21",
+            "jugador": "FREIRE NUÑEZ, Ivan"
+          },
+          {
+            "dorsal": "23",
+            "jugador": "DORS DE LOS RIOS, VIVIAN THERRY"
+          },
+          {
+            "dorsal": "30",
+            "jugador": "VAZQUEZ LIÑEIRA, PABLO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "4",
+            "jugador": "MOSCOSO RAMOS, MANUEL"
+          },
+          {
+            "dorsal": "15",
+            "jugador": "BOADO SUAREZ, JOSE A"
+          },
+          {
+            "dorsal": "18",
+            "jugador": "ESPIDO SANCHEZ, PEDRO JOSE"
+          },
+          {
+            "dorsal": "27",
+            "jugador": "DEL AGUILA AMIGO, MIGUEL"
+          }
+        ],
+        "cuerpo_tecnico": {
+          "delegado": "CASES VAZQUEZ, OSCAR LUIS",
+          "entrenador": "No presenta"
+        },
+        "tarjetas": [
+          {
+            "tipo": "amarilla",
+            "minuto": "85'",
+            "jugador": "CORGO LIÑEIRA, DIEGO"
+          },
+          {
+            "tipo": "amarilla",
+            "minuto": "85'",
+            "jugador": "GUERRA VIGO, ANGEL"
+          }
+        ]
+      },
+      "equipo_visitante": {
+        "nombre": "OZA DE LOS RÍOS",
+        "titulares": [
+          {
+            "dorsal": "13",
+            "jugador": "LOPEZ TAIN, MARCOS"
+          },
+          {
+            "dorsal": "3",
+            "jugador": "BOLAÑO LOPEZ, ANGEL"
+          },
+          {
+            "dorsal": "6",
+            "jugador": "RAMOS VARELA, SAMUEL"
+          },
+          {
+            "dorsal": "11",
+            "jugador": "LENDOIRO AGILDA, EMILIO"
+          },
+          {
+            "dorsal": "15",
+            "jugador": "BOCIJA PEDREIRA, ROBERTO"
+          },
+          {
+            "dorsal": "18",
+            "jugador": "ROCHA GARCIA, JOSE F"
+          },
+          {
+            "dorsal": "21",
+            "jugador": "LENDOIRO AGILDA, HECTOR"
+          },
+          {
+            "dorsal": "23",
+            "jugador": "GARCIA RODRIGUEZ, DAVID"
+          },
+          {
+            "dorsal": "27",
+            "jugador": "BELLO GABIN, ADRIÁN J"
+          },
+          {
+            "dorsal": "29",
+            "jugador": "SOBRINO SEOANE, JUAN M"
+          },
+          {
+            "dorsal": "30",
+            "jugador": "PEREZ MIñO, DAVID"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "2",
+            "jugador": "INAREJO SIXTO, DANIEL"
+          },
+          {
+            "dorsal": "5",
+            "jugador": "LAGO MATO, JOSE MARIA"
+          },
+          {
+            "dorsal": "7",
+            "jugador": "CARRO VAZQUEZ, ALBERTO"
+          },
+          {
+            "dorsal": "8",
+            "jugador": "LOPEZ BRA, FRANCISCO J"
+          },
+          {
+            "dorsal": "9",
+            "jugador": "PEREZ GARCIA, DIEGO"
+          },
+          {
+            "dorsal": "20",
+            "jugador": "CARRO VAZQUEZ, ANTONIO"
+          },
+          {
+            "dorsal": "26",
+            "jugador": "IGLESIAS CASTRO, JORGE JOSE"
+          }
+        ],
+        "cuerpo_tecnico": {
+          "entrenador": "No presenta"
+        },
+        "tarjetas": []
+      }
+    },
+    "validacion": {
+      "correcto": true,
+      "errores": [],
+      "pruebas": [
+        {
+          "prueba": "Temporada presente",
+          "ok": true,
+          "obtenido": "2026-2027"
+        },
+        {
+          "prueba": "Jornada presente",
+          "ok": true,
+          "obtenido": 14
+        },
+        {
+          "prueba": "Fecha presente",
+          "ok": true,
+          "obtenido": "19-12-2026"
+        },
+        {
+          "prueba": "Hora presente",
+          "ok": true,
+          "obtenido": "17:15"
+        },
+        {
+          "prueba": "Equipo local presente",
+          "ok": true,
+          "obtenido": "C.C.D. CURTIS"
+        },
+        {
+          "prueba": "Equipo visitante presente",
+          "ok": true,
+          "obtenido": "OZA DE LOS RÍOS"
+        },
+        {
+          "prueba": "Resultado completo",
+          "ok": true,
+          "obtenido": "3-5"
+        },
+        {
+          "prueba": "Árbitro presente",
+          "ok": true,
+          "obtenido": "JUNCAL GARCIA, YANNICK"
+        },
+        {
+          "prueba": "Estadio presente",
+          "ok": true,
+          "obtenido": "Novo ( Curtis )"
+        },
+        {
+          "prueba": "Titulares local razonables",
+          "ok": true,
+          "obtenido": 11
+        },
+        {
+          "prueba": "Titulares visitante razonables",
+          "ok": true,
+          "obtenido": 11
+        },
+        {
+          "prueba": "Secuencia de goles coherente",
+          "ok": true,
+          "obtenido": [
+            {
+              "gol": 1,
+              "minuto": "5'",
+              "jugador": "LENDOIRO AGILDA, HECTOR",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 0,
+                "visitante": 1
+              },
+              "corregido": {
+                "local": 0,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 2,
+              "minuto": "20'",
+              "jugador": "FREIRE NUÑEZ, Ivan",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 1
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 3,
+              "minuto": "21'",
+              "jugador": "LENDOIRO AGILDA, HECTOR",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 2
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 4,
+              "minuto": "44'",
+              "jugador": "CORGO LIÑEIRA, DIEGO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 2
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 5,
+              "minuto": "61'",
+              "jugador": "CARRO VAZQUEZ, ALBERTO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 3
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 3
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 6,
+              "minuto": "78'",
+              "jugador": "LENDOIRO AGILDA, HECTOR",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 4
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 4
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 7,
+              "minuto": "82'",
+              "jugador": "PEREZ GARCIA, DIEGO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 5
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 5
+              },
+              "fuente": "jugador_prioritario",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 8,
+              "minuto": "87'",
+              "jugador": "ALLER DE ALMEIDA, MICAEL",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 3,
+                "visitante": 5
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 5
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            }
+          ]
+        },
+        {
+          "prueba": "Goleadores asignados al equipo correcto",
+          "ok": true,
+          "obtenido": [
+            {
+              "gol": 1,
+              "minuto": "5'",
+              "jugador": "LENDOIRO AGILDA, HECTOR",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 0,
+                "visitante": 1
+              },
+              "corregido": {
+                "local": 0,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 2,
+              "minuto": "20'",
+              "jugador": "FREIRE NUÑEZ, Ivan",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 1
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 3,
+              "minuto": "21'",
+              "jugador": "LENDOIRO AGILDA, HECTOR",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 2
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 4,
+              "minuto": "44'",
+              "jugador": "CORGO LIÑEIRA, DIEGO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 2
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 5,
+              "minuto": "61'",
+              "jugador": "CARRO VAZQUEZ, ALBERTO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 3
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 3
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 6,
+              "minuto": "78'",
+              "jugador": "LENDOIRO AGILDA, HECTOR",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 4
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 4
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 7,
+              "minuto": "82'",
+              "jugador": "PEREZ GARCIA, DIEGO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 5
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 5
+              },
+              "fuente": "jugador_prioritario",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 8,
+              "minuto": "87'",
+              "jugador": "ALLER DE ALMEIDA, MICAEL",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 3,
+                "visitante": 5
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 5
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            }
+          ]
+        },
+        {
+          "prueba": "Último marcador coincide con resultado",
+          "ok": true,
+          "obtenido": {
+            "ultimoGol": {
+              "local": 3,
+              "visitante": 5
+            },
+            "resultado": "3-5"
+          }
+        },
+        {
+          "prueba": "Número de goles coincide con resultado",
+          "ok": true,
+          "obtenido": {
+            "filasGol": 8,
+            "totalMarcador": 8
+          }
+        },
+        {
+          "prueba": "Ningún marcador sin resolver",
+          "ok": true,
+          "obtenido": [
+            {
+              "minuto": "5'",
+              "marcador": {
+                "local": 0,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "20'",
+              "marcador": {
+                "local": 1,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "21'",
+              "marcador": {
+                "local": 1,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "44'",
+              "marcador": {
+                "local": 2,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "61'",
+              "marcador": {
+                "local": 2,
+                "visitante": 3
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "78'",
+              "marcador": {
+                "local": 2,
+                "visitante": 4
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "82'",
+              "marcador": {
+                "local": 2,
+                "visitante": 5
+              },
+              "fuente": "jugador_prioritario"
+            },
+            {
+              "minuto": "87'",
+              "marcador": {
+                "local": 3,
+                "visitante": 5
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            }
+          ]
+        }
+      ]
+    },
+    "fuente": "extraido_10B"
+  },
+  "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478317&cod_acta=1478317": {
+    "ok": true,
+    "jornada": 14,
+    "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478317&cod_acta=1478317",
+    "acta": {
+      "temporada": "2026-2027",
+      "jornada": 14,
+      "fecha": "20-12-2026",
+      "hora": "10:00",
+      "local": "LICEO DE MONELOS S.D.",
+      "visitante": "CAMPANAL DE LOUREDA F. C.",
+      "resultado_principal_raw": {
+        "local": null,
+        "visitante": null
+      },
+      "resultado": {
+        "local": 3,
+        "visitante": 5,
+        "texto": "3-5",
+        "fuente": "secuencia_goles_validada"
+      },
+      "arbitro": "PARDO GIL, BRUNO",
+      "estadio": "Torre Nº1",
+      "ciudad": "A Coruña",
+      "goles": [
+        {
+          "marcador_raw": {
+            "local": 1,
+            "visitante": 0
+          },
+          "marcador": {
+            "local": 1,
+            "visitante": 0
+          },
+          "minuto": "29'",
+          "jugador": "ROCHA GESTAL, GONZALO",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 2,
+            "visitante": 0
+          },
+          "marcador": {
+            "local": 2,
+            "visitante": 0
+          },
+          "minuto": "35'",
+          "jugador": "PISOS SOMESO, DANIEL",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 2,
+            "visitante": 1
+          },
+          "marcador": {
+            "local": 2,
+            "visitante": 1
+          },
+          "minuto": "51'",
+          "jugador": "TUSET ARIJON, RUBEN",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 3,
+            "visitante": 1
+          },
+          "marcador": {
+            "local": 3,
+            "visitante": 1
+          },
+          "minuto": "52'",
+          "jugador": "POUSADA NION, DIEGO",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 1,
+            "visitante": 2
+          },
+          "marcador": {
+            "local": 3,
+            "visitante": 2
+          },
+          "minuto": "57'",
+          "jugador": "GOMEZ CASTRO, JOSE M",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "jugador_prioritario"
+        },
+        {
+          "marcador_raw": {
+            "local": 3,
+            "visitante": 0
+          },
+          "marcador": {
+            "local": 3,
+            "visitante": 3
+          },
+          "minuto": "68'",
+          "jugador": "PENA SEIJAS, SERGIO",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "jugador_prioritario"
+        },
+        {
+          "marcador_raw": {
+            "local": 3,
+            "visitante": 4
+          },
+          "marcador": {
+            "local": 3,
+            "visitante": 4
+          },
+          "minuto": "88'",
+          "jugador": "PENA SEIJAS, SERGIO",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 3,
+            "visitante": 5
+          },
+          "marcador": {
+            "local": 3,
+            "visitante": 5
+          },
+          "minuto": "90'+2",
+          "jugador": "PENA SEIJAS, SERGIO",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        }
+      ],
+      "equipo_local": {
+        "nombre": "LICEO DE MONELOS S.D.",
+        "titulares": [
+          {
+            "dorsal": "1",
+            "jugador": "CHAAITANI ARES, HASSAN M"
+          },
+          {
+            "dorsal": "5",
+            "jugador": "CONCHADO PARDO, EDUARDO"
+          },
+          {
+            "dorsal": "6",
+            "jugador": "LOPEZ TEIJO, ALEJANDRO"
+          },
+          {
+            "dorsal": "8",
+            "jugador": "PISOS SOMESO, DANIEL"
+          },
+          {
+            "dorsal": "9",
+            "jugador": "RAMOS CARBALLEDO, FRANCO"
+          },
+          {
+            "dorsal": "10",
+            "jugador": "PISOS SOMESO, BRUNO"
+          },
+          {
+            "dorsal": "11",
+            "jugador": "COLLAZO PORTEIRO, OSCAR"
+          },
+          {
+            "dorsal": "13",
+            "jugador": "PEDROSA FIGUEROA, ARTURO"
+          },
+          {
+            "dorsal": "21",
+            "jugador": "MEXIGOS PRUDENCIO, JOSE"
+          },
+          {
+            "dorsal": "23",
+            "jugador": "CASAL GAREA, LIONEL"
+          },
+          {
+            "dorsal": "29",
+            "jugador": "ROCHA GESTAL, GONZALO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "4",
+            "jugador": "PENA AMADO, GUSTAVO"
+          },
+          {
+            "dorsal": "12",
+            "jugador": "VIÑA CASTIÑEIRA, ALBERTO"
+          },
+          {
+            "dorsal": "15",
+            "jugador": "SANCHEZ SOTO, MANUEL"
+          },
+          {
+            "dorsal": "17",
+            "jugador": "POUSADA NION, DIEGO"
+          },
+          {
+            "dorsal": "22",
+            "jugador": "GARCIA FERNANDEZ, ALBERTO"
+          },
+          {
+            "dorsal": "25",
+            "jugador": "PASTORIN SALIS, IGNACIO"
+          },
+          {
+            "dorsal": "30",
+            "jugador": "LOUSADO NOGUEIRA, JUAN JOSE"
+          }
+        ],
+        "cuerpo_tecnico": {
+          "delegado": "GONZALEZ CORTES, CARLOS M",
+          "entrenador": "No presenta"
+        },
+        "tarjetas": []
+      },
+      "equipo_visitante": {
+        "nombre": "CAMPANAL DE LOUREDA F. C.",
+        "titulares": [
+          {
+            "dorsal": "1",
+            "jugador": "PEREZ PENAS, FRANCISCO"
+          },
+          {
+            "dorsal": "3",
+            "jugador": "VILLAVERDE MARTINEZ, HUGO"
+          },
+          {
+            "dorsal": "4",
+            "jugador": "MAGDALENA SOUTO, IVAN"
+          },
+          {
+            "dorsal": "5",
+            "jugador": "FRAGA VARELA, AGUSTIN"
+          },
+          {
+            "dorsal": "8",
+            "jugador": "GOMEZ CASTRO, JOSE M"
+          },
+          {
+            "dorsal": "12",
+            "jugador": "ESMORIS SUAREZ, ADRIAN"
+          },
+          {
+            "dorsal": "15",
+            "jugador": "CAAMAÑO MORAS, ALEJANDRO"
+          },
+          {
+            "dorsal": "16",
+            "jugador": "FERNANDEZ HERMIDA, DANIEL"
+          },
+          {
+            "dorsal": "18",
+            "jugador": "NAYA SEÑARIS, JUAN CARLOS"
+          },
+          {
+            "dorsal": "22",
+            "jugador": "SOTO MIRANDA, OSCAR"
+          },
+          {
+            "dorsal": "23",
+            "jugador": "PENA SEIJAS, SERGIO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "9",
+            "jugador": "MAROÑO BOEDO, IVAN"
+          },
+          {
+            "dorsal": "10",
+            "jugador": "TUSET ARIJON, RUBEN"
+          },
+          {
+            "dorsal": "11",
+            "jugador": "REGUEIRA CALVETE, RUBEN"
+          },
+          {
+            "dorsal": "17",
+            "jugador": "SANDA LOPEZ, IVAN"
+          },
+          {
+            "dorsal": "20",
+            "jugador": "RIVEIRO RIVEIRO, RUBEN"
+          }
+        ],
+        "cuerpo_tecnico": {
+          "delegado": "MARTINEZ GARCIA, JOSE ANTONIO",
+          "entrenador": "No presenta"
+        },
+        "tarjetas": []
+      }
+    },
+    "validacion": {
+      "correcto": true,
+      "errores": [],
+      "pruebas": [
+        {
+          "prueba": "Temporada presente",
+          "ok": true,
+          "obtenido": "2026-2027"
+        },
+        {
+          "prueba": "Jornada presente",
+          "ok": true,
+          "obtenido": 14
+        },
+        {
+          "prueba": "Fecha presente",
+          "ok": true,
+          "obtenido": "20-12-2026"
+        },
+        {
+          "prueba": "Hora presente",
+          "ok": true,
+          "obtenido": "10:00"
+        },
+        {
+          "prueba": "Equipo local presente",
+          "ok": true,
+          "obtenido": "LICEO DE MONELOS S.D."
+        },
+        {
+          "prueba": "Equipo visitante presente",
+          "ok": true,
+          "obtenido": "CAMPANAL DE LOUREDA F. C."
+        },
+        {
+          "prueba": "Resultado completo",
+          "ok": true,
+          "obtenido": "3-5"
+        },
+        {
+          "prueba": "Árbitro presente",
+          "ok": true,
+          "obtenido": "PARDO GIL, BRUNO"
+        },
+        {
+          "prueba": "Estadio presente",
+          "ok": true,
+          "obtenido": "Torre Nº1"
+        },
+        {
+          "prueba": "Titulares local razonables",
+          "ok": true,
+          "obtenido": 11
+        },
+        {
+          "prueba": "Titulares visitante razonables",
+          "ok": true,
+          "obtenido": 11
+        },
+        {
+          "prueba": "Secuencia de goles coherente",
+          "ok": true,
+          "obtenido": [
+            {
+              "gol": 1,
+              "minuto": "29'",
+              "jugador": "ROCHA GESTAL, GONZALO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 0
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 0
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 2,
+              "minuto": "35'",
+              "jugador": "PISOS SOMESO, DANIEL",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 0
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 0
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 3,
+              "minuto": "51'",
+              "jugador": "TUSET ARIJON, RUBEN",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 1
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 4,
+              "minuto": "52'",
+              "jugador": "POUSADA NION, DIEGO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 3,
+                "visitante": 1
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 5,
+              "minuto": "57'",
+              "jugador": "GOMEZ CASTRO, JOSE M",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 2
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 2
+              },
+              "fuente": "jugador_prioritario",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 6,
+              "minuto": "68'",
+              "jugador": "PENA SEIJAS, SERGIO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 3,
+                "visitante": 0
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 3
+              },
+              "fuente": "jugador_prioritario",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 7,
+              "minuto": "88'",
+              "jugador": "PENA SEIJAS, SERGIO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 3,
+                "visitante": 4
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 4
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 8,
+              "minuto": "90'+2",
+              "jugador": "PENA SEIJAS, SERGIO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 3,
+                "visitante": 5
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 5
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            }
+          ]
+        },
+        {
+          "prueba": "Goleadores asignados al equipo correcto",
+          "ok": true,
+          "obtenido": [
+            {
+              "gol": 1,
+              "minuto": "29'",
+              "jugador": "ROCHA GESTAL, GONZALO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 0
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 0
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 2,
+              "minuto": "35'",
+              "jugador": "PISOS SOMESO, DANIEL",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 0
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 0
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 3,
+              "minuto": "51'",
+              "jugador": "TUSET ARIJON, RUBEN",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 1
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 4,
+              "minuto": "52'",
+              "jugador": "POUSADA NION, DIEGO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 3,
+                "visitante": 1
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 5,
+              "minuto": "57'",
+              "jugador": "GOMEZ CASTRO, JOSE M",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 2
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 2
+              },
+              "fuente": "jugador_prioritario",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 6,
+              "minuto": "68'",
+              "jugador": "PENA SEIJAS, SERGIO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 3,
+                "visitante": 0
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 3
+              },
+              "fuente": "jugador_prioritario",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 7,
+              "minuto": "88'",
+              "jugador": "PENA SEIJAS, SERGIO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 3,
+                "visitante": 4
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 4
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 8,
+              "minuto": "90'+2",
+              "jugador": "PENA SEIJAS, SERGIO",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 3,
+                "visitante": 5
+              },
+              "corregido": {
+                "local": 3,
+                "visitante": 5
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            }
+          ]
+        },
+        {
+          "prueba": "Último marcador coincide con resultado",
+          "ok": true,
+          "obtenido": {
+            "ultimoGol": {
+              "local": 3,
+              "visitante": 5
+            },
+            "resultado": "3-5"
+          }
+        },
+        {
+          "prueba": "Número de goles coincide con resultado",
+          "ok": true,
+          "obtenido": {
+            "filasGol": 8,
+            "totalMarcador": 8
+          }
+        },
+        {
+          "prueba": "Ningún marcador sin resolver",
+          "ok": true,
+          "obtenido": [
+            {
+              "minuto": "29'",
+              "marcador": {
+                "local": 1,
+                "visitante": 0
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "35'",
+              "marcador": {
+                "local": 2,
+                "visitante": 0
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "51'",
+              "marcador": {
+                "local": 2,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "52'",
+              "marcador": {
+                "local": 3,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "57'",
+              "marcador": {
+                "local": 3,
+                "visitante": 2
+              },
+              "fuente": "jugador_prioritario"
+            },
+            {
+              "minuto": "68'",
+              "marcador": {
+                "local": 3,
+                "visitante": 3
+              },
+              "fuente": "jugador_prioritario"
+            },
+            {
+              "minuto": "88'",
+              "marcador": {
+                "local": 3,
+                "visitante": 4
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "90'+2",
+              "marcador": {
+                "local": 3,
+                "visitante": 5
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            }
+          ]
+        }
+      ]
+    },
+    "fuente": "extraido_10B"
+  },
+  "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478312&cod_acta=1478312": {
+    "ok": true,
+    "jornada": 14,
+    "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478312&cod_acta=1478312",
+    "acta": {
+      "temporada": "2026-2027",
+      "jornada": 14,
+      "fecha": "20-12-2026",
+      "hora": "11:00",
+      "local": "SAN MARTIÑO S.D.",
+      "visitante": "SADA F.C. A NOSA VIÑA",
+      "resultado_principal_raw": {
+        "local": null,
+        "visitante": null
+      },
+      "resultado": {
+        "local": 2,
+        "visitante": 2,
+        "texto": "2-2",
+        "fuente": "secuencia_goles_validada"
+      },
+      "arbitro": "GONZALEZ VARELA, RUBEN DARIO",
+      "estadio": "Anexo O Roxo (Cerceda)",
+      "ciudad": "Cerceda",
+      "goles": [
+        {
+          "marcador_raw": {
+            "local": 1,
+            "visitante": 0
+          },
+          "marcador": {
+            "local": 1,
+            "visitante": 0
+          },
+          "minuto": "18'",
+          "jugador": "LAMAS SEÑARIS, GABINO J",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 1,
+            "visitante": 1
+          },
+          "marcador": {
+            "local": 1,
+            "visitante": 1
+          },
+          "minuto": "56'",
+          "jugador": "PARIS LABANDEIRA, DAMIAN",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 1,
+            "visitante": 2
+          },
+          "marcador": {
+            "local": 1,
+            "visitante": 2
+          },
+          "minuto": "57'",
+          "jugador": "PARIS LABANDEIRA, DAMIAN",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        },
+        {
+          "marcador_raw": {
+            "local": 2,
+            "visitante": 2
+          },
+          "marcador": {
+            "local": 2,
+            "visitante": 2
+          },
+          "minuto": "75'",
+          "jugador": "LOMBA MATA, FELIX",
+          "tipo_gol": "Gol normal",
+          "marcador_fuente": "raw_y_jugador_coherentes"
+        }
+      ],
+      "equipo_local": {
+        "nombre": "SAN MARTIÑO S.D.",
+        "titulares": [
+          {
+            "dorsal": "1",
+            "jugador": "GONZALEZ LISTA, NICOLAS"
+          },
+          {
+            "dorsal": "3",
+            "jugador": "LOMBA MATA, FELIX"
+          },
+          {
+            "dorsal": "5",
+            "jugador": "RUMBO BOEDO, CARLOS"
+          },
+          {
+            "dorsal": "8",
+            "jugador": "CANEDO NIEVES, JOSE"
+          },
+          {
+            "dorsal": "9",
+            "jugador": "LAMAS SEÑARIS, GABINO J"
+          },
+          {
+            "dorsal": "12",
+            "jugador": "CASAS VARELA, MARCOS M"
+          },
+          {
+            "dorsal": "17",
+            "jugador": "QUEIJO ALVAREZ, DANIEL"
+          },
+          {
+            "dorsal": "18",
+            "jugador": "LAMAS DUBRA, MARCOS"
+          },
+          {
+            "dorsal": "21",
+            "jugador": "GESTO REGUEIRO, ALEJANDRO"
+          },
+          {
+            "dorsal": "26",
+            "jugador": "FARIÑA COSTA, JOSE A"
+          },
+          {
+            "dorsal": "28",
+            "jugador": "MOSQUERA CANOSA, MANUEL A"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "4",
+            "jugador": "GONZALEZ GENDE, ALVARO"
+          },
+          {
+            "dorsal": "6",
+            "jugador": "FARIÑA COSTA, ALFONSO"
+          },
+          {
+            "dorsal": "7",
+            "jugador": "FARIÑA IGLESIAS, CARLOS"
+          },
+          {
+            "dorsal": "13",
+            "jugador": "LOUREIRO CASTRO, FRANCISCO MANUEL"
+          },
+          {
+            "dorsal": "20",
+            "jugador": "CASTRO REGUEIRO, MIGUEL"
+          },
+          {
+            "dorsal": "30",
+            "jugador": "VAZQUEZ BERTOA, JOSE MANUEL"
+          }
+        ],
+        "cuerpo_tecnico": {
+          "entrenador": "No presenta"
+        },
+        "tarjetas": [
+          {
+            "tipo": "amarilla",
+            "minuto": "50'",
+            "jugador": "RUMBO BOEDO, CARLOS"
+          }
+        ]
+      },
+      "equipo_visitante": {
+        "nombre": "SADA F.C. A NOSA VIÑA",
+        "titulares": [
+          {
+            "dorsal": "1",
+            "jugador": "FERNANDEZ ALVAREZ, IVAN"
+          },
+          {
+            "dorsal": "2",
+            "jugador": "GAREA PARGA, MIGUEL A"
+          },
+          {
+            "dorsal": "7",
+            "jugador": "AMOR HAZ, MIGUEL"
+          },
+          {
+            "dorsal": "13",
+            "jugador": "TEIXEIRA FERNANDEZ, JULIO J"
+          },
+          {
+            "dorsal": "16",
+            "jugador": "GOMEZ CAGIAO, ENRIQUE BERNARDO"
+          },
+          {
+            "dorsal": "18",
+            "jugador": "MARTINEZ ABRUÑEDO, BORJA"
+          },
+          {
+            "dorsal": "21",
+            "jugador": "SEOANE BARROS, ANTONIO M"
+          },
+          {
+            "dorsal": "22",
+            "jugador": "PARIS LABANDEIRA, DAMIAN"
+          },
+          {
+            "dorsal": "23",
+            "jugador": "FREIRE LESTA, CESAR"
+          },
+          {
+            "dorsal": "25",
+            "jugador": "ROIBAS NAVEIRO, ALBERTO"
+          },
+          {
+            "dorsal": "26",
+            "jugador": "GRAÑA PITA, PABLO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "12",
+            "jugador": "SEIJO CANCELO, SANTIAGO"
+          },
+          {
+            "dorsal": "4",
+            "jugador": "MARTINEZ VAZQUEZ, ALFONSO"
+          },
+          {
+            "dorsal": "15",
+            "jugador": "SEIJO CANCELO, SERGIO"
+          },
+          {
+            "dorsal": "17",
+            "jugador": "ALBARRACIN, MIGUEL ANGEL"
+          }
+        ],
+        "cuerpo_tecnico": {
+          "delegado": "NAVEIRA GARCÍA, FRANCISCO",
+          "entrenador": "No presenta"
+        },
+        "tarjetas": []
+      }
+    },
+    "validacion": {
+      "correcto": true,
+      "errores": [],
+      "pruebas": [
+        {
+          "prueba": "Temporada presente",
+          "ok": true,
+          "obtenido": "2026-2027"
+        },
+        {
+          "prueba": "Jornada presente",
+          "ok": true,
+          "obtenido": 14
+        },
+        {
+          "prueba": "Fecha presente",
+          "ok": true,
+          "obtenido": "20-12-2026"
+        },
+        {
+          "prueba": "Hora presente",
+          "ok": true,
+          "obtenido": "11:00"
+        },
+        {
+          "prueba": "Equipo local presente",
+          "ok": true,
+          "obtenido": "SAN MARTIÑO S.D."
+        },
+        {
+          "prueba": "Equipo visitante presente",
+          "ok": true,
+          "obtenido": "SADA F.C. A NOSA VIÑA"
+        },
+        {
+          "prueba": "Resultado completo",
+          "ok": true,
+          "obtenido": "2-2"
+        },
+        {
+          "prueba": "Árbitro presente",
+          "ok": true,
+          "obtenido": "GONZALEZ VARELA, RUBEN DARIO"
+        },
+        {
+          "prueba": "Estadio presente",
+          "ok": true,
+          "obtenido": "Anexo O Roxo (Cerceda)"
+        },
+        {
+          "prueba": "Titulares local razonables",
+          "ok": true,
+          "obtenido": 11
+        },
+        {
+          "prueba": "Titulares visitante razonables",
+          "ok": true,
+          "obtenido": 11
+        },
+        {
+          "prueba": "Secuencia de goles coherente",
+          "ok": true,
+          "obtenido": [
+            {
+              "gol": 1,
+              "minuto": "18'",
+              "jugador": "LAMAS SEÑARIS, GABINO J",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 0
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 0
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 2,
+              "minuto": "56'",
+              "jugador": "PARIS LABANDEIRA, DAMIAN",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 1
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 3,
+              "minuto": "57'",
+              "jugador": "PARIS LABANDEIRA, DAMIAN",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 2
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 4,
+              "minuto": "75'",
+              "jugador": "LOMBA MATA, FELIX",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 2
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            }
+          ]
+        },
+        {
+          "prueba": "Goleadores asignados al equipo correcto",
+          "ok": true,
+          "obtenido": [
+            {
+              "gol": 1,
+              "minuto": "18'",
+              "jugador": "LAMAS SEÑARIS, GABINO J",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 0
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 0
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 2,
+              "minuto": "56'",
+              "jugador": "PARIS LABANDEIRA, DAMIAN",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 1
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 3,
+              "minuto": "57'",
+              "jugador": "PARIS LABANDEIRA, DAMIAN",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 1,
+                "visitante": 2
+              },
+              "corregido": {
+                "local": 1,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "visitante",
+              "equipo_marcador": "visitante",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            },
+            {
+              "gol": 4,
+              "minuto": "75'",
+              "jugador": "LOMBA MATA, FELIX",
+              "tipo_gol": "Gol normal",
+              "raw": {
+                "local": 2,
+                "visitante": 2
+              },
+              "corregido": {
+                "local": 2,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes",
+              "equipo_esperado": "local",
+              "equipo_marcador": "local",
+              "secuencia_ok": true,
+              "goleador_ok": true
+            }
+          ]
+        },
+        {
+          "prueba": "Último marcador coincide con resultado",
+          "ok": true,
+          "obtenido": {
+            "ultimoGol": {
+              "local": 2,
+              "visitante": 2
+            },
+            "resultado": "2-2"
+          }
+        },
+        {
+          "prueba": "Número de goles coincide con resultado",
+          "ok": true,
+          "obtenido": {
+            "filasGol": 4,
+            "totalMarcador": 4
+          }
+        },
+        {
+          "prueba": "Ningún marcador sin resolver",
+          "ok": true,
+          "obtenido": [
+            {
+              "minuto": "18'",
+              "marcador": {
+                "local": 1,
+                "visitante": 0
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "56'",
+              "marcador": {
+                "local": 1,
+                "visitante": 1
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "57'",
+              "marcador": {
+                "local": 1,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            },
+            {
+              "minuto": "75'",
+              "marcador": {
+                "local": 2,
+                "visitante": 2
+              },
+              "fuente": "raw_y_jugador_coherentes"
+            }
+          ]
+        }
+      ]
+    },
+    "fuente": "extraido_10B"
   }
 }
