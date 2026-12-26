@@ -1,7 +1,7 @@
 name: Sincronización Automática con FUTGAL
 
 concurrency:
-  group: futgal-official-data
+  group: futgal-firestore-sync
   cancel-in-progress: false
 
 on:
@@ -27,6 +27,8 @@ jobs:
   sync:
     name: Sincronizar Partidos de Liga y Copa
     runs-on: ubuntu-latest
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
     permissions:
       contents: write
 

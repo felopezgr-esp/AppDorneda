@@ -184,7 +184,7 @@
     return data.jornadas
       .map(j => {
         const partidos = (j.partidos || []).map((p, idx) => {
-          const url = p?.acta?.url || '';
+          const url = p?.acta?.url || p?.actaUrlDetectada || '';
           return {
             id: Number(j.numero) * 100 + (Number(p.orden) || idx + 1),
             local: p.local,
@@ -194,6 +194,7 @@
             campo: p.campo || '',
             dorneda: /DORNEDA/i.test(String(p.local || '')) || /DORNEDA/i.test(String(p.visitante || '')),
             estado: p.estado === 'FINALIZADO' ? 'Finalizado' : 'Programado',
+            estadoFederativo: p.estadoFederativo || '',
             gl: p.resultado ? Number(p.resultado.local) : null,
             gv: p.resultado ? Number(p.resultado.visitante) : null,
             enlaceActa: url,

@@ -24,63 +24,29 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     env:
       CI: "true"
       TZ: Europe/Madrid
-      PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
 
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
         with:
           ref: main
-
-      - name: Preparar Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-
-      - name: Restaurar dependencias FUTGAL
-        id: cache-futgal
-        uses: actions/cache@v4
-        with:
-          path: tools/futgal/node_modules
-          key: ${{ runner.os }}-node22-futgal-${{ hashFiles('tools/futgal/package.json') }}
-
-      - name: Instalar dependencias
-        if: steps.cache-futgal.outputs.cache-hit != 'true'
-        working-directory: tools/futgal
-        run: npm install --no-audit --no-fund
+          fetch-depth: 1
 
       # AppDorneda integridad actas v1
       - name: Sincronizar con último JSON oficial validado
         run: |
           node tools/futgal/asegurar-integridad.js base
           cp competicion.json tools/futgal/competicion.json
+          cp clasificacion-oficial.json tools/futgal/clasificacion-oficial.json 2>/dev/null || true
 
-      - name: Actualizar SOLO jornada de esta semana
+      - name: Actualizar jornadas activas y clasificación oficial (HTTP directo)
         working-directory: tools/futgal
-        run: node actualizar-futgal-rapido.js
-
-      - name: Actualizar clasificación oficial FUTGAL
-        working-directory: tools/futgal
-        shell: bash
-        run: |
-          correcto=0
-          for intento in 1 2 3; do
-            echo "Intento clasificacion rapida $intento/3"
-            if node actualizar-clasificacion-oficial.js; then
-              correcto=1
-              break
-            fi
-            echo "FUTGAL no respondio. Reintentando..."
-            sleep $((intento * 2))
-          done
-          if [ "$correcto" -ne 1 ]; then
-            echo "AVISO: se conserva la ultima clasificacion oficial valida."
-            cp ../../clasificacion-oficial.json ./clasificacion-oficial.json 2>/dev/null || true
-          fi
+        run: node actualizar-futgal-rapido.js --con-clasificacion
 
       - name: Preparar JSON público
         run: |
@@ -106,11 +72,19 @@ jobs:
             echo "No hay cambios que publicar."
           else
             git commit -m "Actualizar FUTGAL súper rápido"
-            if ! git push; then
-              echo "La rama main cambio durante la ejecucion; reintentando."
+            publicado=0
+            for intento in 1 2 3; do
+              if git push; then
+                publicado=1
+                break
+              fi
+              echo "La rama main cambió durante la ejecución (intento $intento/3); reintentando rebase..."
               git fetch origin main
               git rebase origin/main
               node tools/futgal/asegurar-integridad.js comprobar origin/main
-              git push
+            done
+            if [ "$publicado" -ne 1 ]; then
+              echo "ERROR: No se pudo publicar tras 3 intentos."
+              exit 1
             fi
           fi

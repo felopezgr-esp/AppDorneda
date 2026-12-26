@@ -17701,7 +17701,12 @@ function renderLigaMobileMatchCards(matches, jornadaNum, container){
     var visitWinner=hasScore && Number(p.gv)>Number(p.gl);
 
     var fecha=p.fecha ? String(p.fecha).slice(0,5) : '—';
-    var hora=p.hora || 'Por fijar';
+    var estFed=String(p.estadoFederativo || '');
+    var hora=(!hasScore && estFed==='SUSPENDIDO')
+      ? 'Suspendido'
+      : ((!hasScore && estFed==='APLAZADO')
+        ? 'Aplazado'
+        : ((!hasScore && estFed==='EN_JUEGO') ? 'En juego' : (p.hora || 'Por fijar')));
     var campo=p.campo || 'Campo por determinar';
 
     var localEsc=(p.local||'').replace(/'/g,"\\'");
@@ -17758,6 +17763,7 @@ function renderLigaMobileTeamCalendarCards(teamMatches, teamName, container){
       campo: p.campo || '',
       gl: p.gl,
       gv: p.gv,
+      estadoFederativo: p.estadoFederativo || '',
       enlaceActa: p.enlaceActa || '',
       codActa: p.codActa || '',
       dorneda: /Dorneda/i.test(String(p.local || '')) || /Dorneda/i.test(String(p.visitante || ''))
@@ -17855,11 +17861,19 @@ function renderMatchesCards(matches, jornadaNum, jornadaFecha, container){
             <span style="display:inline-block;padding:1px 4px;font-size:11.5px;font-weight:900;background:var(--surface3);border:1px solid var(--border);border-radius:3px;color:var(--text);min-width:34px;text-align:center;line-height:1.2;">
               ${p.gl} - ${p.gv}
             </span>
+          ` : (p.estadoFederativo === 'SUSPENDIDO' ? `
+            <span title="Partido suspendido en FUTGAL" style="display:inline-block;padding:1px 4px;font-size:8.5px;font-weight:800;background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.35);border-radius:3px;color:#dc2626;line-height:1.2;">
+              SUSP.
+            </span>
+          ` : (p.estadoFederativo === 'APLAZADO' ? `
+            <span title="Partido aplazado en FUTGAL" style="display:inline-block;padding:1px 4px;font-size:8.5px;font-weight:800;background:rgba(234,179,8,.14);border:1px solid rgba(234,179,8,.35);border-radius:3px;color:#b45309;line-height:1.2;">
+              APLAZ.
+            </span>
           ` : `
             <span style="display:inline-block;padding:1px 4px;font-size:9px;font-weight:700;background:var(--surface2);border:1px solid var(--border);border-radius:3px;color:var(--text-dim);line-height:1.2;">
               VS
             </span>
-          `}
+          `))}
         </div>
 
         <!-- Col 4: Equipo Visitante -->
@@ -18747,11 +18761,19 @@ function renderTeamFullCalendarCards(teamMatches, teamName, container){
             <span style="display:inline-block;padding:1px 4px;font-size:11.5px;font-weight:900;background:var(--surface3);border:1px solid var(--border);border-radius:3px;color:var(--text);min-width:34px;text-align:center;line-height:1.2;">
               ${p.gl} - ${p.gv}
             </span>
+          ` : (p.estadoFederativo === 'SUSPENDIDO' ? `
+            <span title="Partido suspendido en FUTGAL" style="display:inline-block;padding:1px 4px;font-size:8.5px;font-weight:800;background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.35);border-radius:3px;color:#dc2626;line-height:1.2;">
+              SUSP.
+            </span>
+          ` : (p.estadoFederativo === 'APLAZADO' ? `
+            <span title="Partido aplazado en FUTGAL" style="display:inline-block;padding:1px 4px;font-size:8.5px;font-weight:800;background:rgba(234,179,8,.14);border:1px solid rgba(234,179,8,.35);border-radius:3px;color:#b45309;line-height:1.2;">
+              APLAZ.
+            </span>
           ` : `
             <span style="display:inline-block;padding:1px 4px;font-size:9px;font-weight:700;background:var(--surface2);border:1px solid var(--border);border-radius:3px;color:var(--text-dim);line-height:1.2;">
               VS
             </span>
-          `}
+          `))}
         </div>
 
         <!-- Col 4: Equipo Visitante -->
@@ -24906,14 +24928,14 @@ if (document.readyState === 'loading') {
       setFutgalDirectUI(true);
       futgalDirectTimer = setTimeout(function(){
         pollFutgalDirect(requestId);
-      }, 5000);
+      }, 2500);
 
     }catch(err){
       // Si el seguimiento falla puntualmente, seguimos intentándolo.
       setFutgalDirectUI(true);
       futgalDirectTimer = setTimeout(function(){
         pollFutgalDirect(requestId);
-      }, 10000);
+      }, 5000);
     }
   }
 
@@ -24957,7 +24979,9 @@ if (document.readyState === 'loading') {
 
       // Si entre la comprobación y el inicio apareció otra ejecución,
       // el Worker devuelve esa ejecución en vez de crear una duplicada.
-      await pollFutgalDirect(futgalDirectRequestId);
+      futgalDirectTimer = setTimeout(function(){
+        pollFutgalDirect(futgalDirectRequestId);
+      }, 2000);
 
     }catch(err){
       console.error('Actualizar FUTGAL:', err);

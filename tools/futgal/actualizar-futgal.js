@@ -177,6 +177,13 @@ async function abrirCompeticion(page, registrar) {
   };
 }
 
+function limpiarNombreEquipo(s) {
+  return clean(s).replace(
+    /^(?:última|ultima)\s+actualizaci[oó]n\s+\d{1,2}:\d{2}\s*h(?:\s*\([^)]*\))?\s*[-–—]\s*/i,
+    ''
+  );
+}
+
 function esControl(linea) {
   const t = low(linea);
 
@@ -192,7 +199,20 @@ function esControl(linea) {
     'tabla cruzada',
     'goleadores',
     'imprimir',
-    'contacta coa rfgf'
+    'contacta coa rfgf',
+    'suspendido',
+    'suspendida',
+    'partido suspendido',
+    'suspensión masiva',
+    'suspension masiva',
+    'aplazado',
+    'aplazada',
+    'partido aplazado',
+    'en juego',
+    'finalizado',
+    'cerrada',
+    'descansa',
+    'retirado'
   ].includes(t);
 }
 
@@ -232,7 +252,7 @@ function extraerPartidosDesdeTexto(texto) {
       p--;
     }
 
-    const local = p >= 0 ? lineas[p] : '';
+    const local = p >= 0 ? limpiarNombreEquipo(lineas[p]) : '';
 
     let j = i + 1;
     let hora = null;
@@ -252,7 +272,7 @@ function extraerPartidosDesdeTexto(texto) {
       j++;
     }
 
-    const visitante = lineas[j] || '';
+    const visitante = limpiarNombreEquipo(lineas[j] || '');
     j++;
 
     let campo = null;

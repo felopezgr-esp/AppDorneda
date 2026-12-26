@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-12-21T01:56:37.187Z",
+  "fechaExtraccion": "2026-12-26T23:16:35.455Z",
   "fuente": "FUTGAL",
   "temporada": "2026-2027",
   "competicion": "Veteranos - Primera Galicia",
@@ -27015,73 +27015,97 @@
           "orden": 1,
           "local": "SAN MARTIÑO S.D.",
           "visitante": "SADA F.C. A NOSA VIÑA",
-          "fecha": "19-12-2026",
-          "hora": null,
-          "campo": "A Revolta (Queixas)",
+          "fecha": "20-12-2026",
+          "hora": "11:00",
+          "campo": "Anexo O Roxo (Cerceda)",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
-          "resultado": null,
-          "acta": null
+          "resultado": {
+            "local": 2,
+            "visitante": 2,
+            "texto": "2-2",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          },
+          "acta": null,
+          "estadoFederativo": "CERRADO",
+          "actaUrlDetectada": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478312&cod_acta=1478312"
         },
         {
           "orden": 2,
           "local": "C.C.D. CURTIS",
           "visitante": "OZA DE LOS RÍOS",
           "fecha": "19-12-2026",
-          "hora": null,
+          "hora": "17:15",
           "campo": "Novo ( Curtis )",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
-          "resultado": null,
-          "acta": null
+          "resultado": {
+            "local": 3,
+            "visitante": 5,
+            "texto": "3-5",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          },
+          "acta": null,
+          "estadoFederativo": "CERRADO",
+          "actaUrlDetectada": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478313&cod_acta=1478313"
         },
         {
           "orden": 3,
           "local": "CLUB DEPORTIVO NARON SILVER CATERING",
           "visitante": "U.D. PAIOSACO H.AÑON",
           "fecha": "19-12-2026",
-          "hora": null,
+          "hora": "20:00",
           "campo": "O Cadaval",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
-          "acta": null
+          "acta": null,
+          "estadoFederativo": "SUSPENDIDO"
         },
         {
           "orden": 4,
           "local": "PORTAZGO S.D.",
           "visitante": "U.D. NARAHIO",
           "fecha": "19-12-2026",
-          "hora": null,
-          "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo",
+          "hora": "18:00",
+          "campo": "Municip. De Tarrio, (Culleredo)",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
-          "acta": null
+          "acta": null,
+          "estadoFederativo": "SUSPENDIDO"
         },
         {
           "orden": 5,
           "local": "LICEO DE MONELOS S.D.",
           "visitante": "CAMPANAL DE LOUREDA F. C.",
-          "fecha": "19-12-2026",
-          "hora": null,
-          "campo": "Víctor Fernández Alonso - Antigua Leyma",
+          "fecha": "20-12-2026",
+          "hora": "10:00",
+          "campo": "Torre Nº1",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
-          "resultado": null,
-          "acta": null
+          "resultado": {
+            "local": 3,
+            "visitante": 5,
+            "texto": "3-5",
+            "fuente": "FUTGAL_JORNADA_RAPIDA"
+          },
+          "acta": null,
+          "estadoFederativo": "CERRADO",
+          "actaUrlDetectada": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478317&cod_acta=1478317"
         },
         {
           "orden": 6,
           "local": "CEDEIRA S.D.",
           "visitante": "BETANZOS NORTE",
           "fecha": "19-12-2026",
-          "hora": null,
+          "hora": "19:00",
           "campo": "Municipal Carmen Maseda (O Beco)",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
-          "acta": null
+          "acta": null,
+          "estadoFederativo": "SUSPENDIDO"
         },
         {
           "orden": 7,
@@ -27093,7 +27117,8 @@
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
-          "acta": null
+          "acta": null,
+          "estadoFederativo": "SUSPENDIDO"
         },
         {
           "orden": 8,
@@ -27105,9 +27130,12 @@
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
-          "acta": null
+          "acta": null,
+          "estadoFederativo": "SUSPENDIDO"
         }
-      ]
+      ],
+      "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
+      "fechaActualizacionRapida": "2026-12-26T23:16:35.378Z"
     },
     {
       "numero": 15,
@@ -27145,7 +27173,7 @@
           "local": "SPORTING BURGO",
           "visitante": "PORTAZGO S.D.",
           "fecha": "09-01-2027",
-          "hora": null,
+          "hora": "18:00",
           "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo",
           "estado": "PROGRAMADO",
           "actaDisponible": false,
@@ -27212,7 +27240,9 @@
           "resultado": null,
           "acta": null
         }
-      ]
+      ],
+      "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
+      "fechaActualizacionRapida": "2026-12-26T23:16:35.379Z"
     },
     {
       "numero": 16,
@@ -28794,15 +28824,15 @@
     {
       "pos": 1,
       "equipo": "SADA F.C. A NOSA VIÑA",
-      "pts": 30,
-      "pj": 13,
+      "pts": 31,
+      "pj": 14,
       "g": 9,
-      "e": 3,
+      "e": 4,
       "p": 1,
-      "gf": 45,
-      "gc": 19,
+      "gf": 47,
+      "gc": 21,
       "dg": 26,
-      "puntosCalculados": 30,
+      "puntosCalculados": 31,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
@@ -28898,6 +28928,21 @@
     },
     {
       "pos": 8,
+      "equipo": "CAMPANAL DE LOUREDA F. C.",
+      "pts": 18,
+      "pj": 14,
+      "g": 5,
+      "e": 3,
+      "p": 6,
+      "gf": 34,
+      "gc": 33,
+      "dg": 1,
+      "puntosCalculados": 18,
+      "ajustePuntos": 0,
+      "fuente": "FUTGAL_OFICIAL"
+    },
+    {
+      "pos": 9,
       "equipo": "SPORTING BURGO",
       "pts": 18,
       "pj": 13,
@@ -28912,78 +28957,63 @@
       "fuente": "FUTGAL_OFICIAL"
     },
     {
-      "pos": 9,
-      "equipo": "LICEO DE MONELOS S.D.",
-      "pts": 15,
-      "pj": 13,
-      "g": 6,
-      "e": 0,
-      "p": 7,
-      "gf": 37,
-      "gc": 32,
-      "dg": 5,
-      "puntosCalculados": 18,
-      "ajustePuntos": -3,
-      "fuente": "FUTGAL_OFICIAL"
-    },
-    {
       "pos": 10,
-      "equipo": "CAMPANAL DE LOUREDA F. C.",
-      "pts": 15,
-      "pj": 13,
-      "g": 4,
-      "e": 3,
-      "p": 6,
-      "gf": 29,
-      "gc": 30,
-      "dg": -1,
-      "puntosCalculados": 15,
+      "equipo": "OZA DE LOS RÍOS",
+      "pts": 16,
+      "pj": 14,
+      "g": 5,
+      "e": 1,
+      "p": 8,
+      "gf": 26,
+      "gc": 38,
+      "dg": -12,
+      "puntosCalculados": 16,
       "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
       "pos": 11,
-      "equipo": "C.C.D. CURTIS",
-      "pts": 14,
-      "pj": 13,
-      "g": 2,
-      "e": 5,
-      "p": 6,
-      "gf": 16,
-      "gc": 23,
-      "dg": -7,
-      "puntosCalculados": 11,
-      "ajustePuntos": 3,
+      "equipo": "SAN MARTIÑO S.D.",
+      "pts": 15,
+      "pj": 14,
+      "g": 4,
+      "e": 3,
+      "p": 7,
+      "gf": 21,
+      "gc": 32,
+      "dg": -11,
+      "puntosCalculados": 15,
+      "ajustePuntos": 0,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
       "pos": 12,
-      "equipo": "SAN MARTIÑO S.D.",
-      "pts": 14,
-      "pj": 13,
-      "g": 4,
-      "e": 2,
-      "p": 7,
-      "gf": 19,
-      "gc": 30,
-      "dg": -11,
-      "puntosCalculados": 14,
-      "ajustePuntos": 0,
+      "equipo": "LICEO DE MONELOS S.D.",
+      "pts": 15,
+      "pj": 14,
+      "g": 6,
+      "e": 0,
+      "p": 8,
+      "gf": 40,
+      "gc": 37,
+      "dg": 3,
+      "puntosCalculados": 18,
+      "ajustePuntos": -3,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
       "pos": 13,
-      "equipo": "OZA DE LOS RÍOS",
-      "pts": 13,
-      "pj": 13,
-      "g": 4,
-      "e": 1,
-      "p": 8,
-      "gf": 21,
-      "gc": 35,
-      "dg": -14,
-      "puntosCalculados": 13,
-      "ajustePuntos": 0,
+      "equipo": "C.C.D. CURTIS",
+      "pts": 14,
+      "pj": 14,
+      "g": 2,
+      "e": 5,
+      "p": 7,
+      "gf": 19,
+      "gc": 28,
+      "dg": -9,
+      "puntosCalculados": 11,
+      "ajustePuntos": 3,
       "fuente": "FUTGAL_OFICIAL"
     },
     {
@@ -29032,6 +29062,24 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-12-21T01:56:49.492Z",
-  "fuenteClasificacionOficial": "FUTGAL"
+  "fechaClasificacionOficial": "2026-12-26T23:16:57.376Z",
+  "fuenteClasificacionOficial": "FUTGAL",
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    14,
+    15
+  ],
+  "ultimaActualizacionRapida": {
+    "fecha": "2026-12-26T23:16:35.455Z",
+    "jornada": 14,
+    "jornadasRevisadas": [
+      14,
+      15
+    ],
+    "partidos": 16,
+    "resultadosLeidos": 3,
+    "cambiosDetectados": 9,
+    "actasConsultadas": 0,
+    "goleadoresActualizados": false
+  }
 }
