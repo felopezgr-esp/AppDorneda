@@ -53,8 +53,8 @@
     }
 
     // Asegurar que las rondas oficiales de Copa definidas en DEFAULT_DATA se mantienen al día
-    if (typeof normalizeDB === 'function') {
-      try { normalizeDB(db); } catch (e) {}
+    if (typeof validateAndMigrateDB === 'function') {
+      try { validateAndMigrateDB(db); } catch (e) {}
     }
 
     try {
