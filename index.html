@@ -9844,7 +9844,10 @@ const DEFAULT_DATA={
       codigo: 'C_Cuartos',
       fecha: '03/01/2027',
       partidos: [
-        { id: 401, local: 'Ganador Octavos 1', visitante: 'Ganador Octavos 2', gl: null, gv: null, fecha: '03/01/2027', hora: '--:--', campo: 'Por determinar', dorneda: true }
+        { id: 401, local: 'ATLETICO SOBRADO XUVENTUDE', visitante: 'CARRAL VETERANOS', gl: null, gv: null, fecha: '03/01/2027', hora: '--:--', campo: 'Por determinar', dorneda: false, estado: 'Programado' },
+        { id: 402, local: 'Ganador Octavos (Q3)', visitante: 'C.F. BATALLADOR S.D.', gl: null, gv: null, fecha: '03/01/2027', hora: '--:--', campo: 'Por determinar', dorneda: false, estado: 'Programado' },
+        { id: 403, local: 'Ganador Octavos (Q5)', visitante: 'HERCULES S.D.', gl: null, gv: null, fecha: '03/01/2027', hora: '--:--', campo: 'Por determinar', dorneda: false, estado: 'Programado' },
+        { id: 404, local: 'CLUB DO MAR', visitante: 'XUVENTUDE DORNEDA', gl: null, gv: null, fecha: '03/01/2027', hora: '--:--', campo: 'Por determinar', dorneda: true, estado: 'Programado' }
       ]
     },
     {
@@ -9853,7 +9856,8 @@ const DEFAULT_DATA={
       codigo: 'C_Semis',
       fecha: '28/03/2027',
       partidos: [
-        { id: 501, local: 'Semifinalista 1', visitante: 'Semifinalista 2', gl: null, gv: null, fecha: '28/03/2027', hora: '--:--', campo: 'Por determinar', dorneda: true }
+        { id: 501, local: 'Ganador Cuartos (C1)', visitante: 'Ganador Cuartos (C2)', gl: null, gv: null, fecha: '28/03/2027', hora: '--:--', campo: 'Por determinar', dorneda: false, estado: 'Programado' },
+        { id: 502, local: 'Ganador Cuartos (C3)', visitante: 'Ganador Cuartos (C4)', gl: null, gv: null, fecha: '28/03/2027', hora: '--:--', campo: 'Por determinar', dorneda: true, estado: 'Programado' }
       ]
     },
     {
@@ -11889,7 +11893,7 @@ function validateAndMigrateDB(dbObj){
         dbObj.copaJornadas = JSON.parse(JSON.stringify(DEFAULT_DATA.copaJornadas));
         modified = true;
       } else {
-        [1, 2, 3].forEach(function(rNum){
+        [1, 2, 3, 4, 5, 6].forEach(function(rNum){
           var defR = DEFAULT_DATA.copaJornadas.find(function(r){ return r.ronda === rNum; });
           if(!defR || !defR.partidos) return;
           var targetR = dbObj.copaJornadas.find(function(r){ return r.ronda === rNum || r.codigo === defR.codigo; });
@@ -11899,7 +11903,8 @@ function validateAndMigrateDB(dbObj){
             return;
           }
           if(!targetR.partidos) targetR.partidos = [];
-          if(rNum === 3 && targetR.partidos.length < defR.partidos.length){
+          if((rNum === 3 && targetR.partidos.length < defR.partidos.length) ||
+             (rNum >= 4 && targetR.partidos.length !== defR.partidos.length)){
             targetR.partidos = JSON.parse(JSON.stringify(defR.partidos));
             modified = true;
             return;
