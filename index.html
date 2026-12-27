@@ -17105,7 +17105,10 @@ function renderCopaBracket(){
     var team2 = r32Results[pair.m2].winner || ('Ganador ' + pair.m2);
     var div2  = r32Results[pair.m2].divWinner || '';
 
-    var p16 = r16Matches.find(x => x.id === pair.id);
+    var p16 = r16Matches.find(function(x){
+      return (copaSameTeam(x.local, team1) && copaSameTeam(x.visitante, team2)) ||
+             (copaSameTeam(x.local, team2) && copaSameTeam(x.visitante, team1));
+    }) || r16Matches.find(function(x){ return x.id === pair.id; });
     var hasScore = (p16 && p16.gl !== null && p16.gl !== undefined && p16.gv !== null && p16.gv !== undefined);
     var winner = null, isW1 = false, isW2 = false, s1 = null, s2 = null;
     if(hasScore){
@@ -17140,7 +17143,10 @@ function renderCopaBracket(){
   pairs8.forEach(function(p8){
     var t1 = r16Results[p8.p1].winner || ('Ganador 16s (' + p8.p1 + ')');
     var t2 = r16Results[p8.p2].winner || ('Ganador 16s (' + p8.p2 + ')');
-    var pOct = r8Matches.find(function(x){ return x.id === p8.id; });
+    var pOct = r8Matches.find(function(x){
+      return (copaSameTeam(x.local, t1) && copaSameTeam(x.visitante, t2)) ||
+             (copaSameTeam(x.local, t2) && copaSameTeam(x.visitante, t1));
+    }) || r8Matches.find(function(x){ return x.id === p8.id; });
     var hasScore = (pOct && pOct.gl !== null && pOct.gl !== undefined && pOct.gv !== null && pOct.gv !== undefined);
     var winner = null, isW1 = false, isW2 = false, s1 = null, s2 = null;
     if(hasScore){
