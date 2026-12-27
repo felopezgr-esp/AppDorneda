@@ -1,6 +1,6 @@
 {
   "versionFormato": 2,
-  "fechaExtraccion": "2026-12-27T12:41:53.359Z",
+  "fechaExtraccion": "2026-12-27T12:45:52.179Z",
   "fuente": "FUTGAL",
   "temporada": "2026-2027",
   "competicion": "Veteranos - Primera Galicia",
@@ -27021,8 +27021,7 @@
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
-          "acta": null,
-          "estadoFederativo": "SUSPENDIDO"
+          "acta": null
         },
         {
           "orden": 2,
@@ -27324,8 +27323,7 @@
               },
               "tarjetas": []
             }
-          },
-          "estadoFederativo": "CERRADO"
+          }
         },
         {
           "orden": 3,
@@ -27337,8 +27335,7 @@
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
-          "acta": null,
-          "estadoFederativo": "SUSPENDIDO"
+          "acta": null
         },
         {
           "orden": 4,
@@ -27350,8 +27347,7 @@
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
-          "acta": null,
-          "estadoFederativo": "SUSPENDIDO"
+          "acta": null
         },
         {
           "orden": 5,
@@ -27363,8 +27359,7 @@
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
-          "acta": null,
-          "estadoFederativo": "SUSPENDIDO"
+          "acta": null
         },
         {
           "orden": 6,
@@ -27376,8 +27371,7 @@
           "estado": "PROGRAMADO",
           "actaDisponible": false,
           "resultado": null,
-          "acta": null,
-          "estadoFederativo": "SUSPENDIDO"
+          "acta": null
         },
         {
           "orden": 7,
@@ -27673,8 +27667,7 @@
               },
               "tarjetas": []
             }
-          },
-          "estadoFederativo": "CERRADO"
+          }
         },
         {
           "orden": 8,
@@ -27911,12 +27904,9 @@
               },
               "tarjetas": []
             }
-          },
-          "estadoFederativo": "CERRADO"
+          }
         }
-      ],
-      "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-12-27T12:41:52.944Z"
+      ]
     },
     {
       "numero": 15,
@@ -28021,9 +28011,7 @@
           "resultado": null,
           "acta": null
         }
-      ],
-      "fuenteActualizacion": "FUTGAL_SUPER_RAPIDA",
-      "fechaActualizacionRapida": "2026-12-27T12:41:52.947Z"
+      ]
     },
     {
       "numero": 16,
@@ -29843,24 +29831,6 @@
       "fuente": "FUTGAL_OFICIAL"
     }
   ],
-  "fechaClasificacionOficial": "2026-12-27T12:41:53.336Z",
-  "fuenteClasificacionOficial": "FUTGAL",
-  "modoActualizacion": "fast",
-  "jornadasObjetivoRapido": [
-    14,
-    15
-  ],
-  "ultimaActualizacionRapida": {
-    "fecha": "2026-12-27T12:41:53.359Z",
-    "jornada": 14,
-    "jornadasRevisadas": [
-      14,
-      15
-    ],
-    "partidos": 16,
-    "resultadosLeidos": 3,
-    "cambiosDetectados": 8,
-    "actasConsultadas": 0,
-    "goleadoresActualizados": false
-  }
+  "fechaClasificacionOficial": "2026-12-27T12:45:53.971Z",
+  "fuenteClasificacionOficial": "FUTGAL"
 }
