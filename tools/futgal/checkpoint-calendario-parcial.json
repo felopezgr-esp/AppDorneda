@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-27T13:00:45.572Z",
+  "fecha": "2026-12-27T15:03:42.712Z",
   "modo": "10E_fresco_con_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -2213,5 +2213,10 @@
       "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:45:49.955Z"
     }
+  ],
+  "modoActualizacion": "fast",
+  "jornadasObjetivoRapido": [
+    14,
+    15
   ]
 }
