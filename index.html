@@ -780,29 +780,30 @@
       background: radial-gradient(ellipse at 50% 20%, #093f55 0%, #082939 55%, #051a24 100%);
       border: 1px solid #0284c7;
       border-radius: 12px;
-      padding: 12px;
+      padding: 8px;
       overflow-x: auto;
       scrollbar-width: thin;
       box-shadow: inset 0 0 35px rgba(0,0,0,0.5), 0 4px 20px rgba(0,0,0,0.25);
     }
     .copa-bracket-inner {
-      min-width: 1240px;
-      width: 100%;
-      zoom: 0.78;
+      min-width: 0;
+      width: max-content;
+      margin: 0 auto;
+      zoom: 0.70;
       transform-origin: top left;
       transition: transform 0.15s ease;
     }
     @media (min-width: 1680px) {
-      .copa-bracket-inner { zoom: 0.92; }
+      .copa-bracket-inner { zoom: 0.84; }
     }
     @media (max-width: 900px) {
-      .copa-bracket-inner { zoom: 0.65; }
+      .copa-bracket-inner { zoom: 0.56; }
     }
     .copa-bracket-headers {
       display: grid;
-      grid-template-columns: 165px 145px 135px 128px 120px 155px 120px 128px 135px 145px 165px;
-      gap: 10px;
-      margin-bottom: 10px;
+      grid-template-columns: 148px 132px 124px 118px 110px 142px 110px 118px 124px 132px 148px;
+      gap: 7px;
+      margin-bottom: 8px;
       text-align: center;
       position: sticky;
       top: 0;
@@ -833,13 +834,13 @@
 
     .copa-bracket-body {
       display: grid;
-      grid-template-columns: 165px 145px 135px 128px 120px 155px 120px 128px 135px 145px 165px;
-      grid-template-rows: repeat(16, 48px);
-      row-gap: 6px;
-      column-gap: 10px;
+      grid-template-columns: 148px 132px 124px 118px 110px 142px 110px 118px 124px 132px 148px;
+      grid-template-rows: repeat(16, 40px);
+      row-gap: 4px;
+      column-gap: 7px;
       align-items: stretch;
       min-height: 0;
-      padding: 6px 4px;
+      padding: 4px 2px;
     }
 
     .bracket-cell {
@@ -854,8 +855,8 @@
       content: '';
       position: absolute;
       left: -9px;
-      top: 24px;
-      bottom: 24px;
+      top: 20px;
+      bottom: 20px;
       width: 8px;
       border-left: 2px solid rgba(148, 163, 184, 0.45);
       border-top: 2px solid rgba(148, 163, 184, 0.45);
@@ -880,8 +881,8 @@
       content: '';
       position: absolute;
       right: -9px;
-      top: 24px;
-      bottom: 24px;
+      top: 20px;
+      bottom: 20px;
       width: 8px;
       border-right: 2px solid rgba(148, 163, 184, 0.45);
       border-top: 2px solid rgba(148, 163, 184, 0.45);
@@ -906,8 +907,8 @@
       content: '';
       position: absolute;
       left: -9px;
-      top: 51px;
-      bottom: 51px;
+      top: 42px;
+      bottom: 42px;
       width: 8px;
       border-left: 2px solid rgba(101, 163, 13, 0.5);
       border-top: 2px solid rgba(101, 163, 13, 0.5);
@@ -932,8 +933,8 @@
       content: '';
       position: absolute;
       right: -9px;
-      top: 51px;
-      bottom: 51px;
+      top: 42px;
+      bottom: 42px;
       width: 8px;
       border-right: 2px solid rgba(101, 163, 13, 0.5);
       border-top: 2px solid rgba(101, 163, 13, 0.5);
@@ -958,8 +959,8 @@
       content: '';
       position: absolute;
       left: -9px;
-      top: 105px;
-      bottom: 105px;
+      top: 86px;
+      bottom: 86px;
       width: 8px;
       border-left: 2px solid rgba(234, 179, 8, 0.55);
       border-top: 2px solid rgba(234, 179, 8, 0.55);
@@ -984,8 +985,8 @@
       content: '';
       position: absolute;
       right: -9px;
-      top: 105px;
-      bottom: 105px;
+      top: 86px;
+      bottom: 86px;
       width: 8px;
       border-right: 2px solid rgba(234, 179, 8, 0.55);
       border-top: 2px solid rgba(234, 179, 8, 0.55);
@@ -1010,8 +1011,8 @@
       content: '';
       position: absolute;
       left: -9px;
-      top: 213px;
-      bottom: 213px;
+      top: 174px;
+      bottom: 174px;
       width: 8px;
       border-left: 2px solid rgba(234, 88, 12, 0.6);
       border-top: 2px solid rgba(234, 88, 12, 0.6);
@@ -1036,8 +1037,8 @@
       content: '';
       position: absolute;
       right: -9px;
-      top: 213px;
-      bottom: 213px;
+      top: 174px;
+      bottom: 174px;
       width: 8px;
       border-right: 2px solid rgba(234, 88, 12, 0.6);
       border-top: 2px solid rgba(234, 88, 12, 0.6);
@@ -1062,9 +1063,9 @@
       background: #ffffff;
       color: #0f172a;
       border: 1px solid #cbd5e1;
-      border-radius: 6px;
-      padding: 3px 5px;
-      font-size: 9px;
+      border-radius: 5px;
+      padding: 2px 4px;
+      font-size: 8.5px;
       font-weight: 700;
       box-shadow: 0 2px 6px rgba(0,0,0,0.22);
       transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
