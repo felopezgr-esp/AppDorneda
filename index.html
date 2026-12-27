@@ -17034,6 +17034,17 @@ function get32Result(m){
   return { hasScore: false, s1: null, s2: null, winner: null, divWinner: '', isWinner1: false, isWinner2: false, isDorneda: (m.t1.indexOf('DORNEDA') !== -1 || m.t2.indexOf('DORNEDA') !== -1), matchObj: p };
 }
 
+function copaSameTeam(a, b){
+  var na = normStr(a);
+  var nb = normStr(b);
+  if(!na || !nb) return false;
+  if(na.includes('DORNEDA') && nb.includes('DORNEDA')) return true;
+  if(na.includes('PAIOSACO') && nb.includes('PAIOSACO')) {
+    return (na.includes('UDPAIOSACO') || na.includes('HANON')) === (nb.includes('UDPAIOSACO') || nb.includes('HANON'));
+  }
+  return na.includes(nb.slice(0, 6)) || nb.includes(na.slice(0, 6));
+}
+
 function renderCopaBracket(){
   var canvas = document.getElementById('copaBracketCanvas');
   if(!canvas) return;
@@ -17077,13 +17088,16 @@ function renderCopaBracket(){
     var div2  = r32Results[pair.m2].divWinner || '';
 
     var p16 = r16Matches.find(x => x.id === pair.id);
-    var hasScore = (p16 && p16.gl !== null && p16.gv !== null);
+    var hasScore = (p16 && p16.gl !== null && p16.gl !== undefined && p16.gv !== null && p16.gv !== undefined);
     var winner = null, isW1 = false, isW2 = false, s1 = null, s2 = null;
     if(hasScore){
-      s1 = p16.gl; s2 = p16.gv;
+      var isT1Local16 = copaSameTeam(p16.local, team1) || (!copaSameTeam(p16.local, team2) && copaSameTeam(p16.visitante, team2));
+      s1 = isT1Local16 ? p16.gl : p16.gv;
+      s2 = isT1Local16 ? p16.gv : p16.gl;
       if(p16.clasificado){
-        if(p16.clasificado.indexOf(team1.slice(0,6)) !== -1) { isW1 = true; winner = team1; }
-        else { isW2 = true; winner = team2; }
+        if(copaSameTeam(p16.clasificado, team1)) { isW1 = true; winner = team1; }
+        else if(copaSameTeam(p16.clasificado, team2)) { isW2 = true; winner = team2; }
+        else { winner = p16.clasificado; }
       } else if(s1 > s2) { isW1 = true; winner = team1; }
       else if(s2 > s1) { isW2 = true; winner = team2; }
     }
@@ -17112,15 +17126,13 @@ function renderCopaBracket(){
     var hasScore = (pOct && pOct.gl !== null && pOct.gl !== undefined && pOct.gv !== null && pOct.gv !== undefined);
     var winner = null, isW1 = false, isW2 = false, s1 = null, s2 = null;
     if(hasScore){
-      var locN = normStr(pOct.local);
-      var t1N = normStr(t1);
-      var isT1Local = locN.includes(t1N.slice(0, 6)) || t1N.includes(locN.slice(0, 6));
-      s1 = isT1Local ? pOct.gl : pOct.gv;
-      s2 = isT1Local ? pOct.gv : pOct.gl;
+      var isT1Local8 = copaSameTeam(pOct.local, t1) || (!copaSameTeam(pOct.local, t2) && copaSameTeam(pOct.visitante, t2));
+      s1 = isT1Local8 ? pOct.gl : pOct.gv;
+      s2 = isT1Local8 ? pOct.gv : pOct.gl;
       if(pOct.clasificado){
-        var cN = normStr(pOct.clasificado);
-        if(cN.includes(t1N.slice(0, 6)) || t1N.includes(cN.slice(0, 6))) { isW1 = true; winner = t1; }
-        else { isW2 = true; winner = t2; }
+        if(copaSameTeam(pOct.clasificado, t1)) { isW1 = true; winner = t1; }
+        else if(copaSameTeam(pOct.clasificado, t2)) { isW2 = true; winner = t2; }
+        else { winner = pOct.clasificado; }
       } else if(s1 > s2) { isW1 = true; winner = t1; }
       else if(s2 > s1) { isW2 = true; winner = t2; }
     }

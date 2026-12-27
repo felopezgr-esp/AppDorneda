@@ -52,6 +52,11 @@
       db.economia = localEconomia;
     }
 
+    // Asegurar que las rondas oficiales de Copa definidas en DEFAULT_DATA se mantienen al día
+    if (typeof normalizeDB === 'function') {
+      try { normalizeDB(db); } catch (e) {}
+    }
+
     try {
       localStorage.setItem(DB_KEY, JSON.stringify(db));
     } catch (e) {}
