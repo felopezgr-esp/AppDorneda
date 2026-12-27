@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-27T12:58:02.233Z",
+  "fecha": "2026-12-27T13:00:45.572Z",
   "modo": "10E_fresco_con_respaldo",
   "totalEquipos": 16,
   "jornadasEsperadas": 30,
@@ -79,7 +79,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478329&cod_acta=1478329",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478211&cod_acta=1478211"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:42:31.269Z"
     },
     {
@@ -157,7 +157,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478222&cod_acta=1478222",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478217&cod_acta=1478217"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:42:36.162Z"
     },
     {
@@ -235,7 +235,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478228&cod_acta=1478228",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478229&cod_acta=1478229"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:42:40.928Z"
     },
     {
@@ -313,7 +313,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478233&cod_acta=1478233",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478237&cod_acta=1478237"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:42:45.718Z"
     },
     {
@@ -391,7 +391,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478245&cod_acta=1478245",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478244&cod_acta=1478244"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:42:58.555Z"
     },
     {
@@ -469,7 +469,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478255&cod_acta=1478255",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478248&cod_acta=1478248"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:43:03.463Z"
     },
     {
@@ -547,7 +547,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478262&cod_acta=1478262",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478263&cod_acta=1478263"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:43:08.398Z"
     },
     {
@@ -625,7 +625,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478266&cod_acta=1478266",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478269&cod_acta=1478269"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:43:13.233Z"
     },
     {
@@ -703,7 +703,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478273&cod_acta=1478273",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478274&cod_acta=1478274"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:43:26.570Z"
     },
     {
@@ -781,7 +781,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478287&cod_acta=1478287",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478402&cod_acta=1478402"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:43:31.495Z"
     },
     {
@@ -859,7 +859,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478290&cod_acta=1478290",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478291&cod_acta=1478291"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:43:36.162Z"
     },
     {
@@ -937,7 +937,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478301&cod_acta=1478301",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478302&cod_acta=1478302"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:43:41.480Z"
     },
     {
@@ -1015,7 +1015,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478307&cod_acta=1478307",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478308&cod_acta=1478308"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:43:54.422Z"
     },
     {
@@ -1106,7 +1106,7 @@
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478317&cod_acta=1478317",
         "https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1478312&cod_acta=1478312"
       ],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:43:59.031Z"
     },
     {
@@ -1175,7 +1175,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:44:04.356Z"
     },
     {
@@ -1244,7 +1244,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:44:09.227Z"
     },
     {
@@ -1313,7 +1313,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:44:22.320Z"
     },
     {
@@ -1382,7 +1382,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:44:27.147Z"
     },
     {
@@ -1451,7 +1451,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:44:32.020Z"
     },
     {
@@ -1520,7 +1520,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:44:37.052Z"
     },
     {
@@ -1589,7 +1589,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:44:50.033Z"
     },
     {
@@ -1658,7 +1658,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:44:55.355Z"
     },
     {
@@ -1727,7 +1727,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:44:59.951Z"
     },
     {
@@ -1796,7 +1796,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:45:04.595Z"
     },
     {
@@ -1865,7 +1865,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:45:17.273Z"
     },
     {
@@ -1934,7 +1934,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:45:21.912Z"
     },
     {
@@ -2003,7 +2003,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:45:26.690Z"
     },
     {
@@ -2072,7 +2072,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:45:31.821Z"
     },
     {
@@ -2141,7 +2141,7 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:45:44.455Z"
     },
     {
@@ -2210,13 +2210,8 @@
         }
       ],
       "actaUrls": [],
-      "origenDatos": "FUTGAL_FRESCO",
+      "origenDatos": "CHECKPOINT_FALLBACK_VALIDADO",
       "fechaLecturaFresca": "2026-12-27T12:45:49.955Z"
     }
-  ],
-  "modoActualizacion": "fast",
-  "jornadasObjetivoRapido": [
-    14,
-    15
   ]
 }
