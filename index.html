@@ -789,15 +789,7 @@
       min-width: 0;
       width: max-content;
       margin: 0 auto;
-      zoom: 0.70;
       transform-origin: top left;
-      transition: transform 0.15s ease;
-    }
-    @media (min-width: 1680px) {
-      .copa-bracket-inner { zoom: 0.84; }
-    }
-    @media (max-width: 900px) {
-      .copa-bracket-inner { zoom: 0.56; }
     }
     .copa-bracket-headers {
       display: grid;
@@ -17048,6 +17040,18 @@ function get32Result(m){
   return { hasScore: false, s1: null, s2: null, winner: null, divWinner: '', isWinner1: false, isWinner2: false, isDorneda: (m.t1.indexOf('DORNEDA') !== -1 || m.t2.indexOf('DORNEDA') !== -1), matchObj: p };
 }
 
+function fitCopaBracketToWidth(){
+  var wrap = document.getElementById('copaBracketCanvasWrap');
+  var inner = document.getElementById('copaBracketCanvas');
+  if(!wrap || !inner) return;
+  inner.style.zoom = '1';
+  var avail = Math.max(280, wrap.clientWidth - 16);
+  var nat = inner.scrollWidth || 1476;
+  var scale = Math.min(1, Math.max(0.24, avail / nat));
+  inner.style.zoom = scale.toFixed(4);
+}
+window.addEventListener('resize', fitCopaBracketToWidth);
+
 function copaSameTeam(a, b){
   var na = normStr(a);
   var nb = normStr(b);
@@ -17388,6 +17392,7 @@ function renderCopaBracket(){
   `;
 
   canvas.innerHTML = html;
+  requestAnimationFrame(fitCopaBracketToWidth);
 }
 window.renderCopaBracket = renderCopaBracket;
 
