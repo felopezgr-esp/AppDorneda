@@ -12321,6 +12321,7 @@ function connectAuthorizedFirestore(){
   firestoreDb=firebase.firestore();
   firestoreDocRef=firestoreDb.collection('dorneda_app_data').doc('temporada_2026_2027');
   updateCloudStatusUI('syncing','Conectando…');
+  var autoMigrationUploaded=false;
 
   firestoreUnsubscribe=firestoreDocRef.onSnapshot(function(docSnap){
     if(isCloudSyncing) return;
@@ -12384,11 +12385,11 @@ function connectAuthorizedFirestore(){
 
           var res=validateAndMigrateDB(incomingDb);
           db=res.dbObj;
-          needsCloudUpdate=res.modified ||
-            (localEditAt>cloudEditAt && isAdminMode) ||
+          var hasNewerLocal=(localEditAt>cloudEditAt && isAdminMode) ||
             (localPlantillaAt>cloudPlantillaAt && isAdminMode) ||
             (localScoutingAt>cloudScoutingAt && isAdminMode) ||
             (localPartidosAt>cloudPartidosAt && isAdminMode);
+          needsCloudUpdate=hasNewerLocal || (res.modified && !autoMigrationUploaded);
 
           localStorage.setItem(DB_KEY,JSON.stringify(db));
           if(typeof currentSection!=='undefined') renderSection(currentSection);
@@ -12404,6 +12405,7 @@ function connectAuthorizedFirestore(){
         }
 
         if(needsCloudUpdate && isAdminMode){
+          autoMigrationUploaded=true;
           console.log('Subiendo a Firestore los datos locales más recientes.');
           saveDBToCloud();
         }
