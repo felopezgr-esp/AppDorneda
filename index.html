@@ -17052,6 +17052,20 @@ function fitCopaBracketToWidth(){
 }
 window.addEventListener('resize', fitCopaBracketToWidth);
 
+function copaCanonTokens(s){
+  var t = String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase()
+    .replace(/\bC\.?\s*D\.?\b/g, ' ').replace(/\bS\.?\s*D\.?\s*C?\.?\b/g, ' ')
+    .replace(/\bU\.?\s*D\.?\b/g, ' ').replace(/\bF\.?\s*C\.?\b/g, ' ')
+    .replace(/\bC\.?\s*F\.?\b/g, ' ').replace(/\bS\.?\s*R\.?\s*D\.?\b/g, ' ')
+    .replace(/\bSP\.?\b/g, 'SPORTING').replace(/\bATL\.?\b/g, 'ATLETICO')
+    .replace(/\bVET\.?\b/g, 'VETERANOS').replace(/\bXUV\.?\b/g, 'XUVENTUDE')
+    .replace(/\bSTA\.?\b/g, 'SANTA').replace(/\bST\.?\b/g, 'STREET')
+    .replace(/\bC\.?\s*DEP\.?\b/g, ' ').replace(/\bCLUB\s+DEPORTIVO\b/g, ' ')
+    .replace(/\bVETERANOS\b/g, ' ').replace(/[^A-Z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+  return t.split(' ').filter(function(w){ return w.length >= 3; });
+}
+
 function copaSameTeam(a, b){
   var na = normStr(a);
   var nb = normStr(b);
@@ -17060,8 +17074,69 @@ function copaSameTeam(a, b){
   if(na.includes('PAIOSACO') && nb.includes('PAIOSACO')) {
     return (na.includes('UDPAIOSACO') || na.includes('HANON')) === (nb.includes('UDPAIOSACO') || nb.includes('HANON'));
   }
-  return na.includes(nb.slice(0, 6)) || nb.includes(na.slice(0, 6));
+  if(na.includes(nb.slice(0, 6)) || nb.includes(na.slice(0, 6))) return true;
+  var ta = copaCanonTokens(a);
+  var tb = copaCanonTokens(b);
+  if(!ta.length || !tb.length) return false;
+  return ta.some(function(w){
+    return tb.some(function(wb){ return w === wb || (w.length >= 5 && wb.length >= 5 && (w.includes(wb) || wb.includes(w))); });
+  });
 }
+
+function openCopaBracketMatch(rondaNum, team1, team2, s1, s2, winner, matchId){
+  var ronda = (db.copaJornadas || []).find(function(r){ return Number(r.ronda) === Number(rondaNum); });
+  var p = null;
+  if(ronda && Array.isArray(ronda.partidos)){
+    p = ronda.partidos.find(function(x){
+      return (copaSameTeam(x.local, team1) && copaSameTeam(x.visitante, team2)) ||
+             (copaSameTeam(x.local, team2) && copaSameTeam(x.visitante, team1));
+    });
+    if(!p && matchId) p = ronda.partidos.find(function(x){ return x.id === matchId; });
+  }
+  var local = (p && p.local) ? p.local : team1;
+  var visit = (p && p.visitante) ? p.visitante : team2;
+  var gl = (p && p.gl !== null && p.gl !== undefined) ? p.gl : s1;
+  var gv = (p && p.gv !== null && p.gv !== undefined) ? p.gv : s2;
+  var hasScore = (gl !== null && gl !== undefined && gv !== null && gv !== undefined);
+  var rondaNombre = (ronda && ronda.nombre) ? ronda.nombre : ('Ronda ' + rondaNum);
+  var fecha = (p && p.fecha) ? p.fecha : (ronda && ronda.fecha ? ronda.fecha : 'Por determinar');
+  var hora = (p && p.hora && p.hora !== '--:--') ? p.hora : 'Por fijar';
+  var campo = (p && p.campo) ? p.campo : 'Por determinar';
+  var clasif = (p && p.clasificado) ? p.clasificado : winner;
+  var actaUrl = (p && p.enlaceActa) ? p.enlaceActa : (p && p.codActa ? ('https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=' + p.codActa + '&cod_acta=' + p.codActa) : '');
+
+  var old = document.getElementById('modalCopaBracketMatch');
+  if(old) old.remove();
+  var ov = document.createElement('div');
+  ov.id = 'modalCopaBracketMatch';
+  ov.className = 'modal-overlay active';
+  ov.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(15,23,42,.65);display:flex;align-items:center;justify-content:center;padding:16px;';
+  ov.onclick = function(e){ if(e.target === ov) ov.remove(); };
+  ov.innerHTML = `
+    <div style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:14px;max-width:440px;width:100%;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,.45);">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <span style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--red);">🏆 Copa · ${rondaNombre}</span>
+        <button type="button" onclick="document.getElementById('modalCopaBracketMatch').remove()" style="background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:6px;width:26px;height:26px;font-weight:800;cursor:pointer;">✕</button>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:14px 12px;margin-bottom:12px;">
+        <div style="flex:1;text-align:right;font-size:13px;font-weight:800;">${local}</div>
+        <div style="min-width:58px;text-align:center;font-size:18px;font-weight:900;background:var(--surface3);padding:4px 8px;border-radius:8px;border:1px solid var(--border);">${hasScore ? (gl + ' - ' + gv) : 'VS'}</div>
+        <div style="flex:1;text-align:left;font-size:13px;font-weight:800;">${visit}</div>
+      </div>
+      ${clasif ? `<div style="text-align:center;font-size:12px;font-weight:800;color:#16a34a;background:rgba(22,163,74,.1);border:1px solid rgba(22,163,74,.25);border-radius:8px;padding:6px 10px;margin-bottom:10px;">✅ Clasificado: ${clasif}${hasScore && gl === gv ? ' (Penaltis)' : ''}</div>` : ''}
+      <div style="font-size:12px;color:var(--text-muted);display:flex;flex-direction:column;gap:4px;margin-bottom:14px;">
+        <div>📅 <strong>Fecha:</strong> ${fecha} &nbsp; ⏰ <strong>Hora:</strong> ${hora}</div>
+        <div>📍 <strong>Campo:</strong> ${campo}</div>
+      </div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;">
+        ${actaUrl ? `<a href="${actaUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="text-decoration:none;">📄 Ver Acta Oficial FUTGAL ↗</a>` : ''}
+        <button type="button" class="btn btn-ghost btn-sm" onclick="document.getElementById('modalCopaBracketMatch').remove()">Cerrar</button>
+      </div>
+    </div>
+  `;
+  document.body.appendChild(ov);
+}
+window.openCopaBracketMatch = openCopaBracketMatch;
 
 function renderCopaBracket(){
   var canvas = document.getElementById('copaBracketCanvas');
@@ -17147,6 +17222,10 @@ function renderCopaBracket(){
       return (copaSameTeam(x.local, t1) && copaSameTeam(x.visitante, t2)) ||
              (copaSameTeam(x.local, t2) && copaSameTeam(x.visitante, t1));
     }) || r8Matches.find(function(x){ return x.id === p8.id; });
+    if(pOct){
+      if(t1.indexOf('Ganador') !== -1 && pOct.local) t1 = copaSameTeam(pOct.local, t2) ? pOct.visitante : pOct.local;
+      if(t2.indexOf('Ganador') !== -1 && pOct.visitante) t2 = copaSameTeam(pOct.visitante, t1) ? pOct.local : pOct.visitante;
+    }
     var hasScore = (pOct && pOct.gl !== null && pOct.gl !== undefined && pOct.gv !== null && pOct.gv !== undefined);
     var winner = null, isW1 = false, isW2 = false, s1 = null, s2 = null;
     if(hasScore){
@@ -17161,7 +17240,7 @@ function renderCopaBracket(){
       else if(s2 > s1) { isW2 = true; winner = t2; }
     }
     var isDorneda = (t1.indexOf('DORNEDA') !== -1 || t2.indexOf('DORNEDA') !== -1);
-    r8Results[p8.code] = { code: p8.code, side: p8.side, quad: p8.quad, team1: t1, team2: t2, hasScore, s1, s2, isW1, isW2, winner, isDorneda: isDorneda, row: p8.row };
+    r8Results[p8.code] = { code: p8.code, side: p8.side, quad: p8.quad, team1: t1, team2: t2, hasScore, s1, s2, isW1, isW2, winner, isDorneda: isDorneda, matchObj: pOct, row: p8.row };
   });
 
   // CUARTOS Pairs (C1-C4)
@@ -17195,7 +17274,7 @@ function renderCopaBracket(){
 
     return `
       <div class="bracket-cell bracket-cell-32" style="grid-column:${colNum};grid-row:${rowNum};">
-        <div class="bracket-match-32-card ${isMatchDorneda ? 'dorneda-slot' : ''}" id="bracket-match-${m.num}" onclick="${m.matchId ? `showDetallePartido(${m.matchId})` : ''}" style="${m.matchId ? 'cursor:pointer;' : ''}" title="${m.num}: ${m.t1} vs ${m.t2}">
+        <div class="bracket-match-32-card ${isMatchDorneda ? 'dorneda-slot' : ''}" id="bracket-match-${m.num}" onclick="openCopaBracketMatch(1, '${m.t1.replace(/'/g,"\\'")}', '${m.t2.replace(/'/g,"\\'")}', ${res.s1 === null ? 'null' : res.s1}, ${res.s2 === null ? 'null' : res.s2}, '${(res.winner || '').replace(/'/g,"\\'")}', ${m.matchId || 'null'})" style="cursor:pointer;" title="${m.num}: ${m.t1} vs ${m.t2} · Clic para ver ficha">
           ${m.side === 'R' ? `<div class="bracket-arrow-indicator">⬅</div>` : ''}
           <div class="bracket-num-pill">${m.num}</div>
           <div style="flex:1;display:flex;flex-direction:column;gap:2px;overflow:hidden;">
@@ -17229,7 +17308,7 @@ function renderCopaBracket(){
 
     return `
       <div class="${cellClass}" style="grid-column:${colNum};grid-row:${pair.row} / span 2;align-self:center;">
-        <div class="bracket-slot-card ${isMatchDorneda ? 'dorneda-slot' : ''}" style="padding:5px 6px;" title="16-Avos (${pair.code}): ${r.team1} vs ${r.team2}">
+        <div class="bracket-slot-card ${isMatchDorneda ? 'dorneda-slot' : ''}" style="padding:5px 6px;cursor:pointer;" onclick="openCopaBracketMatch(2, '${r.team1.replace(/'/g,"\\'")}', '${r.team2.replace(/'/g,"\\'")}', ${r.s1 === null ? 'null' : r.s1}, ${r.s2 === null ? 'null' : r.s2}, '${(r.winner || '').replace(/'/g,"\\'")}', ${pair.id})" title="16-Avos (${pair.code}): ${r.team1} vs ${r.team2} · Clic para ver ficha">
           <div class="bracket-card-header" style="color:#0284c7;">
             <span>16-Avos (${pair.code})</span>
             ${isMatchDorneda ? '<span style="color:#dc2626;font-weight:900;">⭐ DORNEDA</span>' : ''}
@@ -17258,7 +17337,7 @@ function renderCopaBracket(){
 
     return `
       <div class="${cellClass}" style="grid-column:${colNum};grid-row:${p8.row} / span 4;align-self:center;">
-        <div class="bracket-slot-card ${isMatchDorneda ? 'dorneda-slot' : ''}" style="padding:6px 6px;">
+        <div class="bracket-slot-card ${isMatchDorneda ? 'dorneda-slot' : ''}" style="padding:6px 6px;cursor:pointer;" onclick="openCopaBracketMatch(3, '${r.team1.replace(/'/g,"\\'")}', '${r.team2.replace(/'/g,"\\'")}', ${r.s1 === null ? 'null' : r.s1}, ${r.s2 === null ? 'null' : r.s2}, '${(r.winner || '').replace(/'/g,"\\'")}', ${p8.id})" title="Octavos (${p8.code}): ${r.team1} vs ${r.team2} · Clic para ver ficha">
           <div class="bracket-card-header" style="color:#65a30d;">
             <span>Octavos (${p8.code})</span>
             ${isMatchDorneda ? '<span style="color:#dc2626;font-weight:900;">⭐ DORNEDA</span>' : ''}
@@ -17285,7 +17364,7 @@ function renderCopaBracket(){
 
     return `
       <div class="${cellClass}" style="grid-column:${colNum};grid-row:${p4.row} / span 8;align-self:center;">
-        <div class="bracket-slot-card ${isMatchDorneda ? 'dorneda-slot' : ''}" style="padding:8px 6px;">
+        <div class="bracket-slot-card ${isMatchDorneda ? 'dorneda-slot' : ''}" style="padding:8px 6px;cursor:pointer;" onclick="openCopaBracketMatch(4, '${r.team1.replace(/'/g,"\\'")}', '${r.team2.replace(/'/g,"\\'")}', null, null, '${(r.winner || '').replace(/'/g,"\\'")}', null)" title="Cuartos (${p4.code}): ${r.team1} vs ${r.team2} · Clic para ver ficha">
           <div class="bracket-card-header" style="color:#eab308;">
             <span>Cuartos (${p4.code})</span>
             ${isMatchDorneda ? '<span style="color:#dc2626;font-weight:900;">⭐ DORNEDA</span>' : ''}
