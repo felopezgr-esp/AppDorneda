@@ -678,7 +678,7 @@ async function ejecutarSuperRapida(options = {}) {
   );
   console.log('==========================================');
 
-  const client = new FutgalHttpClient({ timeoutMs: 8500, maxRetries: 3 });
+  const client = new FutgalHttpClient({ timeoutMs: 12000, maxRetries: 4 });
 
   try {
     // 1. Inicializar cookie JSESSIONID una sola vez

@@ -396,16 +396,19 @@ class FutgalHttpClient {
   }
 
   async ensureSession(forceReset = false) {
-    if (forceReset) {
-      this.cookies.clear();
-      this._sessionPromise = null;
+    if (this._sessionPromise) {
+      await this._sessionPromise;
+      if (!forceReset && this.cookies.size > 0) return;
     }
     if (this.cookies.size > 0 && !forceReset) return;
-    if (this._sessionPromise) return this._sessionPromise;
 
     this._sessionPromise = (async () => {
       try {
+        if (forceReset) this.cookies.clear();
         await this._rawGet(SESSION_SEED_URL);
+        if (this.cookies.size === 0) {
+          await this._rawGet('https://www.futgal.es/');
+        }
       } finally {
         this._sessionPromise = null;
       }
@@ -447,7 +450,7 @@ class FutgalHttpClient {
       } catch (err) {
         lastErr = err;
         if (attempt < this.maxRetries) {
-          const delayMs = attempt === 1 ? 350 : 900;
+          const delayMs = attempt * 600;
           await new Promise((r) => setTimeout(r, delayMs));
         }
       }
