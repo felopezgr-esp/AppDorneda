@@ -17218,8 +17218,8 @@ function openCopaBracketMatch(rondaNum, team1, team2, s1, s2, winner, matchId){
   if(old) old.remove();
   var ov = document.createElement('div');
   ov.id = 'modalCopaBracketMatch';
-  ov.className = 'modal-overlay active';
-  ov.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(15,23,42,.65);display:flex;align-items:center;justify-content:center;padding:16px;';
+  ov.className = 'modal-overlay open';
+  ov.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(15,23,42,.65);display:flex;align-items:center;justify-content:center;padding:16px;opacity:1;pointer-events:auto;';
   ov.onclick = function(e){ if(e.target === ov) ov.remove(); };
   ov.innerHTML = `
     <div style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:14px;max-width:440px;width:100%;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,.45);">
