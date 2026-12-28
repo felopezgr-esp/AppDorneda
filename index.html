@@ -16893,12 +16893,17 @@ window.showCopaSubTab = showCopaSubTab;
 let copaBracketZoom = 1.0;
 
 function zoomCopaBracket(delta){
-  copaBracketZoom = Math.min(1.4, Math.max(0.6, copaBracketZoom + delta));
+  var minZ = window.innerWidth <= 760 ? 0.20 : 0.50;
+  copaBracketZoom = Math.min(1.4, Math.max(minZ, copaBracketZoom + delta));
   applyCopaBracketZoom();
 }
 window.zoomCopaBracket = zoomCopaBracket;
 
 function resetCopaBracketZoom(){
+  if(window.innerWidth <= 760){
+    fitCopaBracketToWidth();
+    return;
+  }
   copaBracketZoom = 1.0;
   applyCopaBracketZoom();
 }
@@ -16906,22 +16911,45 @@ window.resetCopaBracketZoom = resetCopaBracketZoom;
 
 function applyCopaBracketZoom(){
   var canvas = document.getElementById('copaBracketCanvas');
+  var wrap = document.getElementById('copaBracketCanvasWrap');
   var label = document.getElementById('btnBracketZoomLabel');
   if(canvas){
-    canvas.style.transform = `scale(${copaBracketZoom})`;
+    if(window.innerWidth <= 760){
+      canvas.style.zoom = '1';
+      canvas.style.transform = `scale(${copaBracketZoom})`;
+      canvas.style.transformOrigin = 'top left';
+      var natH = canvas.offsetHeight || 1000;
+      var natW = canvas.offsetWidth || 1542;
+      canvas.style.marginBottom = Math.round(natH * (copaBracketZoom - 1)) + 'px';
+      canvas.style.marginRight = Math.round(natW * (copaBracketZoom - 1)) + 'px';
+    } else {
+      canvas.style.transform = `scale(${copaBracketZoom})`;
+      canvas.style.marginBottom = '';
+      canvas.style.marginRight = '';
+    }
   }
   if(label){
     label.textContent = Math.round(copaBracketZoom * 100) + '%';
   }
+  if(wrap){
+    wrap.style.overflow = 'auto';
+    wrap.style.webkitOverflowScrolling = 'touch';
+  }
 }
 
 function focusCopaDornedaPath(){
-  resetCopaBracketZoom();
+  if(window.innerWidth <= 760){
+    copaBracketZoom = 0.72;
+    applyCopaBracketZoom();
+  } else {
+    resetCopaBracketZoom();
+  }
   var dornedaCard = document.getElementById('bracket-match-31');
   var container = document.getElementById('copaBracketCanvasWrap');
   if(dornedaCard && container){
-    var offsetLeft = dornedaCard.offsetLeft - container.clientWidth / 2;
-    var offsetTop = dornedaCard.offsetTop - container.clientHeight / 2;
+    var z = window.innerWidth <= 760 ? copaBracketZoom : 1;
+    var offsetLeft = (dornedaCard.offsetLeft * z) - container.clientWidth / 2;
+    var offsetTop = (dornedaCard.offsetTop * z) - container.clientHeight / 2;
     container.scrollTo({ left: Math.max(0, offsetLeft), top: Math.max(0, offsetTop), behavior: 'smooth' });
 
     document.querySelectorAll('.dorneda-slot').forEach(function(el){
@@ -16932,6 +16960,34 @@ function focusCopaDornedaPath(){
   toast('Camino del Xuventude Dorneda enfocado en el cuadro', 'success');
 }
 window.focusCopaDornedaPath = focusCopaDornedaPath;
+
+// Pinch-to-zoom táctil tipo foto para el Cuadro de Copa en móvil
+(function initCopaBracketPinch(){
+  var startDist = 0;
+  var startZoom = 1;
+  document.addEventListener('touchstart', function(e){
+    var wrap = document.getElementById('copaBracketCanvasWrap');
+    if(!wrap || !wrap.contains(e.target) || e.touches.length !== 2) return;
+    var dx = e.touches[0].clientX - e.touches[1].clientX;
+    var dy = e.touches[0].clientY - e.touches[1].clientY;
+    startDist = Math.hypot(dx, dy);
+    startZoom = copaBracketZoom || 0.25;
+  }, { passive: true });
+  document.addEventListener('touchmove', function(e){
+    var wrap = document.getElementById('copaBracketCanvasWrap');
+    if(!wrap || !wrap.contains(e.target) || e.touches.length !== 2 || !startDist) return;
+    e.preventDefault();
+    var dx = e.touches[0].clientX - e.touches[1].clientX;
+    var dy = e.touches[0].clientY - e.touches[1].clientY;
+    var dist = Math.hypot(dx, dy);
+    var next = Math.min(1.4, Math.max(0.20, startZoom * (dist / startDist)));
+    copaBracketZoom = next;
+    applyCopaBracketZoom();
+  }, { passive: false });
+  document.addEventListener('touchend', function(e){
+    if(e.touches.length < 2) startDist = 0;
+  }, { passive: true });
+})();
 
 const COPA_BRACKET_MATCHES_32 = [
   // LEFT SIDE - TOP QUADRANT (1 to 8)
@@ -17044,18 +17100,23 @@ function fitCopaBracketToWidth(){
   var wrap = document.getElementById('copaBracketCanvasWrap');
   var inner = document.getElementById('copaBracketCanvas');
   if(!wrap || !inner) return;
-  inner.style.zoom = '1';
   var isDesktop = window.innerWidth > 900;
   var maxScreenAvail = Math.max(280, window.innerWidth - (isDesktop ? 310 : 28));
   wrap.style.maxWidth = maxScreenAvail + 'px';
   wrap.style.webkitOverflowScrolling = 'touch';
   if(window.innerWidth <= 760){
-    // En móvil Safari iOS no aplicamos CSS zoom para evitar solapamientos en CSS Grid; scroll táctil limpio a tamaño nativo
-    inner.style.zoom = '1';
+    // En móvil arranca encajado entero como una foto y se puede ampliar/reducir con pellizco o +/-
+    var availMob = Math.min(maxScreenAvail, Math.max(260, (wrap.clientWidth || maxScreenAvail) - 16));
+    var natMob = 1542;
+    copaBracketZoom = Math.min(1, Math.max(0.20, availMob / natMob));
+    applyCopaBracketZoom();
     return;
   }
+  inner.style.zoom = '1';
+  inner.style.marginBottom = '';
+  inner.style.marginRight = '';
   var avail = Math.min(maxScreenAvail, Math.max(280, wrap.clientWidth - 16));
-  var nat = inner.scrollWidth || 1476;
+  var nat = inner.scrollWidth || 1542;
   var scale = Math.min(1, Math.max(0.45, avail / nat));
   inner.style.zoom = scale.toFixed(4);
 }
