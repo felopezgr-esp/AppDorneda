@@ -17136,24 +17136,35 @@ function copaCanonTokens(s){
     .replace(/\bC\.?\s*D\.?\b/g, ' ').replace(/\bS\.?\s*D\.?\s*C?\.?\b/g, ' ')
     .replace(/\bU\.?\s*D\.?\b/g, ' ').replace(/\bF\.?\s*C\.?\b/g, ' ')
     .replace(/\bC\.?\s*F\.?\b/g, ' ').replace(/\bS\.?\s*R\.?\s*D\.?\b/g, ' ')
-    .replace(/\bSP\.?\b/g, 'SPORTING').replace(/\bATL\.?\b/g, 'ATLETICO')
-    .replace(/\bVET\.?\b/g, 'VETERANOS').replace(/\bXUV\.?\b/g, 'XUVENTUDE')
+    .replace(/\bSP\.?\b/g, ' ').replace(/\bSPORTING\b/g, ' ')
+    .replace(/\bATL\.?\b/g, ' ').replace(/\bATLETICO\b/g, ' ')
+    .replace(/\bVET\.?\b/g, ' ').replace(/\bVETERANOS\b/g, ' ')
+    .replace(/\bXUV\.?\b/g, ' ').replace(/\bXUVENTUDE\b/g, ' ')
     .replace(/\bSTA\.?\b/g, 'SANTA').replace(/\bST\.?\b/g, 'STREET')
-    .replace(/\bC\.?\s*DEP\.?\b/g, ' ').replace(/\bCLUB\s+DEPORTIVO\b/g, ' ')
-    .replace(/\bVETERANOS\b/g, ' ').replace(/[^A-Z0-9\s]/g, ' ')
-    .replace(/\s+/g, ' ').trim();
-  return t.split(' ').filter(function(w){ return w.length >= 3; });
+    .replace(/\bC\.?\s*DEP\.?\b/g, ' ').replace(/\bCLUB\b/g, ' ')
+    .replace(/\bDEPORTIVO\b/g, ' ').replace(/\bFUTBOL\b/g, ' ')
+    .replace(/[^A-Z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+  return t.split(' ').filter(function(w){ return w.length >= 3 && !['LAS','LOS','DEL','DAS'].includes(w); });
 }
 
 function copaSameTeam(a, b){
   var na = normStr(a);
   var nb = normStr(b);
   if(!na || !nb) return false;
-  if(na.includes('DORNEDA') && nb.includes('DORNEDA')) return true;
-  if(na.includes('PAIOSACO') && nb.includes('PAIOSACO')) {
-    return (na.includes('UDPAIOSACO') || na.includes('HANON')) === (nb.includes('UDPAIOSACO') || nb.includes('HANON'));
+  if(na.includes('DORNEDA') || nb.includes('DORNEDA')) return na.includes('DORNEDA') && nb.includes('DORNEDA');
+  if(na.includes('PAIOSACO') || nb.includes('PAIOSACO')) {
+    return na.includes('PAIOSACO') && nb.includes('PAIOSACO') &&
+      ((na.includes('UDPAIOSACO') || na.includes('HANON')) === (nb.includes('UDPAIOSACO') || nb.includes('HANON')));
   }
-  if(na.includes(nb.slice(0, 6)) || nb.includes(na.slice(0, 6))) return true;
+  if(na.includes('CARRAL') || nb.includes('CARRAL')) {
+    return na.includes('CARRAL') && nb.includes('CARRAL') &&
+      (na.includes('VET') === nb.includes('VET'));
+  }
+  if(na.includes('CORUNES') || nb.includes('CORUNES')) {
+    return na.includes('CORUNES') && nb.includes('CORUNES') &&
+      ((na.endsWith('B') || na.includes('CABANAB')) === (nb.endsWith('B') || nb.includes('CABANAB')));
+  }
+  if(na === nb) return true;
   var ta = copaCanonTokens(a);
   var tb = copaCanonTokens(b);
   if(!ta.length || !tb.length) return false;
