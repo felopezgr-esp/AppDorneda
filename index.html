@@ -17046,11 +17046,17 @@ function fitCopaBracketToWidth(){
   if(!wrap || !inner) return;
   inner.style.zoom = '1';
   var isDesktop = window.innerWidth > 900;
-  var maxScreenAvail = Math.max(280, window.innerWidth - (isDesktop ? 310 : 36));
+  var maxScreenAvail = Math.max(280, window.innerWidth - (isDesktop ? 310 : 28));
   wrap.style.maxWidth = maxScreenAvail + 'px';
+  wrap.style.webkitOverflowScrolling = 'touch';
+  if(window.innerWidth <= 760){
+    // En móvil mantenemos una escala legible con scroll táctil horizontal
+    inner.style.zoom = '0.72';
+    return;
+  }
   var avail = Math.min(maxScreenAvail, Math.max(280, wrap.clientWidth - 16));
   var nat = inner.scrollWidth || 1476;
-  var scale = Math.min(1, Math.max(0.24, avail / nat));
+  var scale = Math.min(1, Math.max(0.45, avail / nat));
   inner.style.zoom = scale.toFixed(4);
 }
 window.addEventListener('resize', fitCopaBracketToWidth);
