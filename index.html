@@ -9833,7 +9833,7 @@ const DEFAULT_DATA={
       partidos: [
         { id: 301, local: 'PAIOSACO S.D.', visitante: 'ATLETICO SOBRADO XUVENTUDE', gl: 0, gv: 0, fecha: '27/12/2026', hora: '10:00', campo: 'Municipal de A Laracha', dorneda: false, estado: 'Finalizado', enlaceActa: 'https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1452797&cod_acta=1452797', codActa: '1452797', clasificado: 'ATLETICO SOBRADO XUVENTUDE' },
         { id: 302, local: 'SPORTING UXES VETERANOS', visitante: 'CARRAL VETERANOS', gl: 0, gv: 3, fecha: '27/12/2026', hora: '10:30', campo: 'Campo de Fútbol de Freán', dorneda: false, estado: 'Finalizado', enlaceActa: 'https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1452798&cod_acta=1452798', codActa: '1452798', clasificado: 'CARRAL VETERANOS' },
-        { id: 303, local: 'CLUB DEPORTIVO NOS CORUÑA', visitante: 'PENOUQUEIRA S.R.D.', gl: null, gv: null, fecha: '26/12/2026', hora: '--:--', campo: 'San Pedro de Visma 1', dorneda: false, estado: 'Programado', enlaceActa: '', codActa: '' },
+        { id: 303, local: 'CLUB DEPORTIVO NOS CORUÑA', visitante: 'PENOUQUEIRA S.R.D.', gl: 0, gv: 2, fecha: '26/12/2026', hora: '--:--', campo: 'San Pedro de Visma 1', dorneda: false, estado: 'Finalizado', enlaceActa: '', codActa: '', clasificado: 'PENOUQUEIRA S.R.D.' },
         { id: 304, local: 'C.D. MARTE', visitante: 'C.F. BATALLADOR S.D.', gl: 0, gv: 2, fecha: '26/12/2026', hora: '16:30', campo: 'Torre Nº 2', dorneda: false, estado: 'Finalizado', enlaceActa: 'https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1452800&cod_acta=1452800', codActa: '1452800', clasificado: 'C.F. BATALLADOR S.D.' },
         { id: 305, local: 'CLUB DEPORTIVO NARON SILVER CATERING', visitante: 'SPORTING MEICENDE', gl: 2, gv: 2, fecha: '27/12/2026', hora: '12:00', campo: 'O Cadaval', dorneda: false, estado: 'Finalizado', enlaceActa: 'https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1452801&cod_acta=1452801', codActa: '1452801', clasificado: 'CLUB DEPORTIVO NARON SILVER CATERING' },
         { id: 306, local: 'HERCULES S.D.', visitante: 'CEDEIRA S.D.', gl: 4, gv: 1, fecha: '08/12/2026', hora: '16:00', campo: 'Anido (O Carballo-Oleiros)', dorneda: false, estado: 'Finalizado', enlaceActa: 'https://www.futgal.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=1452802&cod_acta=1452802', codActa: '1452802', clasificado: 'HERCULES S.D.' },
@@ -9848,7 +9848,7 @@ const DEFAULT_DATA={
       fecha: '03/01/2027',
       partidos: [
         { id: 401, local: 'ATLETICO SOBRADO XUVENTUDE', visitante: 'CARRAL VETERANOS', gl: null, gv: null, fecha: '03/01/2027', hora: '--:--', campo: 'Por determinar', dorneda: false, estado: 'Programado' },
-        { id: 402, local: 'Ganador Octavos (Q3)', visitante: 'C.F. BATALLADOR S.D.', gl: null, gv: null, fecha: '03/01/2027', hora: '--:--', campo: 'Por determinar', dorneda: false, estado: 'Programado' },
+        { id: 402, local: 'PENOUQUEIRA S.R.D.', visitante: 'C.F. BATALLADOR S.D.', gl: null, gv: null, fecha: '03/01/2027', hora: '--:--', campo: 'Por determinar', dorneda: false, estado: 'Programado' },
         { id: 403, local: 'CLUB DEPORTIVO NARON SILVER CATERING', visitante: 'HERCULES S.D.', gl: null, gv: null, fecha: '03/01/2027', hora: '--:--', campo: 'Por determinar', dorneda: false, estado: 'Programado' },
         { id: 404, local: 'CLUB DO MAR', visitante: 'XUVENTUDE DORNEDA', gl: null, gv: null, fecha: '03/01/2027', hora: '--:--', campo: 'Por determinar', dorneda: true, estado: 'Programado' }
       ]
@@ -11914,12 +11914,20 @@ function validateAndMigrateDB(dbObj){
           }
           defR.partidos.forEach(function(dp){
             var matchFound = targetR.partidos.find(function(m){
-              return (m.id === dp.id) || (m.local === dp.local && m.visitante === dp.visitante);
+              return (typeof copaSameTeam === 'function'
+                ? ((copaSameTeam(m.local, dp.local) && copaSameTeam(m.visitante, dp.visitante)) ||
+                   (copaSameTeam(m.local, dp.visitante) && copaSameTeam(m.visitante, dp.local)))
+                : (m.local === dp.local && m.visitante === dp.visitante));
             });
             if(matchFound){
-              if(dp.gl !== null && matchFound.gl !== dp.gl) { matchFound.gl = dp.gl; modified = true; }
-              if(dp.gv !== null && matchFound.gv !== dp.gv) { matchFound.gv = dp.gv; modified = true; }
-              if(dp.clasificado && !matchFound.clasificado) { matchFound.clasificado = dp.clasificado; modified = true; }
+              var sameOrder = typeof copaSameTeam === 'function'
+                ? copaSameTeam(matchFound.local, dp.local)
+                : (matchFound.local === dp.local);
+              var dpGl = sameOrder ? dp.gl : dp.gv;
+              var dpGv = sameOrder ? dp.gv : dp.gl;
+              if(dpGl !== null && dpGl !== undefined && matchFound.gl !== dpGl) { matchFound.gl = dpGl; modified = true; }
+              if(dpGv !== null && dpGv !== undefined && matchFound.gv !== dpGv) { matchFound.gv = dpGv; modified = true; }
+              if(dp.clasificado && matchFound.clasificado !== dp.clasificado) { matchFound.clasificado = dp.clasificado; modified = true; }
               if(dp.enlaceActa && !matchFound.enlaceActa) { matchFound.enlaceActa = dp.enlaceActa; modified = true; }
               if(dp.codActa && !matchFound.codActa) { matchFound.codActa = dp.codActa; modified = true; }
               if(dp.estado && matchFound.estado !== dp.estado) { matchFound.estado = dp.estado; modified = true; }
@@ -11930,6 +11938,14 @@ function validateAndMigrateDB(dbObj){
               modified = true;
             }
           });
+          if(typeof copaSameTeam === 'function'){
+            targetR.partidos.forEach(function(m){
+              if(m.clasificado && !copaSameTeam(m.clasificado, m.local) && !copaSameTeam(m.clasificado, m.visitante)){
+                delete m.clasificado;
+                modified = true;
+              }
+            });
+          }
         });
       }
     }
@@ -17286,10 +17302,9 @@ function renderCopaBracket(){
       var isT1Local16 = copaSameTeam(p16.local, team1) || (!copaSameTeam(p16.local, team2) && copaSameTeam(p16.visitante, team2));
       s1 = isT1Local16 ? p16.gl : p16.gv;
       s2 = isT1Local16 ? p16.gv : p16.gl;
-      if(p16.clasificado){
+      if(p16.clasificado && (copaSameTeam(p16.clasificado, team1) || copaSameTeam(p16.clasificado, team2))){
         if(copaSameTeam(p16.clasificado, team1)) { isW1 = true; winner = team1; }
-        else if(copaSameTeam(p16.clasificado, team2)) { isW2 = true; winner = team2; }
-        else { winner = p16.clasificado; }
+        else { isW2 = true; winner = team2; }
       } else if(s1 > s2) { isW1 = true; winner = team1; }
       else if(s2 > s1) { isW2 = true; winner = team2; }
     }
@@ -17331,10 +17346,9 @@ function renderCopaBracket(){
       var isT1Local8 = copaSameTeam(pOct.local, t1) || (!copaSameTeam(pOct.local, t2) && copaSameTeam(pOct.visitante, t2));
       s1 = isT1Local8 ? pOct.gl : pOct.gv;
       s2 = isT1Local8 ? pOct.gv : pOct.gl;
-      if(pOct.clasificado){
+      if(pOct.clasificado && (copaSameTeam(pOct.clasificado, t1) || copaSameTeam(pOct.clasificado, t2))){
         if(copaSameTeam(pOct.clasificado, t1)) { isW1 = true; winner = t1; }
-        else if(copaSameTeam(pOct.clasificado, t2)) { isW2 = true; winner = t2; }
-        else { winner = pOct.clasificado; }
+        else { isW2 = true; winner = t2; }
       } else if(s1 > s2) { isW1 = true; winner = t1; }
       else if(s2 > s1) { isW2 = true; winner = t2; }
     }
