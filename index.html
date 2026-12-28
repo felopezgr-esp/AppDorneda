@@ -17045,7 +17045,10 @@ function fitCopaBracketToWidth(){
   var inner = document.getElementById('copaBracketCanvas');
   if(!wrap || !inner) return;
   inner.style.zoom = '1';
-  var avail = Math.max(280, wrap.clientWidth - 16);
+  var isDesktop = window.innerWidth > 900;
+  var maxScreenAvail = Math.max(280, window.innerWidth - (isDesktop ? 310 : 36));
+  wrap.style.maxWidth = maxScreenAvail + 'px';
+  var avail = Math.min(maxScreenAvail, Math.max(280, wrap.clientWidth - 16));
   var nat = inner.scrollWidth || 1476;
   var scale = Math.min(1, Math.max(0.24, avail / nat));
   inner.style.zoom = scale.toFixed(4);
