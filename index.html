@@ -793,8 +793,8 @@
     }
     .copa-bracket-headers {
       display: grid;
-      grid-template-columns: 148px 132px 124px 118px 110px 142px 110px 118px 124px 132px 148px;
-      gap: 7px;
+      grid-template-columns: 156px 138px 128px 122px 114px 146px 114px 122px 128px 138px 156px;
+      gap: 8px;
       margin-bottom: 8px;
       text-align: center;
       position: sticky;
@@ -826,13 +826,13 @@
 
     .copa-bracket-body {
       display: grid;
-      grid-template-columns: 148px 132px 124px 118px 110px 142px 110px 118px 124px 132px 148px;
-      grid-template-rows: repeat(16, 40px);
-      row-gap: 4px;
-      column-gap: 7px;
+      grid-template-columns: 156px 138px 128px 122px 114px 146px 114px 122px 128px 138px 156px;
+      grid-template-rows: repeat(16, 54px);
+      row-gap: 6px;
+      column-gap: 8px;
       align-items: stretch;
       min-height: 0;
-      padding: 4px 2px;
+      padding: 6px 4px;
     }
 
     .bracket-cell {
@@ -847,8 +847,8 @@
       content: '';
       position: absolute;
       left: -9px;
-      top: 20px;
-      bottom: 20px;
+      top: 27px;
+      bottom: 27px;
       width: 8px;
       border-left: 2px solid rgba(148, 163, 184, 0.45);
       border-top: 2px solid rgba(148, 163, 184, 0.45);
@@ -873,8 +873,8 @@
       content: '';
       position: absolute;
       right: -9px;
-      top: 20px;
-      bottom: 20px;
+      top: 27px;
+      bottom: 27px;
       width: 8px;
       border-right: 2px solid rgba(148, 163, 184, 0.45);
       border-top: 2px solid rgba(148, 163, 184, 0.45);
@@ -899,8 +899,8 @@
       content: '';
       position: absolute;
       left: -9px;
-      top: 42px;
-      bottom: 42px;
+      top: 57px;
+      bottom: 57px;
       width: 8px;
       border-left: 2px solid rgba(101, 163, 13, 0.5);
       border-top: 2px solid rgba(101, 163, 13, 0.5);
@@ -925,8 +925,8 @@
       content: '';
       position: absolute;
       right: -9px;
-      top: 42px;
-      bottom: 42px;
+      top: 57px;
+      bottom: 57px;
       width: 8px;
       border-right: 2px solid rgba(101, 163, 13, 0.5);
       border-top: 2px solid rgba(101, 163, 13, 0.5);
@@ -951,8 +951,8 @@
       content: '';
       position: absolute;
       left: -9px;
-      top: 86px;
-      bottom: 86px;
+      top: 117px;
+      bottom: 117px;
       width: 8px;
       border-left: 2px solid rgba(234, 179, 8, 0.55);
       border-top: 2px solid rgba(234, 179, 8, 0.55);
@@ -977,8 +977,8 @@
       content: '';
       position: absolute;
       right: -9px;
-      top: 86px;
-      bottom: 86px;
+      top: 117px;
+      bottom: 117px;
       width: 8px;
       border-right: 2px solid rgba(234, 179, 8, 0.55);
       border-top: 2px solid rgba(234, 179, 8, 0.55);
@@ -1003,8 +1003,8 @@
       content: '';
       position: absolute;
       left: -9px;
-      top: 174px;
-      bottom: 174px;
+      top: 237px;
+      bottom: 237px;
       width: 8px;
       border-left: 2px solid rgba(234, 88, 12, 0.6);
       border-top: 2px solid rgba(234, 88, 12, 0.6);
@@ -1029,8 +1029,8 @@
       content: '';
       position: absolute;
       right: -9px;
-      top: 174px;
-      bottom: 174px;
+      top: 237px;
+      bottom: 237px;
       width: 8px;
       border-right: 2px solid rgba(234, 88, 12, 0.6);
       border-top: 2px solid rgba(234, 88, 12, 0.6);
@@ -17050,8 +17050,8 @@ function fitCopaBracketToWidth(){
   wrap.style.maxWidth = maxScreenAvail + 'px';
   wrap.style.webkitOverflowScrolling = 'touch';
   if(window.innerWidth <= 760){
-    // En móvil mantenemos una escala legible con scroll táctil horizontal
-    inner.style.zoom = '0.72';
+    // En móvil Safari iOS no aplicamos CSS zoom para evitar solapamientos en CSS Grid; scroll táctil limpio a tamaño nativo
+    inner.style.zoom = '1';
     return;
   }
   var avail = Math.min(maxScreenAvail, Math.max(280, wrap.clientWidth - 16));
