@@ -16963,18 +16963,27 @@ function focusCopaDornedaPath(){
 }
 window.focusCopaDornedaPath = focusCopaDornedaPath;
 
-// Pinch-to-zoom táctil tipo foto para el Cuadro de Copa en móvil
+// Pinch-to-zoom táctil tipo foto para el Cuadro de Copa en móvil (compatible Safari iOS)
 (function initCopaBracketPinch(){
   var startDist = 0;
   var startZoom = 1;
+  document.addEventListener('gesturestart', function(e){
+    var wrap = document.getElementById('copaBracketCanvasWrap');
+    if(wrap && wrap.contains(e.target)) e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gesturechange', function(e){
+    var wrap = document.getElementById('copaBracketCanvasWrap');
+    if(wrap && wrap.contains(e.target)) e.preventDefault();
+  }, { passive: false });
   document.addEventListener('touchstart', function(e){
     var wrap = document.getElementById('copaBracketCanvasWrap');
     if(!wrap || !wrap.contains(e.target) || e.touches.length !== 2) return;
+    e.preventDefault();
     var dx = e.touches[0].clientX - e.touches[1].clientX;
     var dy = e.touches[0].clientY - e.touches[1].clientY;
     startDist = Math.hypot(dx, dy);
     startZoom = copaBracketZoom || 0.25;
-  }, { passive: true });
+  }, { passive: false });
   document.addEventListener('touchmove', function(e){
     var wrap = document.getElementById('copaBracketCanvasWrap');
     if(!wrap || !wrap.contains(e.target) || e.touches.length !== 2 || !startDist) return;
